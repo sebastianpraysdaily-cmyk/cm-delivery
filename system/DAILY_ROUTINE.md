@@ -57,3 +57,14 @@ Send Sebastian one short message covering:
 
 ## 7. Keep the loop alive
 Last step every run: schedule tomorrow's 8:30 AM CT run with send_later. The message says "Daily content run: follow system/DAILY_ROUTINE.md in cm-delivery." If anything fails, still schedule tomorrow and tell Sebastian what broke.
+
+## Extra data source: the dashboards Sebastian is signed into (added Dec 3)
+The built-in browser (`mcp__remote-devices__Claude_Browser__*`) has Sebastian signed in to:
+- **YouTube Studio:** studio.youtube.com/channel/UCkx3qwhqdkwJwkhNGRI9VHQ. Read each Short's "Average percentage viewed" and "viewed vs swiped away" from video insights.
+- **Instagram:** use the Professional dashboard / insights per reel to read watch time, shares, saves and skip rate.
+
+TikTok isn't signed in yet: his account was locked for too many attempts on Dec 3.
+
+These sites may need approval each time. Call request_access with scope "site" first. If the computer is offline or approval doesn't come, skip this step and use the GetAnyAPI numbers.
+
+Add these numbers as extra columns in metrics.csv (`watched_pct`, `swiped_pct`, `shares`, `saves`). analyze.py should weight them heavily once at least 5 videos have them.
