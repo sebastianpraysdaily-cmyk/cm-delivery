@@ -68,3 +68,16 @@ TikTok isn't signed in yet: his account was locked for too many attempts on Dec 
 These sites may need approval each time. Call request_access with scope "site" first. If the computer is offline or approval doesn't come, skip this step and use the GetAnyAPI numbers.
 
 Add these numbers as extra columns in metrics.csv (`watched_pct`, `swiped_pct`, `shares`, `saves`). analyze.py should weight them heavily once at least 5 videos have them.
+
+## SEO and packaging rules (added Dec 5, from research; see project doc longform-packaging-seo.md)
+- **Titles:** under 55 characters, with the key words first. Keep our proven "Every ___ Explained" format. The title should open a question, not just label the topic.
+- **Search phrase:** say it out loud in the first 3 seconds (YouTube reads the transcript), put it in the first line of the description, and show it as on-screen text in the hook.
+- **Tags:** only 3 to 5 honest ones, plus common misspellings. YouTube's own help page says tags play only a minimal role.
+- **Long-form:**
+  - Chapters starting at 0:00, at least 3, each named the way people search for it.
+  - Check auto-captions in YouTube Studio and fix any wrong words.
+  - Thumbnails:
+    - pass the 50% test (main text and image still readable in the top half, since TV crops the bottom)
+    - one subject, at least 50% empty space, only black, white and yellow
+    - make viewers wonder and feel something, not just show the topic
+- **Change a title** if both click rate and impressions are below average 24 hours after posting. Otherwise wait for the channel's usual pickup window.
