@@ -39,6 +39,7 @@ Use vidIQ. Accounts:
 - IG `28729480330085758`
 - TikTok `_0002o9Tf1R9uCGHFpKWHpm6iOxTt5fWmeNq` (PUBLIC_TO_EVERYONE, comments on, music confirmed)
 - YouTube `UCkx3qwhqdkwJwkhNGRI9VHQ` (public, title ending in "#shorts")
+- Facebook Page `1486804861184802` ("007socials", connected Dec 5). Post every new video here too, at the same slot as Instagram. Old winners already fill a 3:00 PM CT Facebook slot through Dec 12.
 
 Captions: hook sentence plus 5 hashtags at most. No call to action.
 
@@ -81,3 +82,9 @@ Add these numbers as extra columns in metrics.csv (`watched_pct`, `swiped_pct`, 
     - one subject, at least 50% empty space, only black, white and yellow
     - make viewers wonder and feel something, not just show the topic
 - **Change a title** if both click rate and impressions are below average 24 hours after posting. Otherwise wait for the channel's usual pickup window.
+
+## Long-form + chapter Shorts (added Dec 5)
+- Season 1 "He Was Perfect. That Was the First Red Flag." goes live Dec 5 at 11:00 CT on YouTube and Facebook. The URL gets written to longform/LIVE.md.
+- The 8 chapter Shorts (`/home/claude/stoic/lf/short_ch1..8.mp4`) take the 7:00 PM slot, one per day starting Dec 6, on IG, TikTok, YouTube and Facebook. Order: ch3 (sister), ch6 (Maya's turn), ch4, ch1, ch5, ch7, ch2, ch8. Caption: chapter hook + "Full story: He Was Perfect. That Was the First Red Flag. (on YouTube)". No spoken call to action.
+- The daily exploit/test pair moves to 11:00 AM plus one extra on days with room. YouTube allows 3 uploads a day.
+- Score each platform separately; topic preferences differ by platform.
