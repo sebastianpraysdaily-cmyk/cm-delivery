@@ -85,6 +85,6 @@ Add these numbers as extra columns in metrics.csv (`watched_pct`, `swiped_pct`, 
 
 ## Long-form + chapter Shorts (added Dec 5)
 - Season 1 "He Was Perfect. That Was the First Red Flag." goes live Dec 5 at 11:00 CT on YouTube and Facebook. The URL gets written to longform/LIVE.md.
-- The 8 chapter Shorts (`/home/claude/stoic/lf/short_ch1..8.mp4`) take the 7:00 PM slot, one per day starting Dec 6, on IG, TikTok, YouTube and Facebook. Order: ch3 (sister), ch6 (Maya's turn), ch4, ch1, ch5, ch7, ch2, ch8. Caption: chapter hook + "Full story: He Was Perfect. That Was the First Red Flag. (on YouTube)". No spoken call to action.
+- The 8 chapter Shorts (`psych/s1_chapters/short_ch1..8.mp4` in this repo) take the 7:00 PM slot, one per day starting Dec 6, on IG, TikTok, YouTube and Facebook. Order: ch3 (sister), ch6 (Maya's turn), ch4, ch1, ch5, ch7, ch2, ch8. Caption: chapter hook + "Full story: He Was Perfect. That Was the First Red Flag. (on YouTube)". No spoken call to action.
 - The daily exploit/test pair moves to 11:00 AM plus one extra on days with room. YouTube allows 3 uploads a day.
 - Score each platform separately; topic preferences differ by platform.
