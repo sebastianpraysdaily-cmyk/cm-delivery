@@ -30,3 +30,27 @@ YouTube: 3 uploads/day through vidIQ.
 
 ## 5. Report
 Short SendUserMessage to Sebastian: what posted, top/bottom performers, follower counts per platform, what's being tested.
+
+## Monetization rules (added Dec 18 — Sebastian applied to Facebook monetization)
+Facebook Content Monetization is invite-only and pays for Reels, Stories, and photo and text posts. To keep the Page eligible:
+- Post only original content. No reposting other creators' videos.
+- No bought followers or engagement, and no clickbait or misinformation.
+- Don't post the same video to multiple Pages. One Page only.
+- Post consistently every day.
+Also add one photo post a day to the Facebook Page and Instagram: a quote card with one exact phrase from that day's video, made with PIL in the channel style (black background, white plus yellow text, 1080x1350), with the caption "Who says this?". This spreads reach beyond Reels.
+
+## Long-form YouTube (weekly, every Sunday run)
+YouTube Partner Program needs watch hours: 500 subscribers and 3,000 watch hours (fan funding tier), or 1,000 subscribers and 4,000 watch hours (ads). Long videos build watch hours.
+- Every Sunday, write one 8–10 minute connected-story episode in the style of longform/season1_v2_everyone_does_it.md:
+  - one storyline told from every side
+  - chapters, each with a tactic, a real study and a twist
+  - a running scoreboard
+  - each chapter works as a stand-alone Short
+- Render it with `engine/make_long.py` (16:9). Render each chapter as a vertical Short with `VERT=1`.
+- Post the long video Sunday at 11:00 CT on YouTube, with the title and thumbnail decided first, chapters in the description and 3–5 tags. Also post it to the Facebook Page.
+- The chapter Shorts fill the 19:00 slot through the week.
+- Season 2 ideas, in order:
+  1. "The Friend Who Kept Score" (fake-friend tactics)
+  2. "The Family Dinner" (guilt trips, the golden child)
+  3. "The Boss" (workplace manipulation)
+- Study names must be real and checkable.
