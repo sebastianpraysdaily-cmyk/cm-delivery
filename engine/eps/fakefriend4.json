@@ -1,0 +1,16 @@
+{"seed": 44, "music": "gymno3", "title_top": "EVERY TYPE OF", "title_word": "FAKE FRIEND", "title_bottom": "EXPLAINED", "part": "PART 4",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of fake friend, explained. Part four. You've definitely had number three.",
+ "items": [
+  {"name": "The Backup Plan", "g": "f", "line": "Hey stranger! Are you free tonight?",
+   "what": "They only call when their real plans fall through.", "fix": "Notice who calls first, and when."},
+  {"name": "The One-Upper", "g": "m", "line": "That's nothing. Wait till you hear mine.",
+   "what": "Every win you share turns into their story.", "fix": "Share good news with people who clap."},
+  {"name": "The Secret Spreader", "g": "f", "line": "I'm not supposed to tell you this, but...",
+   "what": "If they tell you everyone's secrets, they're telling everyone yours.", "fix": "Listen to how they talk about others."},
+  {"name": "The Backhander", "g": "f", "line": "You're so brave to wear that.",
+   "what": "A compliment with a knife inside. You feel it, but can't explain why.", "fix": "Ask them, kindly, what they meant."},
+  {"name": "The Ghost", "g": "m", "line": "Sorry, I've just been so busy.",
+   "what": "Around for the fun. Gone for the hard part.", "fix": "Remember who showed up."}],
+ "rehook_after": 2, "rehook": "And number five is the hardest one to admit.",
+ "end": "Now you'll spot every type of fake friend."}

@@ -1,0 +1,16 @@
+{"seed": 71, "music": "gnoss7", "title_top": "EVERY TYPE OF", "title_word": "LIAR", "title_bottom": "EXPLAINED", "part": "PART 7",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Part seven. You've probably believed number five.",
+ "items": [
+  {"name": "The Over-Explainer", "g": "m", "line": "I left at six, then traffic, then my phone died, then my cousin called.",
+   "what": "Nobody asked for that much detail. A rehearsed story comes out too perfect.", "fix": "Ask them to tell it backwards. Lies fall apart in reverse."},
+  {"name": "The Amnesiac", "g": "f", "line": "I honestly don't remember saying that.",
+   "what": "They remember everything, except the parts that would cost them.", "fix": "Write it down the day it happens."},
+  {"name": "The Offended One", "g": "m", "line": "Wow. You really think I'd lie to you?",
+   "what": "A simple question becomes an insult, and now you're the one apologizing.", "fix": "Stay calm and ask the same question again."},
+  {"name": "The Half-Truth", "g": "f", "line": "I was out with friends.",
+   "what": "Technically true. They just left out who.", "fix": "Always ask the second question."},
+  {"name": "The Swearer", "g": "m", "line": "I swear on my mother's life.",
+   "what": "Honest people rarely need an oath. The bigger the promise, the smaller the proof.", "fix": "Watch what they do, not what they swear."}],
+ "rehook_after": 2, "rehook": "And number five is the one you've heard the most.",
+ "end": "Once you see the tells, you'll spot every type of liar."}
