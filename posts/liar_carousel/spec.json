@@ -1,0 +1,9 @@
+{"slides":[
+ {"type":"cover","img":"iago.jpg","top":["6 THINGS"],"big":["LIARS SAY"],"sub":"and what they actually mean","swipe":true},
+ {"type":"item","n":1,"img":"aic_mask.jpg","name":"The Counter-Question","quote":"Why would I lie about that?","means":"A question isn't an answer. It buys time and puts you on defense.","do":"Say: that's not what I asked. Then ask again."},
+ {"type":"item","n":2,"img":"conjurer.jpg","name":"The Over-Explainer","quote":"I left at six, then traffic, then my phone died...","means":"Nobody asked for that much detail. Rehearsed stories come out too perfect.","do":"Ask them to tell it backwards."},
+ {"type":"item","n":3,"img":"goya_sleep.jpg","name":"The Amnesiac","quote":"I honestly don't remember saying that.","means":"They remember everything, except what would cost them.","do":"Write it down the day it happens."},
+ {"type":"item","n":4,"img":"aic_shadow.jpg","name":"The Offended One","quote":"Wow. You really think I'd lie to you?","means":"A simple question becomes an insult, and now you're apologizing.","do":"Stay calm. Ask the same question again."},
+ {"type":"item","n":5,"img":"aic_crowd.jpg","name":"The Half-Truth","quote":"I was out with friends.","means":"Technically true. They just left out who.","do":"Always ask the second question."},
+ {"type":"item","n":6,"img":"judas.jpg","name":"The Swearer","quote":"I swear on my mother's life.","means":"Honest people rarely need an oath. Big promise, small proof.","do":"Watch what they do, not what they swear."},
+ {"type":"end","img":"hammershoi2.jpg","text":"YOU'VE HEARD AT LEAST ONE OF THESE.","sub":"Who said it to you?"}]}
