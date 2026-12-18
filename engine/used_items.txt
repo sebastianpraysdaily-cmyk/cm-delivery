@@ -1,0 +1,5 @@
+# Item names already used (never repeat). Add every new item here after rendering.
+liar: The Minimizer, The Promiser, The Copycat, The Quick Yes, The Trust-Me Liar, The Over-Explainer, The Amnesiac, The Offended One, The Half-Truth, The Swearer
+manipulator: The Scorekeeper, The Martyr, The Fog Machine, The Helper, The Timer
+fake friend: The Backup Plan, The One-Upper, The Secret Spreader, The Backhander, The Ghost
+# Earlier parts (liar 1-6, manipulator 1-10, fake friend 1-3) were made before Dec 18 and their item lists were lost; pick clearly new, specific names.
