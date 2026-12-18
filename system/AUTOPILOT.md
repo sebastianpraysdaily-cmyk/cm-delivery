@@ -61,3 +61,8 @@ YouTube Partner Program needs watch hours: 500 subscribers and 3,000 watch hours
 - **Daily: one carousel on Instagram and the Facebook Page at 17:00 CT.** Make it with `engine/make_carousel.py` (see posts/liar_carousel/spec.json): a cover, 5–6 item slides, and an end slide asking "who said it to you?". Use the same topic as that day's exploit video.
 - Alternate days: a single quote card (type "quote").
 - Later: a lead magnet ("comment GUIDE") that feeds into the paid Manipulation Field Guide.
+
+## Stories and Notes (added Dec 18)
+- **Facebook Page Story, daily:** a 1080x1920 teaser image for the day's exploit video (see posts/stories/liar7_story.jpg). Publish it with Composio FACEBOOK_UPLOAD_PHOTOS_BATCH (published=false, photo_urls = raw GitHub URL), then FACEBOOK_PUBLISH_PAGE_PHOTO_STORY (account facebook_silvan-pygal). Stories post immediately, so do it when that video goes live.
+- **Stories with music:** licensed music like trending sounds can only be added inside the Instagram, Facebook and TikTok apps. No API allows it. For our own posts, use our own soft piano beds baked into the video.
+- **Instagram Stories and Notes** (the "thought" bubble above the profile picture): Instagram has no way for tools to post Notes, and vidIQ can't post Stories. Every daily report must include **"Today's Note"**, a line under 60 characters in the channel voice about the day's topic (e.g. "Liars don't over-explain. Guilty people do."), so Sebastian can paste it in 5 seconds. Or do it through his computer's browser when the desktop app is connected.
