@@ -54,3 +54,10 @@ YouTube Partner Program needs watch hours: 500 subscribers and 3,000 watch hours
   2. "The Family Dinner" (guilt trips, the golden child)
   3. "The Boss" (workplace manipulation)
 - Study names must be real and checkable.
+
+## Post formats beyond video (added Dec 18, from hashtag research)
+- #darkpsychology top posts are Reels with millions of views. Big accounts in the niche earn from ebooks and bundles sold through a link in bio, which confirms the product plan.
+- #toxicrelationships top posts: half are carousels, which earn saves and shares.
+- **Daily: one carousel on Instagram and the Facebook Page at 17:00 CT.** Make it with `engine/make_carousel.py` (see posts/liar_carousel/spec.json): a cover, 5–6 item slides, and an end slide asking "who said it to you?". Use the same topic as that day's exploit video.
+- Alternate days: a single quote card (type "quote").
+- Later: a lead magnet ("comment GUIDE") that feeds into the paid Manipulation Field Guide.
