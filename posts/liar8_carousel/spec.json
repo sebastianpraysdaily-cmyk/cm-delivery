@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "img": "iago.jpg",
+   "top": [
+    "5 MORE"
+   ],
+   "big": [
+    "LIARS"
+   ],
+   "sub": "and the line that gives each one away",
+   "swipe": true
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "img": "aic_mask.jpg",
+   "name": "The Just Saw This",
+   "quote": "Sorry, I literally just saw your message.",
+   "means": "They saw it hours ago. They needed time to build an answer.",
+   "do": "Don't argue about the timing. Notice how often it happens."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "img": "conjurer.jpg",
+   "name": "The Blame Shifter",
+   "quote": "Well, you never told me it mattered.",
+   "means": "Now the problem isn't the lie. It's you.",
+   "do": "Say, we can talk about me after. First, what happened?"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "img": "aic_shadow.jpg",
+   "name": "The Phone Guard",
+   "quote": "Why are you looking at my phone?",
+   "means": "Nobody asked to see it. The defense came before the question.",
+   "do": "Ask nothing. Just watch when the phone goes face down."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "img": "goya_sleep.jpg",
+   "name": "The Sweet Talker",
+   "quote": "You know I'd never hurt you, babe.",
+   "means": "The compliment shows up right when you start asking.",
+   "do": "Say thank you. Then ask the question again."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "img": "aic_crowd.jpg",
+   "name": "The Story Changer",
+   "quote": "No, I said it was Tuesday, not Monday.",
+   "means": "Every time you bring it up, the details move a little.",
+   "do": "Let them tell it twice. Truth stays the same."
+  },
+  {
+   "type": "end",
+   "img": "hammershoi2.jpg",
+   "text": "YOU'VE HEARD AT LEAST ONE OF THESE.",
+   "sub": "Who said it to you?"
+  }
+ ]
+}

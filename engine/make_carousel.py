@@ -29,7 +29,7 @@ for i, s in enumerate(S['slides'], 1):
         y = 360
         for l in s['top']: center(d, y, l, f('Anton.ttf', 110), (255, 255, 255)); y += 125
         for l in s['big']: center(d, y, l, f('Anton.ttf', 190), Y); y += 205
-        for l in wrap(d, s['sub'], f('MontserratBlack.ttf', 46), 900): center(d, y + 10, l, f('MontserratBlack.ttf', 46), (255, 255, 255)); y += 60
+        for l in wrap(d, s['sub'], f('MontserratBlack.ttf', 46), 900): center(d, y + 50, l, f('MontserratBlack.ttf', 46), (255, 255, 255)); y += 60
         if s.get('swipe'): center(d, H - 200, 'SWIPE  →', f('MontserratBlack.ttf', 40), Y)
     elif s['type'] == 'item':
         d.text((70, 120), f"#{s['n']}", font=f('Anton.ttf', 150), fill=Y, stroke_width=4, stroke_fill=(0, 0, 0))

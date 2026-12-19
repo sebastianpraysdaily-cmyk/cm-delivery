@@ -1,0 +1,55 @@
+{
+ "seed": 88,
+ "music": "gnoss7",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {
+  "m": "am_fenrir",
+  "f": "af_heart"
+ },
+ "hook": "Every type of liar, explained. Number three is probably in your phone.",
+ "intensifier": "And the last one? You've heard it this week.",
+ "items": [
+  {
+   "name": "The Just Saw This",
+   "g": "f",
+   "line": "Sorry, I literally just saw your message.",
+   "what": "They saw it hours ago. They needed time to build an answer.",
+   "fix": "Don't argue about the timing. Notice how often it happens."
+  },
+  {
+   "name": "The Blame Shifter",
+   "g": "m",
+   "line": "Well, you never told me it mattered.",
+   "what": "Now the problem isn't the lie. It's you.",
+   "fix": "Say, we can talk about me after. First, what happened?"
+  },
+  {
+   "name": "The Phone Guard",
+   "g": "m",
+   "line": "Why are you looking at my phone?",
+   "what": "Nobody asked to see it. The defense came before the question.",
+   "fix": "Ask nothing. Just watch when the phone goes face down."
+  },
+  {
+   "name": "The Sweet Talker",
+   "g": "f",
+   "line": "You know I'd never hurt you, babe.",
+   "what": "The compliment shows up right when you start asking.",
+   "fix": "Say thank you. Then ask the question again."
+  },
+  {
+   "name": "The Story Changer",
+   "g": "m",
+   "line": "No, I said it was Tuesday, not Monday.",
+   "what": "Every time you bring it up, the details move a little.",
+   "fix": "Let them tell it twice. Truth stays the same."
+  }
+ ],
+ "rehooks": {
+  "0": "Number three is the one everyone has.",
+  "2": "Stay for number five. It always slips."
+ },
+ "end": "Once you see the tells, you'll spot every type of liar."
+}
