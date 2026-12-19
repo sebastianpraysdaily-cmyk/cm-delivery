@@ -81,3 +81,11 @@ Every spec needs all three. The engine voices them (fields `hook`, `intensifier`
 - Visual rehooks already happen automatically: hard cut plus a punch-in on every #N card, a shot change every 1.5–2s, and the yellow list growing.
 - Ending: no call to action. The last line loops back into the hook.
 - Each morning, log which hook, intensifier and rehook lines ran in system/metrics.csv, then compare their 3-second hold and retention to find out which patterns win.
+
+## New formats: explore vs exploit (added Dec 19)
+- **Rule:** the 11 AM slot = proven format (classic "Every Type of X Explained"). The 7 PM slot = format test, rotating the formats below. After 3 posts of a test format, compare its 24h views, shares, saves and watch % to classic. Promote it if it beats classic on shares or saves; drop it if it loses twice.
+- **A. CASE FILES** (`"style": "casefile"`): aged-paper tint, typewriter "CASE #01", red CLASSIFIED / IDENTIFIED stamps, a "SUSPECTS" list, a COUNTER-MOVE label. Title: "Every Type of Manipulator, Exposed". First one: engine/eps/case_manip1.json, scheduled for Dec 19 at 7 PM CT (this fills that slot, so don't post another at 7 PM that day).
+- **B. SAY THIS BACK** (`"style": "sayback"`): same structure, but `fix` is an exact comeback line under a yellow "SAY THIS:" label. Save bait, and it feeds the paid "what to say back" guide later. Title: "What to Say Back to Every Type of ___".
+- **C. PSYCHOLOGY OF PEOPLE WHO…** (backlog): one behavior, 3 hidden reasons, ~30s. This is the biggest outlier title pattern in the niche (visual-format-scan-2026-11-16). Needs a 3-item spec.
+- **D. WHICH ONE ARE YOU** (backlog): self-identification list (e.g. "every type of people-pleaser"), plus a comment question "which number are you?".
+- Never chase a format that breaks the brand look (same narrator voice, same B&W film world) or the content rules.

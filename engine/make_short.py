@@ -112,7 +112,25 @@ def keywords(text):
     return set(cand[:max(1, len(ws) // 4)])
 
 # ---------------- build ----------------
+TYPE = '/usr/share/fonts/X11/Type1/c0419bt_.pfb'
+def tw(sz):  # typewriter font
+    for f in ['/usr/share/fonts/truetype/freefont/FreeMonoBold.ttf', '/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf']:
+        if os.path.exists(f): return ImageFont.truetype(f, sz)
+    return font('MontserratBlack.ttf', sz)
+def stamp(im, txt, cx, cy, sz=96, ang=-12, col=(210, 30, 30)):
+    f = tw(sz); w = int(ImageDraw.Draw(im).textlength(txt, font=f)) + 60; h = sz + 50
+    st = Image.new('RGBA', (w, h), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+    sd.rounded_rectangle([4, 4, w - 4, h - 4], 12, outline=col + (235,), width=8)
+    sd.text((30, 18), txt, font=f, fill=col + (235,))
+    st = st.rotate(ang, expand=True, resample=Image.BICUBIC)
+    im.paste(st, (int(cx - st.width / 2), int(cy - st.height / 2)), st)
+
 def build(spec, out):
+    global Y
+    STYLE = spec.get('style', 'classic')
+    Y = (255, 72, 60) if STYLE == 'casefile' else (255, 214, 0)
+    if STYLE == 'casefile':
+        lut = [np.clip(np.arange(256) * k, 0, 255).astype(np.uint8) for k in (0.78, 0.9, 1.0)]  # BGR-free: R,G,B multipliers applied below
     rnd = random.Random(spec.get('seed', 7))
     nv, pv = spec.get('narrator', 'am_michael'), spec.get('voices', {})
     segs = []  # (kind, text, audio, meta)
@@ -193,6 +211,9 @@ def build(spec, out):
         tt = fi / FPS
         g = bg(fi).astype(np.float32) * vig * 0.80
         frame = cv2.cvtColor(np.clip(g, 0, 255).astype(np.uint8), cv2.COLOR_GRAY2RGB)
+        if STYLE == 'casefile':  # aged-paper tint: warm, slightly faded
+            g8 = frame[:, :, 0]
+            frame = cv2.merge([cv2.LUT(g8, lut[2]), cv2.LUT(g8, lut[1]), cv2.LUT(g8, lut[0])])
         im = Image.fromarray(frame); d = ImageDraw.Draw(im)
         cur = None
         for k, txt, a, m, st, dd in tl:
@@ -201,7 +222,12 @@ def build(spec, out):
         ci_ = -1
         for k, txt, a, m, st, dd in tl:
             if st <= tt and 'i' in m: ci_ = m['i']
-        if tt < title_end:
+        if tt < title_end and STYLE == 'casefile':
+            draw_center(d, 470, spec.get('title_top', 'CASE FILES'), tw(84), (240, 228, 205))
+            draw_center(d, 590, spec['title_word'], font('Anton.ttf', 220), WHITE, 8)
+            draw_center(d, 850, spec.get('title_bottom', ''), tw(64), (240, 228, 205))
+            stamp(im, 'CLASSIFIED', W / 2, 1060, 90, -8)
+        elif tt < title_end:
             draw_center(d, 520, spec['title_top'], font('Anton.ttf', 92), WHITE)
             draw_center(d, 625, spec['title_word'], font('Anton.ttf', 230), Y, 8)
             draw_center(d, 880, spec['title_bottom'], font('Anton.ttf', 92), WHITE)
@@ -210,15 +236,22 @@ def build(spec, out):
                 d.rounded_rectangle([(W - w) / 2 - 22, 1000, (W + w) / 2 + 22, 1066], 10, fill=Y)
                 d.text(((W - w) / 2, 1006), spec['part'], font=f, fill=(0, 0, 0))
         else:
-            f = font('MontserratBlack.ttf', 34)
+            f = font('MontserratBlack.ttf', 34) if STYLE != 'casefile' else tw(34)
+            if STYLE == 'casefile' and ci_ >= 0:
+                d.text((70, 100), 'SUSPECTS', font=tw(30), fill=Y, stroke_width=2, stroke_fill=(0, 0, 0))
             for j in range(ci_ + 1):
                 d.text((70, 150 + j * 46), f"{j+1}. {names[j]}", font=f, fill=Y if j == ci_ else WHITE,
                        stroke_width=3, stroke_fill=(0, 0, 0))
         if cur and cur[0] == 'itemcard':
             k, m, st, dd = cur
             pp = min(1, (tt - st) / 0.25); s = 1.25 - 0.25 * pp
-            draw_center(d, 760, f"#{m['i']+1}", font('Anton.ttf', int(190 * s)), Y, 8)
-            draw_center(d, 990, names[m['i']], font('Anton.ttf', int(110 * s)), WHITE, 6)
+            if STYLE == 'casefile':
+                draw_center(d, 720, f"CASE #{m['i']+1:02d}", tw(int(96 * s)), (240, 228, 205), 6)
+                draw_center(d, 860, names[m['i']], font('Anton.ttf', int(120 * s)), WHITE, 6)
+                if tt - st > 0.35: stamp(im, 'IDENTIFIED', W / 2 + 150, 1110, 64, -12)
+            else:
+                draw_center(d, 760, f"#{m['i']+1}", font('Anton.ttf', int(190 * s)), Y, 8)
+                draw_center(d, 990, names[m['i']], font('Anton.ttf', int(110 * s)), WHITE, 6)
         for c0, c1, c, k, m, key in caps:
             if c0 <= tt < c1 + 0.05:
                 if k == 'phrase':
@@ -226,6 +259,12 @@ def build(spec, out):
                     fl = font('MontserratBlack.ttf', 30); w = d.textlength(lab, font=fl)
                     d.text(((W - w) / 2, 1150), lab, font=fl, fill=(200, 200, 200))
                     draw_words(d, 1200, c.split(), font('PlayfairItalic.ttf', 84), key, True)
+                elif m.get('fix') and STYLE in ('sayback', 'casefile'):
+                    lab = 'SAY THIS:' if STYLE == 'sayback' else 'COUNTER-MOVE:'
+                    fl = font('MontserratBlack.ttf', 34); w = d.textlength(lab, font=fl)
+                    d.rounded_rectangle([(W - w) / 2 - 16, 1118, (W + w) / 2 + 16, 1166], 8, fill=Y)
+                    d.text(((W - w) / 2, 1122), lab, font=fl, fill=(0, 0, 0))
+                    draw_words(d, 1190, c.upper().split(), font('MontserratBlack.ttf', 78), key)
                 else:
                     draw_words(d, 1180, c.upper().split(), font('MontserratBlack.ttf', 78), key)
                 break
