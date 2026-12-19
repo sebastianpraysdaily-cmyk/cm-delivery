@@ -1,16 +1,52 @@
-{"seed": 113, "music": "gnoss2", "title_top": "EVERY TYPE OF", "title_word": "MANIPULATOR", "title_bottom": "EXPLAINED", "part": "PART 11",
- "voices": {"m": "am_fenrir", "f": "af_heart"},
- "hook": "Every type of manipulator, explained. Part eleven. Number four is the one nobody suspects.",
+{
+ "seed": 113,
+ "music": "gnoss2",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "MANIPULATOR",
+ "title_bottom": "EXPLAINED",
+ "voices": {
+  "m": "am_fenrir",
+  "f": "af_heart"
+ },
+ "hook": "Every type of manipulator, explained. Number four is the one nobody suspects.",
  "items": [
-  {"name": "The Scorekeeper", "g": "f", "line": "After everything I've done for you?",
-   "what": "Every favor came with a receipt. Kindness turns into a debt you never agreed to.", "fix": "Real gifts don't come with invoices."},
-  {"name": "The Martyr", "g": "f", "line": "It's fine. I'll just do it myself, like always.",
-   "what": "They make you feel guilty for something you never did.", "fix": "Let them do it. The guilt is theirs."},
-  {"name": "The Fog Machine", "g": "m", "line": "I don't know why you're making this so complicated.",
-   "what": "They confuse the issue until you forget what you even asked.", "fix": "Repeat your first question, word for word."},
-  {"name": "The Helper", "g": "m", "line": "Let me handle it. You'll just mess it up.",
-   "what": "It looks like help. Slowly, you stop trusting yourself.", "fix": "Do it yourself, even if it's messy."},
-  {"name": "The Timer", "g": "m", "line": "Decide right now, or the offer's gone.",
-   "what": "Rushing you is the whole point. Pressure stops you from thinking.", "fix": "Anything real can wait a day."}],
- "rehook_after": 2, "rehook": "Number four is the one nobody suspects.",
- "end": "And once you see these, you'll notice every type of manipulator."}
+  {
+   "name": "The Scorekeeper",
+   "g": "f",
+   "line": "After everything I've done for you?",
+   "what": "Every favor came with a receipt. Kindness turns into a debt you never agreed to.",
+   "fix": "Real gifts don't come with invoices."
+  },
+  {
+   "name": "The Martyr",
+   "g": "f",
+   "line": "It's fine. I'll just do it myself, like always.",
+   "what": "They make you feel guilty for something you never did.",
+   "fix": "Let them do it. The guilt is theirs."
+  },
+  {
+   "name": "The Fog Machine",
+   "g": "m",
+   "line": "I don't know why you're making this so complicated.",
+   "what": "They confuse the issue until you forget what you even asked.",
+   "fix": "Repeat your first question, word for word."
+  },
+  {
+   "name": "The Helper",
+   "g": "m",
+   "line": "Let me handle it. You'll just mess it up.",
+   "what": "It looks like help. Slowly, you stop trusting yourself.",
+   "fix": "Do it yourself, even if it's messy."
+  },
+  {
+   "name": "The Timer",
+   "g": "m",
+   "line": "Decide right now, or the offer's gone.",
+   "what": "Rushing you is the whole point. Pressure stops you from thinking.",
+   "fix": "Anything real can wait a day."
+  }
+ ],
+ "rehook_after": 2,
+ "rehook": "Number four is the one nobody suspects.",
+ "end": "And once you see these, you'll notice every type of manipulator."
+}

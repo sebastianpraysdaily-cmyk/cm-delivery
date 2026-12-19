@@ -18,13 +18,13 @@ Sebastian's standing instruction: work independently, make executive decisions, 
 - Never reuse an item name in engine/used_items.txt; add new ones after rendering.
 
 ## 3. Make
-Write engine/eps/<name>.json like engine/eps/liar7.json (hook, 5 items {name, g (m/f voice), line, what, fix}, rehook, end loop line, part). ~150-170 words. Facts: no invented stats; advice-style claims only. No CTA at the end.
+Write engine/eps/<name>.json like engine/eps/liar7.json (hook, 5 items {name, g (m/f voice), line, what, fix}, rehook, end loop line). NO "part" field, never say "Part N" in hook, title, caption or on screen. ~150-170 words. Facts: no invented stats; advice-style claims only. No CTA at the end.
 Render: `A2=/home/claude/work/a2 MODELS=/home/claude/work python3 engine/make_short.py engine/eps/X.json out.mp4` (~3 min each).
 Check a contact sheet (ffmpeg fps=1/2.5 tile) for nudity, broken frames, readable captions.
 
 ## 4. Post (no approval needed — standing instruction)
 Copy to psych/, commit, push; vidiq_video_upload with the raw.githubusercontent URL at that commit.
-One draft per video with destinations INSTAGRAM 28729480330085758, TIKTOK _0002o9Tf1R9uCGHFpKWHpm6iOxTt5fWmeNq (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true), FACEBOOK_PAGES 1486804861184802 (caption ends with a "who does this remind you of" style question), YOUTUBE UCkx3qwhqdkwJwkhNGRI9VHQ (title "Every Type of X Explained Part N #shorts", privacyStatus public, categoryId 27, publishAt same time).
+One draft per video with destinations INSTAGRAM 28729480330085758, TIKTOK _0002o9Tf1R9uCGHFpKWHpm6iOxTt5fWmeNq (PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true), FACEBOOK_PAGES 1486804861184802 (caption ends with a "who does this remind you of" style question), YOUTUBE UCkx3qwhqdkwJwkhNGRI9VHQ (title "Every Type of X Explained #shorts" (NEVER "Part N" — every video must stand alone), privacyStatus public, categoryId 27, publishAt same time).
 Times (CT): video 1 at 11:00, video 2 at 19:00. Then vidiq_social_post_publish.
 YouTube: 3 uploads/day through vidIQ.
 

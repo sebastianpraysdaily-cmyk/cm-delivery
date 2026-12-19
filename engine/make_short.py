@@ -1,3 +1,4 @@
+import re
 """Vertical "Every Type of X Explained" Short renderer (rebuild, Dec 18 2026).
 
 usage: python3 make_short.py spec.json out.mp4
@@ -230,4 +231,7 @@ def build(spec, out):
 
 if __name__ == '__main__':
     spec = json.load(open(sys.argv[1]))
+    # Standalone rule (Dec 19): no 'Part N' anywhere — it wastes the first seconds and makes videos feel incomplete.
+    spec.pop('part', None)
+    spec['hook'] = re.sub(r'\s*Part [\w-]+\.', '', spec['hook'], flags=re.I).strip()
     print('done', round(build(spec, sys.argv[2]), 1))
