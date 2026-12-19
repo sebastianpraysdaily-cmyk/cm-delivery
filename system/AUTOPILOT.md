@@ -72,3 +72,12 @@ YouTube Partner Program needs watch hours: 500 subscribers and 3,000 watch hours
 - Facebook: FACEBOOK_GET_PAGE_POSTS (fields id,comments{id,created_time,message,from,comments{from}}) and reply with FACEBOOK_CREATE_COMMENT (object_id = comment id, account facebook_silvan-pygal). YouTube: vidIQ vidiq_video_comments, then vidiq_reply_to_comment. Instagram/TikTok: read with vidiq_instagram_comment_list / vidiq_tiktok_comment_list, and reply where a tool allows it.
 - Style: 1 short line, warm, in the channel voice. Mirror what they said ("got one at work" → "Every office has one 😅 which type?"). Ask a light follow-up question to keep the thread going. Never argue, diagnose, give medical/legal advice, sell, or use links. Skip spam, insults and anything about self-harm or abuse (flag those in the report instead).
 - Append each replied comment ID to system/comments_handled.txt and commit. Report the count in the daily brief.
+
+## Hook stack: required in every Short (added Dec 19)
+Every spec needs all three. The engine voices them (fields `hook`, `intensifier`, `rehooks`).
+1. **Hook (0–2s):** topic and a callout in one breath, with no "Part N" and no intro. "Every type of liar, explained. You've probably believed number five."
+2. **Hook intensifier (~2–4s):** one line right after the hook that raises the stakes or opens a loop the video pays off. Examples: "And the last one? Most people never catch it." / "If you've heard number two this week, pay attention." / "One of these is probably in your phone right now." It must be true to the video: the payoff it promises has to actually come.
+3. **Rehooks every ~15s:** `rehooks` = {"0": "...", "2": "..."} (spoken after items 1 and 3). Re-open the loop or tease what's coming: "Stay for number five, it's the one that hurts." / "Number four is the one nobody suspects." Keep each under 10 words and vary the wording between videos.
+- Visual rehooks already happen automatically: hard cut plus a punch-in on every #N card, a shot change every 1.5–2s, and the yellow list growing.
+- Ending: no call to action. The last line loops back into the hook.
+- Each morning, log which hook, intensifier and rehook lines ran in system/metrics.csv, then compare their 3-second hold and retention to find out which patterns win.

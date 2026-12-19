@@ -117,6 +117,11 @@ def build(spec, out):
     nv, pv = spec.get('narrator', 'am_michael'), spec.get('voices', {})
     segs = []  # (kind, text, audio, meta)
     segs.append(('hook', spec['hook'], tts(spec['hook'], nv, 1.05), {}))
+    # Hook intensifier (Dec 19): one line right after the hook that raises the stakes / opens a loop.
+    if spec.get('intensifier'):
+        segs.append(('say', spec['intensifier'], tts(spec['intensifier'], nv, 1.08), {'i': -1}))
+    rehooks = {int(k): v for k, v in spec.get('rehooks', {}).items()}
+    if spec.get('rehook'): rehooks.setdefault(spec.get('rehook_after', 2), spec['rehook'])
     for i, it in enumerate(spec['items']):
         segs.append(('itemcard', f"Number {['one','two','three','four','five','six'][i]}. {it['name']}.",
                      None, {'i': i}))
@@ -124,8 +129,8 @@ def build(spec, out):
         segs.append(('phrase', it['line'], tts(it['line'], pv.get(it.get('g', 'm'), 'am_fenrir'), 1.0), {'i': i}))
         segs.append(('say', it['what'], tts(it['what'], nv, 1.05), {'i': i}))
         segs.append(('say', it['fix'], tts(it['fix'], nv, 1.05), {'i': i, 'fix': True}))
-        if i == spec.get('rehook_after', 2) and spec.get('rehook'):
-            segs.append(('say', spec['rehook'], tts(spec['rehook'], nv, 1.05), {'i': i}))
+        if i in rehooks:
+            segs.append(('say', rehooks[i], tts(rehooks[i], nv, 1.08), {'i': i}))
     segs.append(('say', spec['end'], tts(spec['end'], nv, 1.05), {'i': len(spec['items']) - 1, 'end': True}))
     # timeline
     t = 0.0; tl = []
