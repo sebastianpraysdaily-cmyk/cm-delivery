@@ -1,6 +1,21 @@
 # "SO NOW I'M THE BAD GUY?": drama series bible (v1, Dec 20 2026)
 Telenovela-style short drama. Every episode stands alone (one fight, one tactic, one comeback), but a season-long secret runs underneath, so people follow to find out. **No calls to action, ever.** Following, sharing and commenting have to come from the story itself.
 
+
+## ⚠️ TONE UPDATE (Dec 20, from real data): POV comedy-drama, not melodrama
+Pulled the scripts of the biggest animated relationship shorts (GetAnyAPI, ~$0.01):
+- @bob.figures.it.out: 9.4M / 6.5M / 5.6M views, **326K / 225K / 204K shares**. A tiny everyday couple moment, told in SECOND PERSON ("Your girlfriend says *look* while you're driving"). Short alternating lines: their line → the narrator's dry inner reaction. A punchline every 3–5 s. Each beat a little worse. The last line reframes everything ("She wasn't checking on you. She was waiting for the test results.").
+- @sticktalesanimations (1.1M): escalation played for laughs. Every reveal is worse than the last, and the viewer is ahead of the characters.
+- @animated_shortstory (118K): our exact "2 a.m. his phone lights up" plot as serious melodrama + "comment below". It did ~1/80th of the views. **Melodrama + call to action loses.**
+**So every episode is now:**
+1. Line 1 = "Your [partner/mom/friend/boss] [did a small, relatable, infuriating thing]." The viewer is the main character.
+2. Alternate: character line → narrator's dry, sarcastic inner thought. A punchline every 3–5 s. No lecturing.
+3. Escalate: each manipulator line is worse than the last (quotes people have actually heard).
+4. One line max naming the tactic, said like a joke, not a lesson.
+5. The comeback, then the manipulator's deflated reaction, then a FINAL PUNCHLINE that reframes it (shareable: "that's SO him").
+6. The last half-line loops into line 1.
+The J secret stays as a light running gag/clue, not heavy melodrama.
+
 ## Cast (recurring = recognizable brand)
 - **MAYA** (28): kind, over-apologizes, slowly waking up. Voice: ref_af_bella. The audience is her.
 - **ALEX** (30): charming, never wrong, master of flipping blame. Voice: spencer_ref. People love to hate him.
