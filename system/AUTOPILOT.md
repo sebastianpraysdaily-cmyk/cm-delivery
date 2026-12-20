@@ -89,3 +89,14 @@ Every spec needs all three. The engine voices them (fields `hook`, `intensifier`
 - **C. PSYCHOLOGY OF PEOPLE WHO…** (backlog): one behavior, 3 hidden reasons, ~30s. This is the biggest outlier title pattern in the niche (visual-format-scan-2026-11-16). Needs a 3-item spec.
 - **D. WHICH ONE ARE YOU** (backlog): self-identification list (e.g. "every type of people-pleaser"), plus a comment question "which number are you?".
 - Never chase a format that breaks the brand look (same narrator voice, same B&W film world) or the content rules.
+
+## NEW FORMAT TEST: AI-scene "Mind Mechanics" (posted Dec 20, 2026)
+- **DARVO v6b**: vidIQ post df69cba0-2b7f-4004-b531-d4770e00f0b7. IG/TikTok/FB at 12:00 PM CT Dec 20; YouTube published Dec 20. Engine: engine/make_story2.py, spec engine/stories/darvo_v6b.json.
+- **Hook A/B**: DARVO v5b (calmer, 35s) as an Instagram TRIAL REEL (non-followers only), post 86c348fb-1282-4ac9-8eb3-b7d2bf933f8e, 1:00 PM CT Dec 20.
+- Pull both at 24h and 72h: views, avg watch %, shares, saves, follows, comments. Compare against the old-format baseline (Instagram 42–45 shares+saves per 1K views, 33–46% watched; Facebook best was 31.9K views). Report the winner in the daily brief.
+- Format rules that came out of the audit (claude/audit-darvo-v3-vs-outliers-2026-12-20.md):
+  - Open on lines people have actually heard (big quote on screen + voiced). No intro.
+  - Something unexpected every 5–8 s.
+  - Exact comeback line as the payoff, then a twist reaction.
+  - End with a share line that loops into the opening.
+  - Manipulators rotate gender.
