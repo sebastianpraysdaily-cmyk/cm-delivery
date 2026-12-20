@@ -1,0 +1,20 @@
+{"assets": "/home/claude/cm-delivery/rnd/ai_test", "music": "gnoss4", "accent": [255, 96, 82],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_darvo_v2",
+ "refs": {"narr": {"ref": "/home/claude/vox/stick_ref.wav", "ex": 0.55, "cfg": 0.45},
+          "alex": {"ref": "/home/claude/vox/spencer_ref.wav", "ex": 0.7, "cfg": 0.4},
+          "maya": {"ref": "/home/claude/vox/ref_af_bella.wav", "ex": 0.45, "cfg": 0.45}},
+ "keys": ["one", "you", "apologizing", "accident", "1997", "darvo", "deny", "attack", "reverse", "comforting", "gone", "one", "defend", "table"],
+ "segs": [
+  {"src": "clip1.mp4", "lines": [["narr", "You brought up one problem. And somehow, you ended up apologizing."]], "move": [1.0, 1.06, 0.5, 0.5, 0.5, 0.48]},
+  {"src": "book.jpg", "lines": [["narr", "That's not an accident. It's a three-step move, and psychologists have had a name for it since 1997."]], "move": [1.0, 1.18, 0.5, 0.55, 0.5, 0.68], "label": "1997"},
+  {"src": "s2.jpg", "lines": [["narr", "D. A. R. V. O. Deny. Attack. Reverse victim and offender."]], "move": [1.12, 1.0, 0.5, 0.5, 0.5, 0.5], "big": "DARVO"},
+  {"src": "deny.jpg", "lines": [["narr", "Step one. Deny."], ["alex", "That never happened. You're remembering it wrong."]], "move": [1.0, 1.12, 0.55, 0.45, 0.62, 0.42], "label": "DENY"},
+  {"src": "s2.jpg", "lines": [["narr", "Step two. Attack."], ["alex", "You're always so dramatic. This is why nobody can talk to you."]], "move": [1.0, 1.15, 0.4, 0.3, 0.42, 0.25], "label": "ATTACK"},
+  {"src": "s3.jpg", "lines": [["narr", "But step three is the one that actually gets you."]], "move": [1.0, 1.1, 0.5, 0.45, 0.5, 0.35]},
+  {"src": "s3.jpg", "lines": [["narr", "Reverse."], ["alex", "After everything I do for you? Wow."]], "move": [1.15, 1.3, 0.35, 0.45, 0.32, 0.5], "label": "REVERSE"},
+  {"src": "comfort.jpg", "lines": [["narr", "Now you're the one comforting them. And the problem you brought up? Gone."]], "move": [1.18, 1.0, 0.55, 0.65, 0.5, 0.5]},
+  {"src": "s4.jpg", "crop": [0.03, 0.1, 0.53, 0.6], "lines": [["narr", "Here's how you stop it. One sentence."]], "move": [1.0, 1.1, 0.5, 0.45, 0.5, 0.4]},
+  {"src": "s4.jpg", "lines": [["narr", "Don't defend yourself. Just say:"], ["maya", "I hear you. We can talk about your feelings, right after we finish my point."]], "move": [1.0, 1.08, 0.5, 0.5, 0.45, 0.45], "label": "SAY THIS"},
+  {"src": "s4.jpg", "crop": [0.25, 0.42, 0.75, 0.92], "lines": [["narr", "Name the move. And keep your problem on the table."]], "move": [1.0, 1.15, 0.5, 0.55, 0.5, 0.5]},
+  {"src": "s1.jpg", "lines": [["narr", "Because the next time you bring up one problem..."]], "move": [1.06, 1.0, 0.5, 0.48, 0.5, 0.5], "pad": 0.05}
+ ]}

@@ -74,7 +74,14 @@ def build(spec, out):
     for sg in spec['segs']:
         parts = []; seg_audio = []
         for v, txt in sg['lines']:
-            a = tts(txt, v, sg.get('speed', 1.0))
+            if v.startswith('file:'):  # pre-rendered line (e.g. Chatterbox), resampled to SR
+                a, sr0 = sf.read(v[5:], dtype='float32')
+                if a.ndim > 1: a = a.mean(1)
+                if sr0 != SR: a = np.interp(np.linspace(0, len(a), int(len(a) * SR / sr0), endpoint=False), np.arange(len(a)), a).astype(np.float32)
+                idx = np.where(np.abs(a) > 0.01)[0]; a = a[max(0, idx[0] - 600): idx[-1] + 2400]
+                a = a / (np.abs(a).max() + 1e-6) * 0.9
+            else:
+                a = tts(txt, v, sg.get('speed', 1.0))
             gap = np.zeros(int(0.12 * SR), np.float32)
             parts.append((txt, t + sum(len(x) for x in seg_audio) / SR, len(a) / SR))
             seg_audio += [a, gap]
