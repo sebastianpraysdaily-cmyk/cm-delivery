@@ -1,3 +1,4 @@
+# FOLLOW system/DRAMA_BIBLE.md for every new-format script (telenovela series). This file = the craft rules.
 # Current formula (v1, Dec 20 2026). Updated only when a test wins.
 1. 0–5 s: 3–4 lines people have actually heard, one per shot, big quote text in the middle of the screen, voiced by the character. No intro.
 2. 5–10 s: twist line ("He forgot her birthday… and she ended up comforting him").
@@ -5,7 +6,7 @@
 4. A blunt aside every 5–8 s ("He never once said sorry").
 5. Silence beat → "say this:" → the exact comeback line (the character says it).
 6. Twist reaction from the manipulator ("…Okay.").
-7. Share line that loops into the opening ("Send this to someone who's heard all three").
+7. NO call to action (Sebastian, Dec 20). The engagement comes from the story: cold-open quote people have heard (share), a moral grey moment (comment), a season clue (follow), a hidden clue under 1 s (replay), and a loop line that completes the first line.
 8. Look: AI kitchen scenes, a cut every ~2.5 s, push-ins, grain, lamp flicker, word-by-word captions, coral accent.
 9. Sound: stick-man narrator, character voices, tense → silence → warm piano, room tone, soft whooshes. Never loud.
 Length: 35–45 s. Captions ≤5 hashtags; Facebook caption = the quotes + "Who said these to you?"

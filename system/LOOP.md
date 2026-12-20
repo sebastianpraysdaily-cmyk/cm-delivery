@@ -6,7 +6,7 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 2. **Score.** Score = (shares + saves) per 1K views × watch %. Compare each post with the running average of its format. Mark the 24h and 72h verdicts in system/tests.csv.
 3. **Decide (one variable only).** If the last test has 72h data: keep the winner as the new default and write why in system/FORMULA.md. Pick the NEXT single variable from the test queue below. Never change two things at once.
 4. **Make 1 new-format video** (11 AM CT slot) with engine/make_story2.py. The script follows FORMULA.md, plus the one test variable.
-   - **Scripts:** new tactic each day; rotate who the manipulator is (male/female/parent/friend/boss); quote hooks people have actually heard; a blunt aside every 5–8 s; exact comeback; twist reaction; share line that loops.
+   - **Scripts:** write the next episode of system/DRAMA_BIBLE.md ("So Now I'm the Bad Guy?"), using its 9-beat structure: cold-open quote, intensifier, escalation, rehook twist, tea + Nia aside, moral grey moment, screenshot comeback, twist + season clue, loop line. NO call to action. Episodes 1–3 are fully scripted there; write the next ones in the same style, one J-secret clue each.
    - **Check before posting:** contact sheet, caption fit, loudness around -14 LUFS, file under 95 MB, no Fish free-plan images.
 5. **Keep the old format in the 7 PM slot** until the new format beats it on score for 5 posts in a row, then switch both slots.
 6. **Hook test:** every 3rd day, post a second hook version as an Instagram Trial Reel (non-followers) on the same day.
@@ -18,7 +18,7 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 - Write a 1-page "what changed this week" doc to the project (claude/weekly-research-YYYY-MM-DD.md), plus 3 new test ideas added to the queue.
 
 ## TEST QUEUE (in order; each runs 3 posts)
-1. Ending: share line vs. no share line
+1. Ending: season clue only vs. clue + hidden replay detail
 2. Hook: 4 rapid quotes vs. 1 quote + named twist
 3. Length: ~35 s vs. ~45 s vs. ~60 s
 4. Payoff: comeback + twist reaction vs. comeback only
