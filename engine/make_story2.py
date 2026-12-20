@@ -206,6 +206,9 @@ def build(spec, out):
         st = int(at * SR)
         if st < 0: sig = sig[-st:]; st = 0
         e = min(n, st + len(sig)); fx[st:e] += sig[:e - st]
+    if spec.get('ambience', True):  # quiet room tone so the scene feels like a real kitchen
+        bn = np.cumsum(rng.standard_normal(n).astype(np.float32)); bn -= np.convolve(bn, np.ones(4000) / 4000, 'same')
+        fx += (bn / (np.abs(bn).max() + 1e-6) * 0.012).astype(np.float32)
     for c in cuts:  # soft whoosh on every cut
         L = int(0.36 * SR); nz = np.convolve(rng.standard_normal(L).astype(np.float32), np.ones(36) / 36, 'same')
         put(nz * np.exp(-np.linspace(-2.2, 2.2, L) ** 2) * 0.045, c - 0.18)
@@ -239,7 +242,7 @@ def build(spec, out):
     sf.write(out + '.vo.wav', vo, SR); sf.write(out + '.fx.wav', fx, SR); sf.write(out + '.mu.wav', mus, SR)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmpv, '-i', out + '.vo.wav', '-i', out + '.fx.wav', '-i', out + '.mu.wav',
         '-filter_complex',
-        '[1:a]aresample=48000,acompressor=threshold=0.1:ratio=3:attack=5:release=120,asplit[v1][v2];'
+        '[1:a]aresample=48000,acompressor=threshold=0.1:ratio=3:attack=5:release=120,aecho=0.85:0.4:35|60:0.10|0.06,asplit[v1][v2];'
         '[3:a]aresample=48000[m];[m][v1]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[md];'
         '[2:a]aresample=48000[f];[v2][md][f]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]',
         '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.2f}', '-movflags', '+faststart', out], check=True)
