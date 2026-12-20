@@ -1,0 +1,16 @@
+{"assets": "/home/claude/cm-delivery/rnd/ai_test", "music": "gnoss4", "accent": [255, 96, 82],
+ "keys": ["one", "apologizing", "darvo", "deny", "attack", "reverse", "them", "gone", "defend", "box", "1997"],
+ "segs": [
+  {"src": "clip1.mp4", "lines": [["am_michael", "You brought up one problem. Somehow, you ended up apologizing."]], "move": [1.0, 1.06, 0.5, 0.5, 0.5, 0.48]},
+  {"src": "book.jpg", "lines": [["am_michael", "That move has a name. A psychologist named it in 1997."]], "move": [1.0, 1.18, 0.5, 0.55, 0.5, 0.68], "label": "1997"},
+  {"src": "s2.jpg", "lines": [["am_michael", "It's called DARVO. Deny. Attack. Reverse victim and offender."]], "move": [1.12, 1.0, 0.5, 0.5, 0.5, 0.5], "big": "DARVO"},
+  {"src": "deny.jpg", "lines": [["am_michael", "Step one. Deny."], ["am_fenrir", "That never happened."]], "move": [1.0, 1.12, 0.55, 0.45, 0.62, 0.42], "label": "DENY"},
+  {"src": "s2.jpg", "lines": [["am_michael", "Step two. Attack."], ["am_fenrir", "You're always so dramatic."]], "move": [1.0, 1.15, 0.4, 0.3, 0.42, 0.25], "label": "ATTACK"},
+  {"src": "s3.jpg", "lines": [["am_michael", "And step three is the one that gets you."]], "move": [1.0, 1.1, 0.5, 0.45, 0.5, 0.35]},
+  {"src": "s3.jpg", "lines": [["am_michael", "Reverse."], ["am_fenrir", "After everything I do for you?"]], "move": [1.15, 1.3, 0.35, 0.45, 0.32, 0.5], "label": "REVERSE"},
+  {"src": "comfort.jpg", "lines": [["am_michael", "Now you're comforting them. And your problem? Gone."]], "move": [1.18, 1.0, 0.55, 0.65, 0.5, 0.5]},
+  {"src": "s4.jpg", "crop": [0.03, 0.1, 0.53, 0.6], "lines": [["am_michael", "Here's how to stop it, in one sentence."]], "move": [1.0, 1.1, 0.5, 0.45, 0.5, 0.4]},
+  {"src": "s4.jpg", "lines": [["am_michael", "Don't defend. Say:"], ["af_bella", "We can talk about how you feel. Right after we finish my point."]], "move": [1.0, 1.08, 0.5, 0.5, 0.45, 0.45], "label": "SAY THIS"},
+  {"src": "s4.jpg", "crop": [0.25, 0.42, 0.75, 0.92], "lines": [["am_michael", "Name the move. Keep the box on the table."]], "move": [1.0, 1.15, 0.5, 0.55, 0.5, 0.5]},
+  {"src": "s1.jpg", "lines": [["am_michael", "Because next time you bring up one problem..."]], "move": [1.06, 1.0, 0.5, 0.48, 0.5, 0.5], "pad": 0.05}
+ ]}
