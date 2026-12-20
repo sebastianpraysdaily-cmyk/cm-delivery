@@ -162,6 +162,17 @@ def build(spec, out):
         if s.get('flash') and lt < 0.22:
             a = (1 - lt / 0.22) * 0.55; f32 = f32 * (1 - a) + np.array(s['flash'][::-1], np.float32) * a
         fr = np.clip(f32, 0, 255).astype(np.uint8)
+        if s.get('title'):  # first-second title card: list of [text, highlight_word_index or -1]
+            for li, (txt, hw) in enumerate(s['title']):
+                key = ('ttl', txt, hw)
+                if key not in ovl:
+                    ws = txt.split(); sz = 118
+                    while True:
+                        im_ = text_img(ws, ImageFont.truetype(ANTON, sz), hw if hw >= 0 else None, acc, stroke=10)
+                        if im_.shape[1] <= 1020 or sz <= 70: break
+                        sz -= 6
+                    ovl[key] = im_
+                blend(fr, ovl[key], W / 2, 300 + li * 135, 1.0 + 0.12 * max(0, 1 - lt / 0.15))
         if s.get('big'):
             key = ('big', s['big'])
             if key not in ovl: ovl[key] = text_img([s['big']], ImageFont.truetype(ANTON, 300), stroke=10)

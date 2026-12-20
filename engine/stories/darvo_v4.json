@@ -1,0 +1,556 @@
+{
+ "assets": "/home/claude/cm-delivery/rnd/ai_test",
+ "music": "gnoss1",
+ "music2": "gymno1",
+ "switch": 12,
+ "accent": [
+  255,
+  96,
+  82
+ ],
+ "tracker": [
+  "DENY",
+  "ATTACK",
+  "REVERSE"
+ ],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_darvo_v3",
+ "refs": {
+  "narr": {
+   "ref": "/home/claude/vox/stick_ref.wav",
+   "ex": 0.6,
+   "cfg": 0.45
+  },
+  "alex": {
+   "ref": "/home/claude/vox/spencer_ref.wav",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  "maya": {
+   "ref": "/home/claude/vox/ref_af_bella.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "segs": [
+  {
+   "shots": [
+    {
+     "src": "clip1.mp4",
+     "move": [
+      1.0,
+      1.06,
+      0.5,
+      0.55,
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_df36711942.wav",
+     "There's a three-step trick that makes you apologize for their mistake."
+    ]
+   ],
+   "title": [
+    [
+     "THE 3-STEP TRICK",
+     -1
+    ],
+    [
+     "THAT MAKES YOU",
+     2
+    ],
+    [
+     "APOLOGIZE",
+     -1
+    ]
+   ],
+   "pad": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.55,
+      0.5,
+      1.0,
+      0.95
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/maya_dd55a3736b.wav",
+     "It hurt when you forgot my birthday."
+    ]
+   ],
+   "pad": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "move": [
+      1.15,
+      1.0,
+      0.35,
+      0.3,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_f7777f61b6.wav",
+     "Wow. So now I'm the bad guy?"
+    ]
+   ],
+   "shake": 9,
+   "pad": 0.15
+  },
+  {
+   "shots": [
+    {
+     "src": "book.jpg",
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.55,
+      0.5,
+      0.6
+     ],
+     "w": 1
+    },
+    {
+     "src": "book.jpg",
+     "crop": [
+      0.2,
+      0.4,
+      0.8,
+      1.0
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_22750d58a5.wav",
+     "If that's how your fights end, you didn't overreact. Psychologists named this move in 1997."
+    ]
+   ],
+   "label": "1997"
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.15,
+      0.2,
+      0.75,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.4,
+      0.45,
+      0.35,
+      0.42
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_342ba242c0.wav",
+     "Your problem is this box. Watch where it goes."
+    ]
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "move": [
+      1.12,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_817dcf4007.wav",
+     "It's called DARVO."
+    ]
+   ],
+   "big": "DARVO",
+   "flash": [
+    255,
+    96,
+    82
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "deny.jpg",
+     "move": [
+      1.0,
+      1.08,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "deny.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1.3
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_7c079dfe89.wav",
+     "Step one. Deny."
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_ddb18a0da1.wav",
+     "That never happened. You're remembering it wrong."
+    ]
+   ],
+   "label": "DENY",
+   "step": 0
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "move": [
+      1.0,
+      1.1,
+      0.4,
+      0.3,
+      0.4,
+      0.28
+     ],
+     "w": 1
+    },
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.0,
+      0.1,
+      0.5,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.55,
+      0.45
+     ],
+     "w": 1.4
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_ac640fd6c1.wav",
+     "Step two. Attack."
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_235ef2760f.wav",
+     "You're always so dramatic. This is why nobody can talk to you."
+    ]
+   ],
+   "label": "ATTACK",
+   "step": 1,
+   "shake": 6
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.45,
+      0.5,
+      0.3
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_080ba09030.wav",
+     "But step three is the one nobody sees coming."
+    ]
+   ],
+   "mus": 0.35,
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.2,
+      0.05,
+      0.75,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.0,
+      0.3,
+      0.5,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.45,
+      0.5,
+      0.5
+     ],
+     "w": 1.3
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_6147e9061c.wav",
+     "Reverse."
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_51759ac8fd.wav",
+     "After everything I do for you? Wow."
+    ]
+   ],
+   "label": "REVERSE",
+   "step": 2,
+   "flash": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "comfort.jpg",
+     "move": [
+      1.12,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1.2
+    },
+    {
+     "src": "comfort.jpg",
+     "crop": [
+      0.3,
+      0.5,
+      0.75,
+      0.95
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.5,
+      0.5,
+      0.55
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_6112b94f38.wav",
+     "Now you're comforting them. And your box? Gone."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_32beda29c1.wav",
+     "Here's the sentence."
+    ]
+   ],
+   "pre": 0.6,
+   "mus": 0.0
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "move": [
+      1.0,
+      1.06,
+      0.5,
+      0.5,
+      0.45,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.08,
+      0.5,
+      0.45,
+      0.5,
+      0.42
+     ],
+     "w": 1.6
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_7089c9690f.wav",
+     "Tonight, when they say, so I'm the bad guy? Don't defend yourself. Say:"
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/maya_e502221241.wav",
+     "I hear you. We can talk about your feelings, right after we finish my point."
+    ]
+   ],
+   "label": "SAY THIS"
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.25,
+      0.42,
+      0.75,
+      0.92
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.55,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_0e37ca619f.wav",
+     "Name the move. Put your box back on the table."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "move": [
+      1.08,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_830069a162.wav",
+     "Send this to someone who always ends up apologizing."
+    ]
+   ],
+   "pad": 0.05
+  }
+ ]
+}
