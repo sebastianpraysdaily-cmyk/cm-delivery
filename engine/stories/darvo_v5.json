@@ -1,0 +1,381 @@
+{
+ "assets": "/home/claude/cm-delivery/rnd/ai_test",
+ "music": "gnoss1",
+ "music2": "gymno1",
+ "switch": 9,
+ "accent": [
+  255,
+  96,
+  82
+ ],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_darvo_v3",
+ "refs": {
+  "narr": {
+   "ref": "/home/claude/vox/stick_ref.wav",
+   "ex": 0.6,
+   "cfg": 0.45
+  },
+  "alex": {
+   "ref": "/home/claude/vox/spencer_ref.wav",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  "maya": {
+   "ref": "/home/claude/vox/ref_af_bella.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "segs": [
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "move": [
+      1.15,
+      1.0,
+      0.35,
+      0.3,
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_1fba7f7d60.wav",
+     "So now I'm the bad guy?"
+    ]
+   ],
+   "title": [
+    [
+     "\"SO NOW I'M",
+     -1
+    ],
+    [
+     "THE BAD GUY?\"",
+     1
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true,
+   "shake": 8,
+   "pad": 0.05,
+   "gap": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "deny.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_a0493cb8e9.wav",
+     "That never happened."
+    ]
+   ],
+   "title": [
+    [
+     "\"THAT NEVER",
+     -1
+    ],
+    [
+     "HAPPENED.\"",
+     0
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true,
+   "pad": 0.05,
+   "gap": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.0,
+      0.1,
+      0.5,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_0a165006b3.wav",
+     "You're always so dramatic."
+    ]
+   ],
+   "title": [
+    [
+     "\"YOU'RE ALWAYS",
+     -1
+    ],
+    [
+     "SO DRAMATIC.\"",
+     1
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true,
+   "shake": 5,
+   "pad": 0.05,
+   "gap": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.0,
+      0.3,
+      0.5,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.45,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/alex_0dc77c910a.wav",
+     "After everything I do for you?"
+    ]
+   ],
+   "title": [
+    [
+     "\"AFTER EVERYTHING",
+     -1
+    ],
+    [
+     "I DO FOR YOU?\"",
+     3
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true,
+   "pad": 0.1,
+   "gap": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "comfort.jpg",
+     "move": [
+      1.12,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_64a179d99b.wav",
+     "If you've heard all three, and somehow you're the one apologizing..."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "move": [
+      1.12,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_e6c3fad4ee.wav",
+     "you just got DARVO'd."
+    ]
+   ],
+   "big": "DARVO",
+   "flash": [
+    255,
+    96,
+    82
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "book.jpg",
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.55,
+      0.5,
+      0.62
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_9b76b73a10.wav",
+     "Deny. Attack. Reverse the victim and the offender. A psychologist named it in 1997."
+    ]
+   ],
+   "label": "1997"
+  },
+  {
+   "shots": [
+    {
+     "src": "comfort.jpg",
+     "crop": [
+      0.3,
+      0.5,
+      0.75,
+      0.95
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.5,
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_9af30c250c.wav",
+     "It works because you stop talking about what they did, and start defending yourself."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_190d847646.wav",
+     "Next time, don't defend. Say this:"
+    ]
+   ],
+   "pre": 0.5,
+   "mus": 0.0
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "move": [
+      1.0,
+      1.06,
+      0.5,
+      0.5,
+      0.45,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.08,
+      0.5,
+      0.45,
+      0.5,
+      0.42
+     ],
+     "w": 1.6
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/maya_e502221241.wav",
+     "I hear you. We can talk about your feelings, right after we finish my point."
+    ]
+   ],
+   "label": "SAY THIS"
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "move": [
+      1.08,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_darvo_v3/narr_1111144b92.wav",
+     "Send this to someone who's heard all three."
+    ]
+   ],
+   "pad": 0.05
+  }
+ ]
+}

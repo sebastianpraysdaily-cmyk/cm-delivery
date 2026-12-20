@@ -102,6 +102,7 @@ def build(spec, out):
     # ---------- captions (chunk + active word) ----------
     caps = []
     for s in segs:
+        if s.get('nocap'): continue
         for txt, st, d in s['parts']:
             wt = word_times(txt, d)
             for c, a, b in chunks(wt, maxw=3, maxc=18):
@@ -172,7 +173,7 @@ def build(spec, out):
                         if im_.shape[1] <= 1020 or sz <= 70: break
                         sz -= 6
                     ovl[key] = im_
-                blend(fr, ovl[key], W / 2, 300 + li * 135, 1.0 + 0.12 * max(0, 1 - lt / 0.15))
+                blend(fr, ovl[key], W / 2, s.get('title_y', 300) + li * 135, 1.0 + 0.12 * max(0, 1 - lt / 0.15))
         if s.get('big'):
             key = ('big', s['big'])
             if key not in ovl: ovl[key] = text_img([s['big']], ImageFont.truetype(ANTON, 300), stroke=10)
