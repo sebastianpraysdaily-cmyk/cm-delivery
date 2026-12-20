@@ -46,3 +46,24 @@ collected_utc,ep,platform,views,likes,comments
 2026-12-19T12:00Z,hooks:case_manip1,hook,"Every type of manipulator, exposed. You've met number two.",,,
 2026-12-19T12:00Z,hooks:case_manip1,intensifier,"And number four? Almost nobody calls it out.",,,
 2026-12-19T12:00Z,hooks:case_manip1,rehooks,"Number two is the one people stay for. / Stay for number five. It flips the whole fight.",,,
+2026-12-20T12:00Z,liar8,yt,1499,65,,
+2026-12-20T12:00Z,fakefriend4,yt,1326,62,,
+2026-12-20T12:00Z,case_manip1,yt,758,52,,
+2026-12-20T12:00Z,liar7,yt,1347,59,,
+2026-12-20T12:00Z,manip11,yt,563,25,,
+2026-12-20T12:00Z,liar8,fb,268,2,0,0
+2026-12-20T12:00Z,fakefriend4,fb,305,3,0,0
+2026-12-20T12:00Z,case_manip1,fb,245,1,0,0
+2026-12-20T12:00Z,liar8_carousel,fb,8,0,0,0
+2026-12-20T12:00Z,liar7,fb,381,6,1,1
+2026-12-20T12:00Z,liar5,fb,32941,1034,10,185
+2026-12-20T12:00Z,followers,fb,968,,,
+2026-12-20T12:00Z,followers,ig,234,,,
+2026-12-20T12:00Z,followers,tt,82,,,
+2026-12-20T12:00Z,followers,yt,98,,,
+2026-12-20T12:00Z,hooks:liar9,hook,"Every type of liar, explained. Number two will sound familiar.",,,
+2026-12-20T12:00Z,hooks:liar9,intensifier,"And number five? It sounds like a favor.",,,
+2026-12-20T12:00Z,hooks:liar9,rehooks,"Number two is next. You've heard it. / Wait for five. It flips the whole lie.",,,
+2026-12-20T12:00Z,hooks:sayback_liar1,hook,"What to say back to every type of liar. Save number four for later.",,,
+2026-12-20T12:00Z,hooks:sayback_liar1,intensifier,"And the last one? It ends the argument in one sentence.",,,
+2026-12-20T12:00Z,hooks:sayback_liar1,rehooks,"Number two is the one people freeze on. / Stay for five. It shuts the door.",,,

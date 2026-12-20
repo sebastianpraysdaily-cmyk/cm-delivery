@@ -1,0 +1,30 @@
+{
+ "seed": 131,
+ "music": "gymno1",
+ "style": "sayback",
+ "title_top": "WHAT TO SAY BACK TO",
+ "title_word": "LIARS",
+ "title_bottom": "EVERY TYPE",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "What to say back to every type of liar. Save number four for later.",
+ "intensifier": "And the last one? It ends the argument in one sentence.",
+ "items": [
+  {"name": "The Guilt Flipper", "g": "f", "line": "I can't believe you'd think I'd lie.",
+   "what": "Now you're the one defending yourself.",
+   "fix": "I'm not accusing you. I'm asking."},
+  {"name": "The Selective Memory", "g": "m", "line": "I don't remember saying that.",
+   "what": "If it never happened, there's nothing to discuss.",
+   "fix": "Okay. Then let's agree on what's true now."},
+  {"name": "The Rusher", "g": "m", "line": "Why does it matter? It's done.",
+   "what": "They want the topic closed before you get answers.",
+   "fix": "It matters to me. That's why I'm asking."},
+  {"name": "The Just Kidding", "g": "f", "line": "Relax, I was obviously joking.",
+   "what": "The joke label lets them say it and take it back.",
+   "fix": "Then tell me what you actually meant."},
+  {"name": "The Crowd Caller", "g": "m", "line": "Everyone else thinks you're overreacting.",
+   "what": "Invisible people are suddenly on their side.",
+   "fix": "Then let's leave everyone else out of this."}
+ ],
+ "rehooks": {"0": "Number two is the one people freeze on.", "2": "Stay for five. It shuts the door."},
+ "end": "Say it calmly. Every type of liar runs out of moves."
+}

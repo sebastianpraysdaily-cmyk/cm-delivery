@@ -1,0 +1,29 @@
+{
+ "seed": 99,
+ "music": "gnoss1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number two will sound familiar.",
+ "intensifier": "And number five? It sounds like a favor.",
+ "items": [
+  {"name": "The Vague One", "g": "f", "line": "I was just out with some people.",
+   "what": "No names, no places. A vague answer can't be checked.",
+   "fix": "Ask one specific question. Then just listen."},
+  {"name": "The Question Dodger", "g": "m", "line": "Why would you even ask me that?",
+   "what": "Answering a question with a question buys them time.",
+   "fix": "Repeat your question, calmly, word for word."},
+  {"name": "The Honestly", "g": "f", "line": "Honestly? I had no idea.",
+   "what": "When honesty needs an announcement, listen a little closer.",
+   "fix": "Ignore the label. Check the story."},
+  {"name": "The Busy One", "g": "m", "line": "Can we talk later? I'm slammed.",
+   "what": "Later never comes. The question just fades away.",
+   "fix": "Pick a time together. Then bring it back."},
+  {"name": "The Protector", "g": "m", "line": "I only lied to protect you.",
+   "what": "The lie turns into a favor, and you're supposed to say thanks.",
+   "fix": "Say, next time, protect me with the truth."}
+ ],
+ "rehooks": {"0": "Number two is next. You've heard it.", "2": "Wait for five. It flips the whole lie."},
+ "end": "Now listen again. Every type of liar sounds like this."
+}
