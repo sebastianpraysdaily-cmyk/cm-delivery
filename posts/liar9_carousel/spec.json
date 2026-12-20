@@ -1,0 +1,8 @@
+{"slides":[
+ {"type":"cover","img":"iago.jpg","top":["5 MORE"],"big":["LIARS"],"sub":"and the line that gives each one away","swipe":true},
+ {"type":"item","n":1,"img":"aic_mask.jpg","name":"The Vague One","quote":"I was just out with some people.","means":"No names, no places. A vague answer can't be checked.","do":"Ask one specific question. Then just listen."},
+ {"type":"item","n":2,"img":"conjurer.jpg","name":"The Question Dodger","quote":"Why would you even ask me that?","means":"Answering a question with a question buys them time.","do":"Repeat your question, calmly, word for word."},
+ {"type":"item","n":3,"img":"goya_sleep.jpg","name":"The Honestly","quote":"Honestly? I had no idea.","means":"When honesty needs an announcement, listen a little closer.","do":"Ignore the label. Check the story."},
+ {"type":"item","n":4,"img":"aic_shadow.jpg","name":"The Busy One","quote":"Can we talk later? I'm slammed.","means":"Later never comes. The question just fades away.","do":"Pick a time together. Then bring it back."},
+ {"type":"item","n":5,"img":"judas.jpg","name":"The Protector","quote":"I only lied to protect you.","means":"The lie turns into a favor, and you're supposed to say thanks.","do":"Say: next time, protect me with the truth."},
+ {"type":"end","img":"hammershoi2.jpg","text":"YOU'VE HEARD AT LEAST ONE OF THESE.","sub":"Who said it to you?"}]}
