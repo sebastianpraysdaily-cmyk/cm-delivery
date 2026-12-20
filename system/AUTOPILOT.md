@@ -100,3 +100,5 @@ Every spec needs all three. The engine voices them (fields `hook`, `intensifier`
   - Exact comeback line as the payoff, then a twist reaction.
   - End with a share line that loops into the opening.
   - Manipulators rotate gender.
+
+## >>> READ system/LOOP.md FIRST. It overrides older format instructions here for the 11 AM slot. <<<

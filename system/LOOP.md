@@ -1,0 +1,32 @@
+# The improvement loop (Mind Mechanics format). Read by the daily autopilot.
+Goal: every video beats the last one on the numbers, one change at a time, until there's a repeatable formula.
+
+## DAILY (5:47 AM CT run)
+1. **Measure.** Pull every post from the last 3 days on all 4 platforms: views, avg watch %, 3s hold (where available), shares, saves, comments, follows. Append one row per post per platform to system/metrics.csv with its "variables" column (hook type, length, ending, voice, topic, test id).
+2. **Score.** Score = (shares + saves) per 1K views × watch %. Compare each post with the running average of its format. Mark the 24h and 72h verdicts in system/tests.csv.
+3. **Decide (one variable only).** If the last test has 72h data: keep the winner as the new default and write why in system/FORMULA.md. Pick the NEXT single variable from the test queue below. Never change two things at once.
+4. **Make 1 new-format video** (11 AM CT slot) with engine/make_story2.py. The script follows FORMULA.md, plus the one test variable.
+   - **Scripts:** new tactic each day; rotate who the manipulator is (male/female/parent/friend/boss); quote hooks people have actually heard; a blunt aside every 5–8 s; exact comeback; twist reaction; share line that loops.
+   - **Check before posting:** contact sheet, caption fit, loudness around -14 LUFS, file under 95 MB, no Fish free-plan images.
+5. **Keep the old format in the 7 PM slot** until the new format beats it on score for 5 posts in a row, then switch both slots.
+6. **Hook test:** every 3rd day, post a second hook version as an Instagram Trial Reel (non-followers) on the same day.
+7. **Report:** 5 lines to Sebastian: what posted, what won, what changed, what's next, plus Today's Note.
+
+## WEEKLY (Sunday run): research
+- Outlier scan with Composio GetAnyAPI (~$0.10/week): find 10 new psychology/relationship outliers from small accounts (views at least 5x followers, last 14 days) on TikTok/IG; pull transcripts and stats.
+- Extract into system/HOOK_BANK.md: first lines, "lines people hear", asides, endings and share triggers. Mark each as VERIFIED with a link.
+- Write a 1-page "what changed this week" doc to the project (claude/weekly-research-YYYY-MM-DD.md), plus 3 new test ideas added to the queue.
+
+## TEST QUEUE (in order; each runs 3 posts)
+1. Ending: share line vs. no share line
+2. Hook: 4 rapid quotes vs. 1 quote + named twist
+3. Length: ~35 s vs. ~45 s vs. ~60 s
+4. Payoff: comeback + twist reaction vs. comeback only
+5. Narrator energy: calm vs. blunt/savage asides
+6. Topic: romantic partner vs. parent vs. friend vs. boss
+7. Format: parable/fable (rats-in-the-well style) vs. story
+
+## LIMITS (don't break)
+- **New scene images:** nothing from Fish's free plan in posted videos (personal-use only). Until Sebastian buys Fish Plus or vidIQ credits refill (Jan 15), reuse the 4 vidIQ kitchen scenes + clip1 with new crops and moves. Flag in the report when a video looked repetitive.
+- **Voices:** Chatterbox with assets/voice_refs; set up with engine/setup.sh.
+- **Spending:** no credits or money without Sebastian's OK. GetAnyAPI under $0.25/week is pre-approved for research.
