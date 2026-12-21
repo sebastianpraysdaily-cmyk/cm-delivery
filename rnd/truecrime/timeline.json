@@ -1,0 +1,86 @@
+{
+ "T": 41.80485416666667,
+ "segs": [
+  {
+   "i": 0,
+   "role": "disp",
+   "text": "Nine one one. What's your emergency?",
+   "start": 0.6,
+   "end": 2.713
+  },
+  {
+   "i": 1,
+   "role": "maya",
+   "text": "He forgot my birthday.",
+   "start": 2.963,
+   "end": 4.058
+  },
+  {
+   "i": 2,
+   "role": "narr",
+   "text": "December fourteenth. Eleven fifty two P M. A woman made a call she never thought she'd have to make.",
+   "start": 4.958,
+   "end": 11.271
+  },
+  {
+   "i": 3,
+   "role": "disp",
+   "text": "Okay ma'am. Are you safe right now?",
+   "start": 11.721,
+   "end": 13.822
+  },
+  {
+   "i": 4,
+   "role": "maya",
+   "text": "I don't know. Somehow, I'm the one apologizing.",
+   "start": 14.072,
+   "end": 17.088
+  },
+  {
+   "i": 5,
+   "role": "disp",
+   "text": "Ma'am. Where is he now?",
+   "start": 17.388,
+   "end": 18.554
+  },
+  {
+   "i": 6,
+   "role": "maya",
+   "text": "He's asking what's for dinner.",
+   "start": 18.804,
+   "end": 20.259
+  },
+  {
+   "i": 7,
+   "role": "narr",
+   "text": "Investigators would later find the same pattern in thousands of homes.",
+   "start": 21.159,
+   "end": 25.593
+  },
+  {
+   "i": 8,
+   "role": "narr",
+   "text": "First, he denied it. Then, he attacked. Then, he became the victim.",
+   "start": 25.893,
+   "end": 31.004
+  },
+  {
+   "i": 9,
+   "role": "narr",
+   "text": "Detectives have a name for it. DARVO.",
+   "start": 31.504,
+   "end": 33.749
+  },
+  {
+   "i": 10,
+   "role": "narr",
+   "text": "The suspect has not been charged. He is, however, still asking about dinner.",
+   "start": 34.549,
+   "end": 40.605
+  }
+ ],
+ "stingers": [
+  4.138,
+  33.199000000000005
+ ]
+}
