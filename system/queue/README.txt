@@ -1,5 +1,2 @@
-ep1_birthday.mp4 -> drafted for Dec 21 11AM CT (vidIQ post 9f95cb33), needs Sebastian's go
-ep2_favor.mp4 -> for Dec 22 11AM CT
-
-YOUTUBE PENDING: vidIQ post 9f95cb33-8f7b-4e4e-92e7-8832006cbcba, publicationId 58fe4c6d-a372-4ec8-9d7a-36da0564ae4d (EP1). Sebastian approved (Dec 20 'Go'). Hit the daily YouTube cap; publish it on the next autopilot run (after 08:00Z), with publishAt moved to a future time.
-IG+FB EP1 scheduled Dec 21 17:00Z. TikTok EP1 NOT sent: waiting on Sebastian's TikTok privacy/comment/music choice.
+ep1_birthday.mp4 -> POSTED Dec 21 11AM CT on IG/FB/TikTok (scheduled 17:00Z) + YouTube 3LYFWOBM3pw. vidIQ post 9f95cb33.
+ep2_favor.mp4 -> for Dec 22 11AM CT (psych/ai/ep2_favor.mp4, 61.8s, 72 MB). Caption: 'The Favor' + cold-open quote "You still have a truck, right?"... NOTE: fakefriend5 (Dec 21 7PM) also uses the truck line; for EP2 use "Heyyy! I miss you so much!" as the caption quote.

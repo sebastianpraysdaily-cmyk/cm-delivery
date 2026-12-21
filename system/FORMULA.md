@@ -10,3 +10,6 @@
 8. Look: AI kitchen scenes, a cut every ~2.5 s, push-ins, grain, lamp flicker, word-by-word captions, coral accent.
 9. Sound: stick-man narrator, character voices, tense → silence → warm piano, room tone, soft whooshes. Never loud.
 Length: 35–45 s. Captions ≤5 hashtags; Facebook caption = the quotes + "Who said these to you?"
+
+## Test log
+- Dec 21 (test T1, 3 posts): TONE. POV comedy (EP1 The Birthday, EP2, EP3) vs melodrama quote-stack (DARVO v6b, Dec 20). Same DARVO/fake-friend topics. DARVO v6b at ~40h: IG 126 views 0 shares 0 saves 19% watched; TT 114 views 0 shares; FB 301 views 0 shares; YT 36. Old format same window: fakefriend4 TT 930 views 30 shares; sayback_liar1 IG 3 saves 1 share, 28% watched. New format 0/1 wins vs old so far. After T1, run LOOP queue #1 (ending).
