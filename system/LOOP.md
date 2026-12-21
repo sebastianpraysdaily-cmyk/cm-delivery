@@ -33,5 +33,5 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 
 ## CASE FILE format (true-crime / 911), added Dec 21
 - Engine: rnd/truecrime/pizza/render.py (re-voiced) and rnd/truecrime/volusia/ (real audio). Pace: narration atempo 1.12-1.15, short gaps.
-- REAL AUDIO RULE: use 911 audio ONLY from the agency's OWN official channel or website (sheriff/police/city account). Never from news stations, Storyful, or other creators (Content ID claims). Import via vidiq_video_upload (YouTube link, free). Transcribe with faster-whisper; show only lines whisper confirms; cut out any victim screaming or graphic parts.
+- REAL AUDIO ONLY (Sebastian Dec 21: re-voiced calls feel robotic). REAL AUDIO RULE: use 911 audio ONLY from the agency's OWN official channel or website (sheriff/police/city account). Never from news stations, Storyful, or other creators (Content ID claims). Import via vidiq_video_upload (YouTube link, free). Transcribe with faster-whisper; show only lines whisper confirms; cut out any victim screaming or graphic parts.
 - Choose cases with a clever or hopeful outcome. Skip graphic violence, children, open court cases. Leave out suspect names and anything about immigration/politics. Credit the agency on the last screen. Never contact agencies (Sebastian's rule).

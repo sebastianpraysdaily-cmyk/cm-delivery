@@ -6,3 +6,5 @@ CASE FILE TEST (approved by Sebastian Dec 21 "run some tests on my socials"):
 - Case #1 Pizza Call (RE-VOICED): vidIQ post f8efb003-f20c-4e77-b73a-0df3f41cef81. IG+FB scheduled Dec 22 23:30Z. YOUTUBE PENDING publicationId 20f7b0c1-9a87-4a88-9e80-60690d6e8112: publish on the next run after 08:00Z Dec 22 (daily YT cap hit Dec 21).
 - TikTok for both NOT sent: waiting on Sebastian's TikTok privacy/comment/music choice.
 - Judge at 24h and 72h vs the old-format control posted the same day: views, shares/views, avg watch. Report "Case File vs old format" in the daily report. Need 5 Case Files before deciding.
+
+Dec 21: Case #1 Pizza (re-voiced) CANCELLED by Sebastian ("robotic"). Real audio only from now on.
