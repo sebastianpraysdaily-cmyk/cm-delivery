@@ -1,0 +1,29 @@
+{
+ "seed": 57,
+ "music": "gymno3",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "FAKE FRIEND",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of fake friend, explained. Number two is in your group chat.",
+ "intensifier": "And number five? You'd never call them fake.",
+ "items": [
+  {"name": "The Taker", "g": "f", "line": "You still have a truck, right?",
+   "what": "They remember your number only when they need a favor.",
+   "fix": "Notice what they ask for, and what they never offer."},
+  {"name": "The Group Chat Ghost", "g": "m", "line": "Haha yeah, totally.",
+   "what": "They read every message and answer none of yours.",
+   "fix": "Invest where the replies come back."},
+  {"name": "The Competitor", "g": "f", "line": "Oh, I was going to do that too.",
+   "what": "Your good news feels like their bad news.",
+   "fix": "Watch their face, not their words, when you win."},
+  {"name": "The Roaster", "g": "m", "line": "Relax, it was a joke.",
+   "what": "The jokes always land on you, and always in front of people.",
+   "fix": "Say it plainly: that wasn't funny to me."},
+  {"name": "The Fair-Weather Friend", "g": "f", "line": "Let me know if you need anything!",
+   "what": "They say it often. You ask once, and they're busy.",
+   "fix": "Remember who showed up on the bad day."}
+ ],
+ "rehooks": {"0": "Number two is the quiet one. Everyone has one.", "2": "Wait for five. It sounds like kindness."},
+ "end": "Now you know who's in your group chat."
+}
