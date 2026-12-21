@@ -30,3 +30,8 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 - **New scene images:** nothing from Fish's free plan in posted videos (personal-use only). Until Sebastian buys Fish Plus or vidIQ credits refill (Jan 15), reuse the 4 vidIQ kitchen scenes + clip1 with new crops and moves. Flag in the report when a video looked repetitive.
 - **Voices:** Chatterbox with assets/voice_refs; set up with engine/setup.sh.
 - **Spending:** no credits or money without Sebastian's OK. GetAnyAPI under $0.25/week is pre-approved for research.
+
+## CASE FILE format (true-crime / 911), added Dec 21
+- Engine: rnd/truecrime/pizza/render.py (re-voiced) and rnd/truecrime/volusia/ (real audio). Pace: narration atempo 1.12-1.15, short gaps.
+- REAL AUDIO RULE: use 911 audio ONLY from the agency's OWN official channel or website (sheriff/police/city account). Never from news stations, Storyful, or other creators (Content ID claims). Import via vidiq_video_upload (YouTube link, free). Transcribe with faster-whisper; show only lines whisper confirms; cut out any victim screaming or graphic parts.
+- Choose cases with a clever or hopeful outcome. Skip graphic violence, children, open court cases. Leave out suspect names and anything about immigration/politics. Credit the agency on the last screen. Never contact agencies (Sebastian's rule).
