@@ -3,7 +3,7 @@ from scipy.signal import butter,sosfilt,resample_poly
 SR=48000
 L=json.load(open('lines.json'))
 def load(i,r):
-    a,sr=sf.read(f'vo/{i:02d}_{r}.wav'); a=a if a.ndim==1 else a.mean(1)
+    a,sr=sf.read(f'vo_fast/{i:02d}_{r}.wav'); a=a if a.ndim==1 else a.mean(1)
     if sr!=SR: a=resample_poly(a,SR,sr)
     # trim silence
     idx=np.where(np.abs(a)>0.01)[0]; a=a[max(0,idx[0]-800):idx[-1]+2400]
@@ -11,8 +11,8 @@ def load(i,r):
 def phone(a):
     a=sosfilt(butter(4,[320,3300],'bandpass',fs=SR,output='sos'),a)
     a=np.tanh(a*2.2)/np.tanh(2.2); return a*0.9
-gaps={0:0.2,1:0.3,2:0.9,3:0.4,4:0.25,5:0.25,6:0.5,7:0.6,8:0.25,9:0.8,10:0.4,11:0.5,12:0.8}
-t=0.6; segs=[]; parts=[]
+gaps={0:0.12,1:0.15,2:0.6,3:0.25,4:0.12,5:0.12,6:0.3,7:0.35,8:0.12,9:0.5,10:0.25,11:0.3,12:0.6}
+t=0.3; segs=[]; parts=[]
 for i,(r,txt) in enumerate(L):
     a=load(i,r)
     if r in('disp','maya'): a=phone(a)

@@ -1,100 +1,100 @@
 {
- "T": 51.68150000000001,
+ "T": 44.47922916666666,
  "segs": [
   {
    "i": 0,
    "role": "disp",
    "text": "Oregon nine one one.",
-   "start": 0.6,
-   "end": 2.04
+   "start": 0.3,
+   "end": 1.606
   },
   {
    "i": 1,
    "role": "maya",
    "text": "I would like to order a pizza.",
-   "start": 2.24,
-   "end": 3.695
+   "start": 1.726,
+   "end": 3.026
   },
   {
    "i": 2,
    "role": "disp",
    "text": "You called nine one one to order a pizza?",
-   "start": 3.995,
-   "end": 6.261
+   "start": 3.176,
+   "end": 5.215
   },
   {
    "i": 3,
    "role": "narr",
    "text": "November thirteenth, twenty nineteen. Oregon, Ohio. Fourteen years on the job, and this dispatcher had never gotten a call like this.",
-   "start": 7.161,
-   "end": 15.435
+   "start": 5.815,
+   "end": 13.226
   },
   {
    "i": 4,
    "role": "maya",
    "text": "Uh, yeah.",
-   "start": 15.835,
-   "end": 16.799
+   "start": 13.476,
+   "end": 14.362
   },
   {
    "i": 5,
    "role": "disp",
    "text": "This is the wrong number to call for a pizza.",
-   "start": 17.049,
-   "end": 19.631
+   "start": 14.482,
+   "end": 16.813
   },
   {
    "i": 6,
    "role": "maya",
    "text": "No, no, no. You're not understanding me.",
-   "start": 19.881,
-   "end": 22.865
+   "start": 16.933,
+   "end": 19.622
   },
   {
    "i": 7,
    "role": "narr",
    "text": "And then, he understood.",
-   "start": 23.365,
-   "end": 24.19
+   "start": 19.922,
+   "end": 20.665
   },
   {
    "i": 8,
    "role": "disp",
    "text": "I'm getting it now. Is the other guy still there?",
-   "start": 24.79,
-   "end": 27.612
+   "start": 21.015,
+   "end": 23.542
   },
   {
    "i": 9,
    "role": "maya",
    "text": "Yes. I need a large pizza.",
-   "start": 27.862,
-   "end": 30.028
+   "start": 23.662,
+   "end": 25.62
   },
   {
    "i": 10,
    "role": "narr",
    "text": "A man was hurting her mother. She couldn't say it out loud. So she ordered a pizza.",
-   "start": 30.828,
-   "end": 35.974
+   "start": 26.12,
+   "end": 30.739
   },
   {
    "i": 11,
    "role": "narr",
    "text": "He sent officers with their sirens off. The man was arrested for domestic violence.",
-   "start": 36.374,
-   "end": 41.344
+   "start": 30.989,
+   "end": 35.441
   },
   {
    "i": 12,
    "role": "narr",
    "text": "Here's the part nobody tells you. Pizza is not an official code. It worked because one dispatcher refused to hang up.",
-   "start": 41.844,
-   "end": 50.282
+   "start": 35.741,
+   "end": 43.279
   }
  ],
  "stingers": [
-  6.341,
-  24.27
+  5.295,
+  20.744999999999997
  ]
 }
