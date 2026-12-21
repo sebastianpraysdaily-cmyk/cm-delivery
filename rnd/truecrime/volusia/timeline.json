@@ -1,0 +1,113 @@
+{
+ "T": 55.45802083333333,
+ "segs": [
+  {
+   "i": 0,
+   "role": "disp",
+   "text": "911, what is the address of your emergency?",
+   "start": 0.3,
+   "end": 3.1
+  },
+  {
+   "i": 1,
+   "role": "maya",
+   "text": "Yeah, I would like to order a pizza.",
+   "start": 3.1,
+   "end": 5.3
+  },
+  {
+   "i": 2,
+   "role": "disp",
+   "text": "Are you aware you're calling 911?",
+   "start": 5.55,
+   "end": 8.25
+  },
+  {
+   "i": 3,
+   "role": "narr",
+   "text": "Volusia County, Florida. A woman is being held in a field by a man she knows. She can't say it out loud. So she orders a pizza.",
+   "start": 8.5,
+   "end": 16.453
+  },
+  {
+   "i": 4,
+   "role": "disp",
+   "text": "How many people are there?",
+   "start": 16.803,
+   "end": 18.803
+  },
+  {
+   "i": 5,
+   "role": "maya",
+   "text": "Just me and him.",
+   "start": 19.503,
+   "end": 21.503
+  },
+  {
+   "i": 6,
+   "role": "disp",
+   "text": "Do you have any weapons?",
+   "start": 21.503,
+   "end": 23.503
+  },
+  {
+   "i": 7,
+   "role": "maya",
+   "text": "No.",
+   "start": 23.503,
+   "end": 24.403
+  },
+  {
+   "i": 8,
+   "role": "narr",
+   "text": "She couldn't give an address. She was somewhere in the fern fields outside Pierson. So dispatchers tracked her phone.",
+   "start": 24.653,
+   "end": 29.761
+  },
+  {
+   "i": 9,
+   "role": "maya",
+   "text": "I would like to order extra cheese pizza.",
+   "start": 30.111,
+   "end": 33.111
+  },
+  {
+   "i": 10,
+   "role": "disp",
+   "text": "Are you hurt?",
+   "start": 33.361,
+   "end": 35.361
+  },
+  {
+   "i": 11,
+   "role": "maya",
+   "text": "Yeah.",
+   "start": 35.361,
+   "end": 37.261
+  },
+  {
+   "i": 12,
+   "role": "disp",
+   "text": "I'm going to get help out there to you.",
+   "start": 37.511,
+   "end": 40.061
+  },
+  {
+   "i": 13,
+   "role": "narr",
+   "text": "Deputies searched the fields on foot. They followed the sound of loud music. They found her, and they took him into custody.",
+   "start": 40.311,
+   "end": 46.984
+  },
+  {
+   "i": 14,
+   "role": "narr",
+   "text": "The sheriff said he was proud of her for keeping her wits. Pizza isn't an official code. It worked because she stayed calm, and they kept listening.",
+   "start": 47.334,
+   "end": 54.508
+  }
+ ],
+ "stingers": [
+  8.3
+ ]
+}
