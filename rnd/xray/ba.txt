@@ -1,0 +1,12 @@
+74.11166666666666
+0 dep 0.3 3.3 ...your name ain't Peter, and I know you
+1 narr 3.55 9.435 A fake Microsoft scammer called a sherif
+2 dep 9.785 16.585 You're telling me you're from Windows, b
+3 scam 18.485 19.585 Microsoft. Microsoft.
+4 dep 19.585 24.285 Okay, well that makes a little more sens
+5 scam 24.535 30.535 ...the flag key and hold it down, and th
+6 scam 30.785 33.585 Yeah, you can see the run window, run bo
+7 scam 33.835 46.335 It is your computer internal external ap
+8 dep 46.585 53.185 So this recording is actually going to g
+9 dep 53.435 63.535 Microsoft, as well as other computer or 
+10 narr 63.785 73.162 Three tactics. A name you trust. Control

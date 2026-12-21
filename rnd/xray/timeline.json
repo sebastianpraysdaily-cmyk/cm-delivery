@@ -1,0 +1,92 @@
+{
+ "T": 74.11166666666666,
+ "segs": [
+  {
+   "i": 0,
+   "role": "dep",
+   "text": "...your name ain't Peter, and I know you're not calling from Microsoft.",
+   "tag": null,
+   "start": 0.3,
+   "end": 3.3
+  },
+  {
+   "i": 1,
+   "role": "narr",
+   "text": "A fake Microsoft scammer called a sheriff's office. The deputy played dumb. Let's X-ray the call.",
+   "start": 3.55,
+   "end": 9.435
+  },
+  {
+   "i": 2,
+   "role": "dep",
+   "text": "You're telling me you're from Windows, but I don't understand. I thought Windows... it's an operating system.",
+   "tag": null,
+   "start": 9.785,
+   "end": 16.585
+  },
+  {
+   "i": 3,
+   "role": "scam",
+   "text": "Microsoft. Microsoft.",
+   "tag": "AUTHORITY",
+   "start": 18.485,
+   "end": 19.585
+  },
+  {
+   "i": 4,
+   "role": "dep",
+   "text": "Okay, well that makes a little more sense, if you're from Microsoft.",
+   "tag": null,
+   "start": 19.585,
+   "end": 24.285
+  },
+  {
+   "i": 5,
+   "role": "scam",
+   "text": "...the flag key and hold it down, and then you need to press letter R. R as in robot.",
+   "tag": "CONTROL",
+   "start": 24.535,
+   "end": 30.535
+  },
+  {
+   "i": 6,
+   "role": "scam",
+   "text": "Yeah, you can see the run window, run box.",
+   "tag": null,
+   "start": 30.785,
+   "end": 33.585
+  },
+  {
+   "i": 7,
+   "role": "scam",
+   "text": "It is your computer internal external application security services... the administrative part of your computer, which is called your computer backbone.",
+   "tag": "CONFUSION",
+   "start": 33.835,
+   "end": 46.335
+  },
+  {
+   "i": 8,
+   "role": "dep",
+   "text": "So this recording is actually going to go up on our website, genius, because you actually called the sheriff's department.",
+   "tag": null,
+   "start": 46.585,
+   "end": 53.185
+  },
+  {
+   "i": 9,
+   "role": "dep",
+   "text": "...they're not just going to call you out of the blue, or email you out of the blue, saying you have a virus.",
+   "tag": null,
+   "start": 53.435,
+   "end": 63.535
+  },
+  {
+   "i": 10,
+   "role": "narr",
+   "text": "Three tactics. A name you trust. Control of your screen. Words you don't understand. If a call does all three, hang up.",
+   "start": 63.785,
+   "end": 73.162
+  }
+ ],
+ "stingers": []
+}
