@@ -1,0 +1,611 @@
+{
+ "assets": "/home/claude/cm-delivery/rnd/ai_test",
+ "music": "gnoss1",
+ "music2": "gymno1",
+ "switch": 14,
+ "accent": [
+  255,
+  96,
+  82
+ ],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_ep2",
+ "refs": {
+  "narr": {
+   "ref": "assets/voice_refs/stick_ref.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  "alex": {
+   "ref": "assets/voice_refs/spencer_ref.wav",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  "maya": {
+   "ref": "assets/voice_refs/ref_af_bella.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "segs": [
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.0,
+      0.25,
+      0.55,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_604c4992b5.wav",
+     "Your best friend only calls when she needs something."
+    ]
+   ],
+   "title": [
+    [
+     "SHE ONLY CALLS",
+     -1
+    ],
+    [
+     "WHEN SHE NEEDS",
+     2
+    ]
+   ],
+   "title_y": 300,
+   "pad": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.1,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_a9576799fb.wav",
+     "And tonight, your phone rings."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_e0fcfa4254.wav",
+     "Heyyy! I miss you so much!"
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_1be7aeb9ce.wav",
+     "She hasn't missed you since March."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.1,
+      1.2,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_ecfca69b8b.wav",
+     "Random question. You still have a truck, right?"
+    ]
+   ],
+   "title": [
+    [
+     "\"YOU STILL HAVE",
+     -1
+    ],
+    [
+     "A TRUCK, RIGHT?\"",
+     3
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.3,
+      0.4,
+      1.0,
+      1.0
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_50430713a8.wav",
+     "And there it is."
+    ]
+   ],
+   "shake": 5
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_d78ed403ee.wav",
+     "I'm moving Saturday. It'll take like an hour, tops."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.15,
+      0.0,
+      0.85,
+      0.7
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.4,
+      0.5,
+      0.3
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_bdb88b935d.wav",
+     "It will not take an hour. It has never once taken an hour."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/alex_4a2e2530ff.wav",
+     "I actually have plans Saturday."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": null,
+     "move": [
+      1.15,
+      1.0,
+      0.35,
+      0.3,
+      0.45,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_5d323579a3.wav",
+     "Wow. I thought we were close."
+    ]
+   ],
+   "shake": 7,
+   "flash": [
+    255,
+    255,
+    255
+   ],
+   "title": [
+    [
+     "\"I THOUGHT",
+     -1
+    ],
+    [
+     "WE WERE CLOSE.\"",
+     2
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_ff7867b973.wav",
+     "You are close. Every time she moves."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.45,
+      0.3,
+      1.0,
+      0.85
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_4637726ff4.wav",
+     "Saturday. Nine hours later."
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_f8ec33c6e1.wav",
+     "You're literally the best. I'd do the same for you."
+    ]
+   ],
+   "mus": 0.4
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.1,
+      1.2,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_5f6b0d6ded.wav",
+     "Last month you asked her for a ride to the airport. She left you on read. It is still on read."
+    ]
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_abf69640c4.wav",
+     "That is a one way friendship. She gets the favors. You get the heyyy."
+    ]
+   ],
+   "big": "ONE-WAY",
+   "flash": [
+    255,
+    96,
+    82
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_6118fcb442.wav",
+     "Next time, try this."
+    ]
+   ],
+   "pre": 0.5,
+   "mus": 0.0
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/alex_b2005dd046.wav",
+     "I can't this weekend. Hope the move goes great."
+    ]
+   ],
+   "label": "SAY THIS"
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.4,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/maya_6eccf97907.wav",
+     "...Oh. Okay."
+    ]
+   ],
+   "pad": 0.3
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.47,
+      0.05,
+      1.0,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_3785439fc2.wav",
+     "Two days later, she posted a moving day video. Thanking her movers. Who she paid."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.08,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep2/narr_b82eb67816.wav",
+     "So next time your phone rings..."
+    ]
+   ],
+   "pad": 0.02
+  }
+ ]
+}

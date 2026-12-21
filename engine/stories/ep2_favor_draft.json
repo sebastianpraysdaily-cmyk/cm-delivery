@@ -1,0 +1,611 @@
+{
+ "assets": "/home/claude/cm-delivery/rnd/ai_test",
+ "music": "gnoss1",
+ "music2": "gymno1",
+ "switch": 14,
+ "accent": [
+  255,
+  96,
+  82
+ ],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_ep2",
+ "refs": {
+  "narr": {
+   "ref": "assets/voice_refs/stick_ref.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  "alex": {
+   "ref": "assets/voice_refs/spencer_ref.wav",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  "maya": {
+   "ref": "assets/voice_refs/ref_af_bella.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "segs": [
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.0,
+      0.25,
+      0.55,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "Your best friend only calls when she needs something."
+    ]
+   ],
+   "title": [
+    [
+     "SHE ONLY CALLS",
+     -1
+    ],
+    [
+     "WHEN SHE NEEDS",
+     2
+    ]
+   ],
+   "title_y": 300,
+   "pad": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.1,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "And tonight, your phone rings."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "maya",
+     "Heyyy! I miss you so much!"
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "She hasn't missed you since March."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.1,
+      1.2,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "maya",
+     "Random question. You still have a truck, right?"
+    ]
+   ],
+   "title": [
+    [
+     "\"YOU STILL HAVE",
+     -1
+    ],
+    [
+     "A TRUCK, RIGHT?\"",
+     3
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.3,
+      0.4,
+      1.0,
+      1.0
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "And there it is."
+    ]
+   ],
+   "shake": 5
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "maya",
+     "I'm moving Saturday. It'll take like an hour, tops."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.15,
+      0.0,
+      0.85,
+      0.7
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.4,
+      0.5,
+      0.3
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "It will not take an hour. It has never once taken an hour."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "alex",
+     "I actually have plans Saturday."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": null,
+     "move": [
+      1.15,
+      1.0,
+      0.35,
+      0.3,
+      0.45,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "maya",
+     "Wow. I thought we were close."
+    ]
+   ],
+   "shake": 7,
+   "flash": [
+    255,
+    255,
+    255
+   ],
+   "title": [
+    [
+     "\"I THOUGHT",
+     -1
+    ],
+    [
+     "WE WERE CLOSE.\"",
+     2
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "You are close. Every time she moves."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.45,
+      0.3,
+      1.0,
+      0.85
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "Saturday. Nine hours later."
+    ],
+    [
+     "maya",
+     "You're literally the best. I'd do the same for you."
+    ]
+   ],
+   "mus": 0.4
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.1,
+      1.2,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "Last month you asked her for a ride to the airport. She left you on read. It is still on read."
+    ]
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "That is a one way friendship. She gets the favors. You get the heyyy."
+    ]
+   ],
+   "big": "ONE-WAY",
+   "flash": [
+    255,
+    96,
+    82
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "Next time, try this."
+    ]
+   ],
+   "pre": 0.5,
+   "mus": 0.0
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "alex",
+     "I can't this weekend. Hope the move goes great."
+    ]
+   ],
+   "label": "SAY THIS"
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.4,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "maya",
+     "...Oh. Okay."
+    ]
+   ],
+   "pad": 0.3
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.47,
+      0.05,
+      1.0,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "Two days later, she posted a moving day video. Thanking her movers. Who she paid."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.08,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "narr",
+     "So next time your phone rings..."
+    ]
+   ],
+   "pad": 0.02
+  }
+ ]
+}
