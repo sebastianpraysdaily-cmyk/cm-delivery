@@ -1,0 +1,554 @@
+{
+ "assets": "/home/claude/cm-delivery/rnd/ai_test",
+ "music": "gnoss1",
+ "music2": "gymno1",
+ "switch": 13,
+ "accent": [
+  255,
+  96,
+  82
+ ],
+ "voice_dir": "/home/claude/cm-delivery/rnd/voice_ep1",
+ "refs": {
+  "narr": {
+   "ref": "assets/voice_refs/stick_ref.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  "alex": {
+   "ref": "assets/voice_refs/spencer_ref.wav",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  "maya": {
+   "ref": "assets/voice_refs/ref_af_bella.wav",
+   "ex": 0.55,
+   "cfg": 0.45
+  }
+ },
+ "segs": [
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.0,
+      0.25,
+      0.55,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_c42d4222a4.wav",
+     "Your boyfriend forgot your birthday."
+    ]
+   ],
+   "title": [
+    [
+     "HE FORGOT",
+     -1
+    ],
+    [
+     "YOUR BIRTHDAY",
+     1
+    ]
+   ],
+   "title_y": 300,
+   "pad": 0.05
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.1,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_4311846f0c.wav",
+     "So you bring it up. Gently. Like a hostage negotiator."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/maya_c875e4af80.wav",
+     "Hey... did you forget something yesterday?"
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.15,
+      1.0,
+      0.35,
+      0.3,
+      0.45,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/alex_d5b13b5cc6.wav",
+     "Wow. So now I'm the bad guy?"
+    ]
+   ],
+   "shake": 7,
+   "title": [
+    [
+     "\"SO NOW I'M",
+     -1
+    ],
+    [
+     "THE BAD GUY?\"",
+     1
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_2187974d69.wav",
+     "Fascinating. You asked a question. He heard a lawsuit."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.1,
+      1.2,
+      0.5,
+      0.45,
+      0.5,
+      0.4
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/alex_2937536b9c.wav",
+     "I didn't forget. I just didn't want to make it a whole thing."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": [
+      0.3,
+      0.4,
+      1.0,
+      1.0
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_b362aafa20.wav",
+     "It was a whole thing. It was your birthday."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.0,
+      0.3,
+      0.5,
+      0.8
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/alex_0477b2f45f.wav",
+     "After everything I do for you?"
+    ]
+   ],
+   "flash": [
+    255,
+    255,
+    255
+   ],
+   "title": [
+    [
+     "\"AFTER EVERYTHING",
+     -1
+    ],
+    [
+     "I DO FOR YOU?\"",
+     3
+    ]
+   ],
+   "title_y": 760,
+   "nocap": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.15,
+      0.0,
+      0.85,
+      0.7
+     ],
+     "move": [
+      1.0,
+      1.15,
+      0.5,
+      0.4,
+      0.5,
+      0.3
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_f2bc18d219.wav",
+     "You try to remember everything he does. Your brain loads for a while. Nothing comes up."
+    ]
+   ],
+   "mus": 0.4
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": null,
+     "move": [
+      1.12,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_5399c5a148.wav",
+     "Three minutes later..."
+    ],
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/maya_aa6546f069.wav",
+     "I'm sorry, I didn't mean to..."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s3.jpg",
+     "crop": [
+      0.45,
+      0.3,
+      1.0,
+      0.85
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_3659cb97b3.wav",
+     "Wait. Why are you sorry? You're the one with no cake."
+    ]
+   ],
+   "riser": true
+  },
+  {
+   "shots": [
+    {
+     "src": "s2.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_8f22ac13f1.wav",
+     "That's DARVO. Deny, attack, then play the victim."
+    ]
+   ],
+   "big": "DARVO",
+   "flash": [
+    255,
+    96,
+    82
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_6118fcb442.wav",
+     "Next time, try this."
+    ]
+   ],
+   "pre": 0.5,
+   "mus": 0.0
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": null,
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    },
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.03,
+      0.1,
+      0.53,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1.4
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/maya_39c858b7a2.wav",
+     "I'm not apologizing for asking a question."
+    ]
+   ],
+   "label": "SAY THIS"
+  },
+  {
+   "shots": [
+    {
+     "src": "s4.jpg",
+     "crop": [
+      0.47,
+      0.05,
+      1.0,
+      0.6
+     ],
+     "move": [
+      1.0,
+      1.12,
+      0.5,
+      0.4,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/alex_9c31cfa457.wav",
+     "...Okay."
+    ]
+   ],
+   "pad": 0.3
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": [
+      0.5,
+      0.25,
+      1.0,
+      0.75
+     ],
+     "move": [
+      1.0,
+      1.1,
+      0.5,
+      0.5,
+      0.5,
+      0.45
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_d1bdcf9eba.wav",
+     "He said okay. Then he asked what's for dinner."
+    ]
+   ]
+  },
+  {
+   "shots": [
+    {
+     "src": "s1.jpg",
+     "crop": null,
+     "move": [
+      1.08,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "w": 1
+    }
+   ],
+   "lines": [
+    [
+     "file:/home/claude/cm-delivery/rnd/voice_ep1/narr_3c8de1d70f.wav",
+     "So next year, when he forgets..."
+    ]
+   ],
+   "pad": 0.02
+  }
+ ]
+}
