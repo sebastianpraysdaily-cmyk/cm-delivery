@@ -1,3 +1,4 @@
+import sys as _s; _s.path.insert(0,'..'); import nightfx
 import json,numpy as np,cv2,subprocess,textwrap,soundfile as sf,math,random,sys
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS=1080,1920,30
@@ -92,13 +93,18 @@ def scene_call(t,upto):
         d.text((70,y),lab+':',font=mono(40),fill=col); y+=60
         for ln in lines: d.text((70,y),ln,font=mono(66),fill=(245,245,245) if lab=='CALLER' else (215,222,235)); y+=78
         y+=30
+    if t<3.6:
+        a1,a2=('SHE CALLED 911','TO ORDER A PIZZA.'); f=anton(130); e=min(1,t/0.25)
+        for k,(tx,col) in enumerate(((a1,(255,255,255)),(a2,(255,214,90)))):
+            w=d.textlength(tx,font=f); x=(W-w)/2; y=1380+k*170
+            d.rectangle([x-24,y-6,x+w+24,y+165],fill=(0,0,0,int(215*e))); d.text((x,y),tx,font=f,fill=col)
     cur=seg_at(t)
     if cur and cur['role']=='narr': caption(d,cur['text'],prog_of(cur,t),y=1760)
     return im
+NB=nightfx.make_bg('city')
 def scene_open(t,s):
-    im=night.copy(); d=ImageDraw.Draw(im); ph=math.sin(t*7)
-    ov=Image.new('RGBA',(W,H),(220,30,40,int(32*max(0,ph))) if ph>0 else (30,60,230,int(32*max(0,-ph)))); im.alpha_composite(ov)
-    txt='NOV 13, 2019  ·  OREGON, OHIO'; k=int(max(0,(t-(s['start']-0.5))/0.06)); f=mono(58); w=d.textlength(txt,font=f); d.text(((W-w)/2,640),txt[:k],font=f,fill=(240,240,240))
+    im=Image.fromarray(nightfx.fx(NB,t)).convert('RGBA'); d=ImageDraw.Draw(im)
+    txt='NOV 13, 2019  ·  OREGON, OHIO'; k=int(max(0,(t-(s['start']-0.5))/0.06)); f=mono(50); w=d.textlength(txt,font=f); d.text(((W-w)/2,640),txt[:k],font=f,fill=(240,240,240))
     if k>=len(txt): f2=mono(40); l2='BASED ON A REAL 911 CALL'; w2=d.textlength(l2,font=f2); d.text(((W-w2)/2,740),l2,font=f2,fill=(255,190,80))
     caption(d,s['text'],prog_of(s,t),y=1500); return im
 def scene_board(t):
