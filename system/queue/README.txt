@@ -1,2 +1,8 @@
 ep1_birthday.mp4 -> POSTED Dec 21 11AM CT on IG/FB/TikTok (scheduled 17:00Z) + YouTube 3LYFWOBM3pw. vidIQ post 9f95cb33.
 ep2_favor.mp4 -> for Dec 22 11AM CT (psych/ai/ep2_favor.mp4, 61.8s, 72 MB). Caption: 'The Favor' + cold-open quote "You still have a truck, right?"... NOTE: fakefriend5 (Dec 21 7PM) also uses the truck line; for EP2 use "Heyyy! I miss you so much!" as the caption quote.
+
+CASE FILE TEST (approved by Sebastian Dec 21 "run some tests on my socials"):
+- Case #2 The Field (REAL audio): vidIQ post 77ea835c-a5be-4f5f-97c1-837a6ab445b6. YT published Dec 21; IG+FB scheduled Dec 21 23:30Z.
+- Case #1 Pizza Call (RE-VOICED): vidIQ post f8efb003-f20c-4e77-b73a-0df3f41cef81. IG+FB scheduled Dec 22 23:30Z. YOUTUBE PENDING publicationId 20f7b0c1-9a87-4a88-9e80-60690d6e8112: publish on the next run after 08:00Z Dec 22 (daily YT cap hit Dec 21).
+- TikTok for both NOT sent: waiting on Sebastian's TikTok privacy/comment/music choice.
+- Judge at 24h and 72h vs the old-format control posted the same day: views, shares/views, avg watch. Report "Case File vs old format" in the daily report. Need 5 Case Files before deciding.
