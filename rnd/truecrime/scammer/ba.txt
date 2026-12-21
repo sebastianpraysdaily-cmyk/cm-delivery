@@ -1,0 +1,12 @@
+65.78797916666666
+0 maya 0.3 4.7 We scam people. You know that very well.
+1 narr 4.95 10.4 This is real. A scammer left a voicemail
+2 disp 10.75 20.85 The message says that it is from the IRS
+3 disp 20.85 27.95 And I need to return their phone call im
+4 disp 28.2 35.8 You would think that I would be familiar
+5 narr 36.05 37.515 So he called them back.
+6 disp 37.865 40.865 Is this the IRS?
+7 disp 41.115 46.315 Do you mind... do you mind just telling 
+8 maya 46.565 50.965 We scam people. You know that very well.
+9 narr 51.215 58.727 Here's the trick. Final notice. Immediat
+10 narr 59.077 64.838 The rush is the tell. Anyone who won't l

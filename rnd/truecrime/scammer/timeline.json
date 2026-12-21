@@ -1,0 +1,85 @@
+{
+ "T": 65.78797916666666,
+ "segs": [
+  {
+   "i": 0,
+   "role": "maya",
+   "text": "We scam people. You know that very well. We are the scammers.",
+   "start": 0.3,
+   "end": 4.7
+  },
+  {
+   "i": 1,
+   "role": "narr",
+   "text": "This is real. A scammer left a voicemail for a police sergeant. Big mistake.",
+   "start": 4.95,
+   "end": 10.4
+  },
+  {
+   "i": 2,
+   "role": "disp",
+   "text": "The message says that it is from the IRS, and this is a final notice that the IRS has opened a lawsuit against me for tax evasion.",
+   "start": 10.75,
+   "end": 20.85
+  },
+  {
+   "i": 3,
+   "role": "disp",
+   "text": "And I need to return their phone call immediately to avoid legal action.",
+   "start": 20.85,
+   "end": 27.95
+  },
+  {
+   "i": 4,
+   "role": "disp",
+   "text": "You would think that I would be familiar if legal action was going to be taken against me. But whatever.",
+   "start": 28.2,
+   "end": 35.8
+  },
+  {
+   "i": 5,
+   "role": "narr",
+   "text": "So he called them back.",
+   "start": 36.05,
+   "end": 37.515
+  },
+  {
+   "i": 6,
+   "role": "disp",
+   "text": "Is this the IRS?",
+   "start": 37.865,
+   "end": 40.865
+  },
+  {
+   "i": 7,
+   "role": "disp",
+   "text": "Do you mind... do you mind just telling me how your scam works?",
+   "start": 41.115,
+   "end": 46.315
+  },
+  {
+   "i": 8,
+   "role": "maya",
+   "text": "We scam people. You know that very well. We are the scammers.",
+   "start": 46.565,
+   "end": 50.965
+  },
+  {
+   "i": 9,
+   "role": "narr",
+   "text": "Here's the trick. Final notice. Immediately. Legal action. Fear plus a deadline, so you panic before you think.",
+   "start": 51.215,
+   "end": 58.727
+  },
+  {
+   "i": 10,
+   "role": "narr",
+   "text": "The rush is the tell. Anyone who won't let you hang up and think is not on your side.",
+   "start": 59.077,
+   "end": 64.838
+  }
+ ],
+ "stingers": [
+  4.75
+ ]
+}
