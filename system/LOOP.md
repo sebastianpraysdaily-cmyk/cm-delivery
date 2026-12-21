@@ -35,3 +35,12 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 - Engine: rnd/truecrime/pizza/render.py (re-voiced) and rnd/truecrime/volusia/ (real audio). Pace: narration atempo 1.12-1.15, short gaps.
 - REAL AUDIO ONLY (Sebastian Dec 21: re-voiced calls feel robotic). REAL AUDIO RULE: use 911 audio ONLY from the agency's OWN official channel or website (sheriff/police/city account). Never from news stations, Storyful, or other creators (Content ID claims). Import via vidiq_video_upload (YouTube link, free). Transcribe with faster-whisper; show only lines whisper confirms; cut out any victim screaming or graphic parts.
 - Choose cases with a clever or hopeful outcome. Skip graphic violence, children, open court cases. Leave out suspect names and anything about immigration/politics. Credit the agency on the last screen. Never contact agencies (Sebastian's rule).
+
+## CASE FILE PRODUCTION (daily, 5:30 PM CT slot; see system/MULTICHANNEL.md)
+1. Find a case: GETANYAPI_YOUTUBE_SEARCH (~$0.0003) for agency channels (channel name has Sheriff/Police/County). Prefer scam calls (manipulation niche) and clever/hopeful 911 calls. Log used video IDs in system/casefiles_used.txt; never reuse.
+   Backlog already found: Eaton County Sheriff lJPSMroYHS0 (scam recording), Phoenix PD KqqE-UCcbMM (pizza 911), Pinal County SO ZkM6SV6WgiQ (dispatcher saves sergeant), Hennepin County SO KDlQBRfPSgE (911 fire call).
+2. Import with vidiq_video_upload(url=YouTube link) -> poll -> curl the videoUrl to src.mp4 (gitignored).
+3. Transcribe: faster-whisper medium.en (load audio with soundfile, not av). Use ONLY lines the model hears clearly; cut profanity, screams, graphic parts.
+4. Copy the newest case dir (rnd/truecrime/scammer/) to rnd/truecrime/<slug>/, edit lines.json (narration), SEQ in build_audio.py, header/labels/cards/rows/source text in render.py. Hook banner = the most out-of-pocket real line or premise.
+5. Narration: voices.py then atempo 1.12. Render. Re-transcribe the output and confirm on-screen text matches; fix or drop mismatches.
+6. Keep under ~60s. Post (IG, FB, YT; TikTok when settings exist) with caption crediting the agency, <=5 hashtags, no CTA.
