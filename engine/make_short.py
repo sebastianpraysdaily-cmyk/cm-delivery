@@ -1,3 +1,4 @@
+import math
 import re
 """Vertical "Every Type of X Explained" Short renderer (rebuild, Dec 18 2026).
 
@@ -66,7 +67,33 @@ def load_clip(name):
 def load_img(name):
     im = cv2.imread(os.path.join(A2, 'img', name + '.jpg'), cv2.IMREAD_GRAYSCALE)
     h, w = im.shape; s = max(W * 1.15 / w, H * 1.15 / h)
-    return cv2.resize(im, (int(w * s) + 2, int(h * s) + 2), interpolation=cv2.INTER_AREA)
+    im = cv2.resize(im, (int(w * s) + 2, int(h * s) + 2), interpolation=cv2.INTER_AREA)
+    dp = os.path.join(A2, 'depth', name + '.png')
+    if os.path.exists(dp):  # Dec 22: 2.5D depth parallax ("living painting") when a depth map exists
+        d = cv2.imread(dp, cv2.IMREAD_GRAYSCALE)
+        d = cv2.GaussianBlur(cv2.resize(d, (im.shape[1], im.shape[0])).astype(np.float32) / 255.0, (0, 0), 5)
+        return (im, d)
+    return im
+
+def parallax(pair, p, seed):
+    im, d = pair; h, w = im.shape; rnd = random.Random(seed)
+    sx = rnd.choice([-1, 1]); push = rnd.random() < 0.6
+    e = p * p * (3 - 2 * p)
+    cx, cy = w / 2, h * 0.45
+    ys, xs = _grid(h, w)
+    z = (1.0 + 0.06 * e) if push else (1.06 - 0.06 * e)
+    sc = z + (0.07 * e if push else 0.07 * (1 - e)) * (d - 0.5)
+    mx = (cx + (xs - cx) / sc - sx * 28 * (e - 0.5) * (d - 0.3)).astype(np.float32)
+    my = (cy + (ys - cy) / sc).astype(np.float32)
+    out = cv2.remap(im, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    y0 = (h - H) // 2; x0 = (w - W) // 2
+    return out[y0:y0 + H, x0:x0 + W]
+
+_G = {}
+def _grid(h, w):
+    if (h, w) not in _G:
+        ys, xs = np.mgrid[0:h, 0:w].astype(np.float32); _G[(h, w)] = (ys, xs)
+    return _G[(h, w)]
 
 def kenburns(im, p, seed):
     h, w = im.shape; rnd = random.Random(seed)
@@ -134,7 +161,13 @@ def build(spec, out):
     rnd = random.Random(spec.get('seed', 7))
     nv, pv = spec.get('narrator', 'am_michael'), spec.get('voices', {})
     segs = []  # (kind, text, audio, meta)
-    segs.append(('hook', spec['hook'], tts(spec['hook'], nv, 1.05), {}))
+    # Dec 22 (Sebastian): don't spend the first 1-2 s saying "Every type of X, explained." The title card
+    # already shows it on screen, so the voice starts straight on the curiosity line.
+    hook = spec['hook']
+    import re as _re
+    if spec.get('keep_title_line') is not True:
+        hook = _re.sub(r'^\s*every (type|kind) of [^.?!]*[.?!]\s*', '', hook, flags=_re.I) or spec['hook']
+    segs.append(('hook', hook, tts(hook, nv, 1.05), {}))
     # Hook intensifier (Dec 19): one line right after the hook that raises the stakes / opens a loop.
     if spec.get('intensifier'):
         segs.append(('say', spec['intensifier'], tts(spec['intensifier'], nv, 1.08), {'i': -1}))
@@ -161,6 +194,11 @@ def build(spec, out):
     # audio
     mix = np.zeros(int(TOT * SR) + SR, np.float32)
     for k, txt, a, m, st, d in tl:
+        if k == 'phrase':  # Dec 22: character lines sit in a small dark room (short reverb) so they feel overheard
+            n_ir = int(0.45 * SR); ir = np.random.default_rng(3).normal(0, 1, n_ir).astype(np.float32) * np.exp(-np.arange(n_ir) / (0.11 * SR)).astype(np.float32)
+            ir[0] = 6.0; ir /= np.abs(ir).sum() / 6.0
+            wet = np.convolve(a, ir)[:len(a) + n_ir // 2]; a = np.concatenate([a, np.zeros(len(wet) - len(a), np.float32)]) * 0.75 + wet * 0.35
+            a = a / (np.abs(a).max() + 1e-6) * 0.9
         i = int(st * SR); mix[i:i + len(a)] += a
     os.makedirs('/tmp/ms', exist_ok=True)
     import scipy.io.wavfile as wf
@@ -186,6 +224,20 @@ def build(spec, out):
         else:
             shots.append(('img', pool_i[ii % len(pool_i)], s, e)); ii += 1
         s = e
+    # Dec 22: sound design bed: low uneasy drone + soft whoosh on every cut + soft tick on item cards
+    nfx = int(TOT * SR) + SR; tfx = np.arange(nfx, dtype=np.float32) / SR
+    fx = (0.035 * np.sin(2 * np.pi * 49 * tfx) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.08 * tfx)) + 0.02 * np.sin(2 * np.pi * 73.4 * tfx + np.sin(2 * np.pi * 0.05 * tfx))).astype(np.float32)
+    rg = np.random.default_rng(11)
+    for kind, name, s0, e0 in shots[1:]:
+        n = int(0.35 * SR); k0 = int(s0 * SR) - n // 2
+        if k0 < 0 or k0 + n >= nfx: continue
+        w_ = rg.normal(0, 1, n).astype(np.float32); env = np.sin(np.linspace(0, np.pi, n)) ** 2
+        w_ = np.convolve(w_, np.ones(24) / 24, 'same') * env * 0.05; fx[k0:k0 + n] += w_
+    for k, txt, a, m, st, d in tl:
+        if k == 'itemcard':
+            n = int(0.1 * SR); k0 = int(st * SR); x = np.arange(n) / SR
+            if k0 + n < nfx: fx[k0:k0 + n] += (0.12 * np.sin(2 * np.pi * 660 * x) * np.exp(-x * 45)).astype(np.float32)
+    wf.write('/tmp/ms/fx.wav', SR, (np.clip(fx, -1, 1) * 32767).astype(np.int16))
     cache = {}
     def bg(fi):
         tt = fi / FPS
@@ -198,19 +250,37 @@ def build(spec, out):
             if fr is None or len(fr) == 0: return np.zeros((H, W), np.uint8)
             return fr[min(len(fr) - 1, int((tt - s0) * FPS))]
         if name not in cache: cache[name] = load_img(name)
+        if isinstance(cache[name], tuple): return parallax(cache[name], p, hash(name) & 255)
         return kenburns(cache[name], p, hash(name) & 255)
     vig = vignette()
+    global _GRAIN
+    _GRAIN = [np.random.default_rng(k).normal(0, 7, (H, W)).astype(np.float32) for k in range(6)]
     names = [it['name'].upper() for it in spec['items']]
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                           '-i', '-', '-i', '/tmp/ms/vo.wav', '-stream_loop', '-1', '-i', os.path.join(A2, 'music', spec.get('music', 'gnoss2') + '.mp3'),
-                           '-filter_complex', f"[1:a]acompressor=threshold=0.12:ratio=3:attack=5:release=120,asplit=2[v][sc];[2:a]volume=0.28,afade=t=in:d=1[mm];[mm][sc]sidechaincompress=threshold=0.03:ratio=8:attack=30:release=500[m];[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
-                           '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                           '-i', '-', '-i', '/tmp/ms/vo.wav', '-stream_loop', '-1', '-i', os.path.join(A2, 'music', spec.get('music', 'gnoss2') + '.mp3'), '-i', '/tmp/ms/fx.wav',
+                           '-filter_complex', f"[1:a]acompressor=threshold=0.12:ratio=3:attack=5:release=120,asplit=2[v][sc];[2:a]volume=0.28,afade=t=in:d=1[mm];[mm][sc]sidechaincompress=threshold=0.03:ratio=8:attack=30:release=500[m];[v][m][3:a]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
+                           '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p',
                            '-c:a', 'aac', '-b:a', '160k', '-t', f'{TOT:.2f}', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     title_end = tl[0][4] + tl[0][5] + 0.15
     for fi in range(NF):
         tt = fi / FPS
-        g = bg(fi).astype(np.float32) * vig * 0.80
-        frame = cv2.cvtColor(np.clip(g, 0, 255).astype(np.uint8), cv2.COLOR_GRAY2RGB)
+        g8 = bg(fi)
+        # Dec 22 uncanny pass: character lines get a slow push-in and a blood-red duotone; everything gets bloom, grain, flicker
+        ph = None
+        for k, txt, a, m, st, dd in tl:
+            if k == 'phrase' and st - 0.1 <= tt < st + dd + 0.25: ph = (tt - st) / max(0.1, dd)
+        if ph is not None:
+            z = 1.0 + 0.06 * min(1.0, max(0.0, ph))
+            M = cv2.getRotationMatrix2D((W / 2, H * 0.42), 0, z); g8 = cv2.warpAffine(g8, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+        small = cv2.resize(g8, (W // 4, H // 4)); bl = cv2.resize(cv2.GaussianBlur(np.clip(small.astype(np.int16) - 150, 0, 255).astype(np.uint8), (0, 0), 6), (W, H))
+        flick = 0.97 + 0.03 * math.sin(tt * 47.0) * math.sin(tt * 13.0)
+        g = (g8.astype(np.float32) * vig * 0.80 + bl.astype(np.float32) * 0.35) * flick
+        g = np.clip(g + _GRAIN[fi % 6], 0, 255)
+        if ph is not None:
+            a_ = min(1.0, max(0.0, min(ph * 4, (1.25 - ph) * 4))) * 0.85
+            frame = np.dstack([np.clip(g * (1.0 + 0.15 * a_), 0, 255), g * (1.0 - 0.55 * a_), g * (1.0 - 0.6 * a_)]).astype(np.uint8)
+        else:
+            frame = cv2.cvtColor(g.astype(np.uint8), cv2.COLOR_GRAY2RGB)
         if STYLE == 'casefile':  # aged-paper tint: warm, slightly faded
             g8 = frame[:, :, 0]
             frame = cv2.merge([cv2.LUT(g8, lut[2]), cv2.LUT(g8, lut[1]), cv2.LUT(g8, lut[0])])
