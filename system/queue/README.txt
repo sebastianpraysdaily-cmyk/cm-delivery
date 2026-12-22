@@ -12,3 +12,9 @@ Dec 21: Case #1 Pizza (re-voiced) CANCELLED by Sebastian ("robotic"). Real audio
 - Case #3 The Callback (REAL audio, Victoria PD release): vidIQ post 8fd90346-3f2c-4c51-816f-ef50108a491e. IG+FB scheduled Dec 22 23:30Z. YOUTUBE PENDING publicationId 2c920db9-f88e-491c-bdc9-837ef36dd723: publish on the Dec 22 run (after 08:00Z), approved by Sebastian ("Go ahead").
 - X-RAY #1 Microsoft (approved by Sebastian Dec 21 "run it"): vidIQ post d938df2b-ed84-4193-8ddb-435ff72709b7. IG+FB scheduled Dec 22 20:30Z. YOUTUBE PENDING publicationId a367b45a-c143-42ed-a176-e78f8b2b42cb: publish on the Dec 22 run.
 YOUTUBE PRIORITY when the 3/day cap is tight: X-Ray and Case Files first, drama episode second, old list video last (skip its YT that day).
+
+NICHE TESTS (approved Dec 21 "run tests and we'll pick one that works") — Instagram TRIAL REELS only (shown to non-followers, MANUAL graduation; do NOT graduate them to the main grid without Sebastian):
+- Cars "Line by Line" dealer quote: post d3a7e43a-b013-45df-a470-af41cc558cf2, Dec 22 15:00Z
+- "The Deal" what-if button: post 092663bb-9ecf-4750-ab0b-3827339f85fe, Dec 22 18:30Z
+- Job interview "grade the answer": post a6754e95-635b-4bfd-8470-986d600cdc93, Dec 23 03:30Z
+Judge at 24h/72h with vidiq_instagram_my_post_analytics (views, watch %, skip rate, shares, saves). Report the ranking to Sebastian. Winner gets its own new account (Sebastian creates it) and 5 more test videos.
