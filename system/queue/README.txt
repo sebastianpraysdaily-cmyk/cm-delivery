@@ -18,3 +18,9 @@ NICHE TESTS (approved Dec 21 "run tests and we'll pick one that works") — Inst
 - "The Deal" what-if button: post 092663bb-9ecf-4750-ab0b-3827339f85fe, Dec 22 18:30Z
 - Job interview "grade the answer": post a6754e95-635b-4bfd-8470-986d600cdc93, Dec 23 03:30Z
 Judge at 24h/72h with vidiq_instagram_my_post_analytics (views, watch %, skip rate, shares, saves). Report the ranking to Sebastian. Winner gets its own new account (Sebastian creates it) and 5 more test videos.
+
+Dec 22 run:
+- EP2 The Favor: vidIQ post c1d1a03c-c4a2-4617-91b4-c14cdd391087. IG/TT/FB scheduled 17:00Z Dec 22; YT lSSes-yIcKg. FB Story posted (story post 1152230167602796).
+- Case #3 YT published: NuSRyJoUx7o. X-Ray #1 YT published: 1UlSI0fM9wg. (IG+FB for both still scheduled 23:30Z / 20:30Z.)
+- liar10 (old format, 19:00 CT): vidIQ post c4b5267a-746f-4187-a93e-ea025ad46c6b, IG/TT/FB 01:00Z Dec 23. NO YouTube (3/day cap used); post its YT on the Dec 23 run if a slot is free.
+- NEXT: EP3 "2:14 AM" (needs rendering: doorbell/window scene not in library -> rewrite ending in the kitchen, e.g. Jordan's name lights up on Alex's phone as a calendar alert, cut to black).
