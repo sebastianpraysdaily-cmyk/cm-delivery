@@ -23,8 +23,8 @@ tagtime={s['tag']:s['start'] for s in S if s.get('tag')}
 # background
 bg=np.zeros((H,W,3),np.uint8); g=np.linspace(0,1,H)[:,None]
 bg[:]=(np.array([6,16,24])*(1-g)[...,None]+np.array([2,6,10])*g[...,None]).astype(np.uint8)
-for x in range(0,W,60): cv2.line(bg,(x,0),(x,H),(10,28,38),1)
-for y in range(0,H,60): cv2.line(bg,(0,y),(W,y),(10,28,38),1)
+for x in range(0,W,60): cv2.line(bg,(x,0),(x,H),(9,20,28),1)
+for y in range(0,H,60): cv2.line(bg,(0,y),(W,y),(9,20,28),1)
 BG=Image.fromarray(bg)
 rng=np.random.default_rng(4); grain=[np.clip(rng.normal(0,6,(H,W,1)),-20,20).astype(np.int16) for _ in range(6)]
 def wrap(d,text,f,maxw):
@@ -50,10 +50,10 @@ def frame(t):
     im=BG.copy().convert('RGBA'); d=ImageDraw.Draw(im)
     # sweep line
     sy=int((t%3.2)/3.2*H); ov=Image.new('RGBA',(W,H),(0,0,0,0)); od=ImageDraw.Draw(ov)
-    for k in range(40): od.line([(0,sy-k*3),(W,sy-k*3)],fill=CY+(int(60*(1-k/40)),),width=3)
+    for k in range(40): od.line([(0,sy-k*3),(W,sy-k*3)],fill=CY+(int(22*(1-k/40)),),width=3)
     im.alpha_composite(ov); d=ImageDraw.Draw(im)
     # header
-    d.text((60,70),'MANIPULATION X-RAY',font=anton(92),fill=CY)
+    d.text((60,70),'MANIPULATION X-RAY',font=anton(92),fill=(240,244,248))
     d.text((62,200),'SCANNING: REAL SCAM CALL  ·  EATON CO. SHERIFF',font=mono(30),fill=DIM)
     if int(t*2)%2==0: d.ellipse([W-110,92,W-76,126],fill=RED)
     # tactic slots
@@ -66,21 +66,29 @@ def frame(t):
     d.rounded_rectangle([200,388,1020,412],radius=10,fill=(14,30,40)); 
     if n: d.rounded_rectangle([200,388,200+int(820*n/3),412],radius=10,fill=(255,int(200-60*n),60))
     cur=seg_at(t); ls=last_seg(t)
-    # waveform
-    cy=560; nb=60
+    # radial voice orb
     col=RED if ls['role']=='scam' else ((255,214,90) if ls['role']=='narr' else CY)
+    ocx,ocy=540,600; lay=Image.new('RGBA',(460,460),(0,0,0,0)); ld=ImageDraw.Draw(lay)
+    base=amp(t)*6; nb=96
     for k in range(nb):
-        a=amp(t-(nb-k)*0.015)*7; h=max(4,min(110,a*110*(0.55+0.45*math.sin(k*1.3+t*11)**2)))
-        x=60+k*(960/nb); d.rounded_rectangle([x,cy-h,x+9,cy+h],radius=4,fill=col)
+        ang=k/nb*2*math.pi; a2=amp(t-(k%24)*0.01)*6
+        L=18+min(120,a2*120*(0.5+0.5*math.sin(k*0.9+t*7)**2)); r0=95+8*math.sin(t*3)
+        x1,y1=230+r0*math.cos(ang),230+r0*math.sin(ang); x2,y2=230+(r0+L)*math.cos(ang),230+(r0+L)*math.sin(ang)
+        ld.line([(x1,y1),(x2,y2)],fill=col+(210,),width=3)
+    rr=88+min(10,base*20); ld.ellipse([230-rr,230-rr,230+rr,230+rr],outline=col+(255,),width=4)
+    glow=lay.filter(ImageFilter.GaussianBlur(10)); glow.putalpha(glow.split()[3].point(lambda v:int(v*0.45))); im.alpha_composite(glow,(ocx-230,ocy-230)); im.alpha_composite(lay,(ocx-230,ocy-230))
+    d=ImageDraw.Draw(im); who={'scam':'SCAMMER','dep':'DEPUTY','narr':'NARRATOR'}[ls['role']]
+    f=anton(46); w=d.textlength(who,font=f); d.text((ocx-w/2,ocy-30),who,font=f,fill=col)
     # final verdict screen
     if ls['i']==S[-1]['i']:
         p=prog(S[-1],t); d.text((60,720),'X-RAY RESULT',font=anton(110),fill=(240,240,245))
         keys=[('trust','A NAME YOU TRUST'),('screen','CONTROL OF YOUR SCREEN'),('understand','WORDS YOU DON\'T GET')]
         for k,(w,lab) in enumerate(keys):
             if t>=wtime(S[-1],w)-0.2:
-                y=900+k*130; d.rounded_rectangle([60,y,1020,y+105],radius=16,fill=(50,10,14),outline=RED,width=4)
-                d.text((90,y+16),'✓' if False else 'X',font=anton(70),fill=RED); d.text((170,y+20),lab,font=anton(62),fill=(255,235,235))
-        if p>0.62: stamp(im,'SCAM',540,1400,min(1,(p-0.62)/0.06))
+                y=900+k*120; d.line([(60,y+104),(1020,y+104)],fill=(40,60,72),width=2)
+                d.ellipse([66,y+38,90,y+62],fill=RED); d.text((120,y+20),lab,font=anton(62),fill=(240,240,245))
+        if p>0.62:
+            e=min(1,(p-0.62)/0.08); f=anton(150); d.text((60,1290),'VERDICT:',font=mont(44),fill=(150,170,185,int(255*e))); d.text((60,1340),'SCAM',font=f,fill=(255,70,80,int(255*e)))
         d=ImageDraw.Draw(im); caption(d,S[-1]['text'],p,y=1640,size=52)
         src='Call audio: Eaton County Sheriff\'s Office official release. Phone numbers and addresses removed.'
         for k,l in enumerate(textwrap.wrap(src,56)): d.text((60,1800+k*34),l,font=mono(26),fill=(110,140,160))
@@ -88,23 +96,29 @@ def frame(t):
     # transcript (current or last call line)
     show=cur if (cur and cur['role']!='narr') else (ls if ls['role']!='narr' else None)
     prev=[s for s in S if s['role']!='narr' and s['end']<=(show['start'] if show else t)]
-    y=720
+    y=850
     if prev and show:
         pv=prev[-1]; f=mono(38); d.text((60,y),('DEPUTY' if pv['role']=='dep' else 'SCAMMER')+':',font=mono(30),fill=(70,90,105)); y+=44
-        for ln in wrap(d,pv['text'],f,960)[:2]: d.text((60,y),ln,font=f,fill=(80,100,115)); y+=48
+        for ln in wrap(d,pv['text'],f,960)[:1]: d.text((60,y),ln+' ...',font=f,fill=(80,100,115)); y+=48
         y+=30
     if show:
         lab='DEPUTY' if show['role']=='dep' else 'SCAMMER'; lc=CY if show['role']=='dep' else RED
         d.text((60,y),lab+':',font=mono(40),fill=lc); y+=58
-        f=mono(68); p=prog(show,t); txt=show['text']; shown=txt if (p>=1 or show is not cur) else txt[:max(1,int(len(txt)*min(1,p*1.12)))]
-        lines=wrap(d,shown,f,960); y0=y
-        for ln in lines[:8]: d.text((60,y),ln,font=f,fill=(245,245,245)); y+=84
+        f=mono(66); p=prog(show,t) if show is cur else 1.0
+        words=show['text'].split(); nw=len(words); cw=int(nw*p)
+        lines=wrap(d,show['text'],f,960); y0=y; idx=0
+        for ln in lines[:8]:
+            x=60
+            for wd in ln.split():
+                c=(255,214,90) if idx==cw and p<1 else ((245,245,245) if idx<cw or p>=1 else (95,110,120))
+                d.text((x,y),wd,font=f,fill=c); x+=d.textlength(wd+' ',font=f); idx+=1
+            y+=82
         if show.get('tag') and t>=show['start']:
             e=min(1,(t-show['start'])/0.25)
-            d.rectangle([44,y0-10,W-44,y+6],outline=RED,width=5)
-            ch=Image.new('RGBA',(980,170),(0,0,0,0)); cd=ImageDraw.Draw(ch); cd.rounded_rectangle([0,0,980,170],radius=22,fill=(200,30,45,235))
-            cd.text((30,10),'⚠ '+show['tag'] if False else '! '+show['tag'],font=anton(80),fill=(255,255,255)); cd.text((32,112),TAGS[show['tag']],font=mont(40),fill=(255,230,230))
-            ch=ch.resize((int(980*(0.8+0.2*e)),int(170*(0.8+0.2*e)))); im.alpha_composite(ch,(int(540-ch.width/2),int(y+30)))
+            d.line([(44,y0-6),(44,y+2)],fill=RED,width=6)
+            ch=Image.new('RGBA',(980,150),(0,0,0,0)); cd=ImageDraw.Draw(ch); cd.rounded_rectangle([0,0,980,150],radius=18,fill=(16,10,14,int(235*e)),outline=(255,70,80,int(255*e)),width=2)
+            cd.text((34,14),show['tag'],font=anton(64),fill=(255,90,100,int(255*e))); cd.text((36,96),TAGS[show['tag']],font=mont(36),fill=(235,235,240,int(255*e)))
+            im.alpha_composite(ch,(50,int(y+34)))
     if cur and cur['role']=='narr': caption(ImageDraw.Draw(im),cur['text'],prog(cur,t),y=1700)
     if t<3.4:
         d=ImageDraw.Draw(im); f=anton(124); e=min(1,t/0.25)
@@ -114,12 +128,8 @@ def frame(t):
     return im
 def post(t,im):
     a=np.array(im.convert('RGB'))
-    for st in [s['start'] for s in S if s.get('tag')]+[S[8]['start']]:
-        dt=t-st
-        if 0<=dt<0.3:
-            k=int(14*(1-dt/0.3)); a=cv2.warpAffine(a,np.float32([[1,0,random.randint(-k,k)],[0,1,random.randint(-k,k)]]),(W,H),borderMode=cv2.BORDER_REFLECT)
-            if dt<0.07: a=cv2.addWeighted(a,0.65,np.full_like(a,(255,60,70)),0.35,0)
     return np.clip(a.astype(np.int16)+grain[int(t*FPS)%6],0,255).astype(np.uint8)
+Y_,X_=np.mgrid[0:H,0:W]; VIG=np.clip((((X_-W/2)/(W*0.55))**2+((Y_-H/2)/(H*0.55))**2)-0.35,0,1)[...,None].astype(np.float32)
 if len(sys.argv)>1 and sys.argv[1]=='stills':
     ts=[float(x) for x in sys.argv[2:]]; o=Image.new('RGB',(len(ts)*218,384))
     for i,t in enumerate(ts): o.paste(Image.fromarray(post(t,frame(t))).resize((216,384)),(i*218,0))
