@@ -25,3 +25,8 @@ Dec 22 run:
 - liar10 (old format, 19:00 CT): vidIQ post c4b5267a-746f-4187-a93e-ea025ad46c6b, IG/TT/FB 01:00Z Dec 23. NO YouTube (3/day cap used); post its YT on the Dec 23 run if a slot is free.
 - NEXT: EP3 "2:14 AM" (needs rendering: doorbell/window scene not in library -> rewrite ending in the kitchen, e.g. Jordan's name lights up on Alex's phone as a calendar alert, cut to black).
 Dec 22 10:30 CT: liar10 IG+FB swapped to the v2 render (psych/liar10_v2.mp4), caption starts on the curiosity line. TikTok destination of that post keeps the old render.
+
+A/B TEST old vs upgraded engine (approved Dec 22 "Run the test"), Instagram TRIAL REELS (non-followers, MANUAL graduation):
+- A = old engine (with "Every type of" spoken intro): fakefriend6_v1, post f0b259e9-dcca-481c-a618-aee5aee41c02, Dec 22 21:30Z
+- B = upgraded engine v2 (no intro, parallax, red line accent, new sound): fakefriend6_v2, post fd2b5ac3-4c30-47ee-9c46-a6faa9f3f968, Dec 22 22:30Z
+Same script, same caption, same audience type. Compare at 24h and 72h: views, avg watch %, skip rate (first 3s), shares, saves. If B wins on skip rate and watch %, v2 stays the standard; if A wins, revert the parts that lost.
