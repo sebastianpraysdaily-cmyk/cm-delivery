@@ -1,0 +1,29 @@
+{
+ "seed": 63,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "FAKE FRIEND",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of fake friend, explained. Number four is the one you defend.",
+ "intensifier": "And number five? They'll comment on this video.",
+ "items": [
+  {"name": "The Scorekeeper", "g": "f", "line": "Well, I came to YOUR birthday.",
+   "what": "Every favor is logged, and one day they cash it in.",
+   "fix": "Give what you want to give. Stop paying debts you never agreed to."},
+  {"name": "The Secret Spreader", "g": "m", "line": "Don't tell anyone I told you this, but...",
+   "what": "If they bring you everyone's secrets, they carry yours too.",
+   "fix": "Share less. Watch where it shows up."},
+  {"name": "The Only When Single", "g": "f", "line": "Girl, I missed you so much!",
+   "what": "They vanish when they're dating and return the day it ends.",
+   "fix": "Notice the pattern, not the hug."},
+  {"name": "The Honest One", "g": "m", "line": "I'm just being real with you.",
+   "what": "Their honesty only ever points one way: down at you.",
+   "fix": "Real friends are honest and kind. Ask for both."},
+  {"name": "The Watcher", "g": "f", "line": "I saw your story.",
+   "what": "They watch everything you post and like nothing.",
+   "fix": "Let them watch. Share your wins with the people who cheer."}
+ ],
+ "rehooks": {"0": "Number two is louder than you think.", "2": "Stay for five. They're watching right now."},
+ "end": "Now you know who's in your group chat."
+}
