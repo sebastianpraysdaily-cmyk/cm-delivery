@@ -50,3 +50,9 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 - Tag each scammer line that shows a tactic (AUTHORITY, URGENCY, FEAR, ISOLATION, SECRECY, CONTROL, CONFUSION, GUILT); 3 tags per episode; edit ORDER/TAGS in render.py.
 - STYLE: classy, not tacky (Sebastian). No shakes, flashes, glitch or red screen tint. Thin lines, clean type, restrained color.
 - Cadence: 1 X-Ray/day at 2:30 PM CT, plus 1 Case File at 5:30 PM CT. Track both vs the old-format control.
+
+## DEC 22 DIRECTION CHANGE (Sebastian) — overrides the slots above
+- PAUSE making new formats (drama episodes, Case Files, X-Rays, niche tests). Already-scheduled ones still post and get measured; make no new ones until the old format shows progress.
+- The OLD list format ("Every type of X") is what gets traction (~1K views/post avg). Post it in BOTH daily slots (11 AM and 7 PM CT), same topics and voices people liked.
+- engine/make_short.py v2 is now the standard for it: the voice starts straight on the curiosity line (the "Every type of X, explained." sentence is dropped automatically; the title card still shows it on screen), depth-parallax "living paintings", slow push-in + blood-red duotone on the character's quoted line, bloom/grain/flicker, reverb on character lines, low drone + soft whooshes + item ticks. Captions should also start on the curiosity line, not "Every type of X, explained".
+- Run engine/make_depth.py first if new images are added to a2/img.

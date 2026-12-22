@@ -24,3 +24,4 @@ Dec 22 run:
 - Case #3 YT published: NuSRyJoUx7o. X-Ray #1 YT published: 1UlSI0fM9wg. (IG+FB for both still scheduled 23:30Z / 20:30Z.)
 - liar10 (old format, 19:00 CT): vidIQ post c4b5267a-746f-4187-a93e-ea025ad46c6b, IG/TT/FB 01:00Z Dec 23. NO YouTube (3/day cap used); post its YT on the Dec 23 run if a slot is free.
 - NEXT: EP3 "2:14 AM" (needs rendering: doorbell/window scene not in library -> rewrite ending in the kitchen, e.g. Jordan's name lights up on Alex's phone as a calendar alert, cut to black).
+Dec 22 10:30 CT: liar10 IG+FB swapped to the v2 render (psych/liar10_v2.mp4), caption starts on the curiosity line. TikTok destination of that post keeps the old render.
