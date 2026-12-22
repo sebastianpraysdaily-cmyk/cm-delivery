@@ -44,3 +44,9 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 4. Copy the newest case dir (rnd/truecrime/scammer/) to rnd/truecrime/<slug>/, edit lines.json (narration), SEQ in build_audio.py, header/labels/cards/rows/source text in render.py. Hook banner = the most out-of-pocket real line or premise.
 5. Narration: voices.py then atempo 1.12. Render. Re-transcribe the output and confirm on-screen text matches; fix or drop mismatches.
 6. Keep under ~60s. Post (IG, FB, YT; TikTok when settings exist) with caption crediting the agency, <=5 hashtags, no CTA.
+
+## MANIPULATION X-RAY (approved for mass posting by Sebastian, Dec 21)
+- Engine: rnd/xray/ (copy dir per episode). Same sourcing rules as Case Files (official agency audio only, never contact agencies, verify every on-screen line with faster-whisper medium.en, cut profanity, phone numbers and addresses).
+- Tag each scammer line that shows a tactic (AUTHORITY, URGENCY, FEAR, ISOLATION, SECRECY, CONTROL, CONFUSION, GUILT); 3 tags per episode; edit ORDER/TAGS in render.py.
+- STYLE: classy, not tacky (Sebastian). No shakes, flashes, glitch or red screen tint. Thin lines, clean type, restrained color.
+- Cadence: 1 X-Ray/day at 2:30 PM CT, plus 1 Case File at 5:30 PM CT. Track both vs the old-format control.
