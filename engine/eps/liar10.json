@@ -1,0 +1,29 @@
+{
+ "seed": 61,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number three never says a single false word.",
+ "intensifier": "And number five? You've probably defended him.",
+ "items": [
+  {"name": "The Why Would I", "g": "m", "line": "Why would I even lie about that?",
+   "what": "They answer your question with a question, to buy time.",
+   "fix": "Calmly ask your question again. Once."},
+  {"name": "The Detail Dumper", "g": "f", "line": "So I left at six forty-two, then I got gas, then...",
+   "what": "Way too many details, all rehearsed, so it sounds true.",
+   "fix": "Ask one small follow-up. Rehearsed stories wobble."},
+  {"name": "The Technically True", "g": "m", "line": "I never said I wasn't there.",
+   "what": "Every word is accurate. The picture they paint is a lie.",
+   "fix": "Ask the plain yes or no question."},
+  {"name": "The Dead Phone", "g": "f", "line": "Sorry, my phone died.",
+   "what": "Their phone only dies on the nights you needed them.",
+   "fix": "Notice when the excuses keep matching the plans."},
+  {"name": "The Reputation", "g": "m", "line": "Everyone knows I'm an honest guy.",
+   "what": "They point to their reputation instead of answering.",
+   "fix": "Honest people just answer the question."}
+ ],
+ "rehooks": {"0": "Number three is the one lawyers love.", "2": "Stay for five. You've heard him at work."},
+ "end": "Now go back and listen to number one again."
+}

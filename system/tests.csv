@@ -18,3 +18,23 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-21T12:00Z,liar7,tt,old,,,239,,0,,1,,0.0
 2026-12-21,casefile_real_audio,case2_field,IG+FB+YT,23:30Z,format test vs old list control
 2026-12-22,casefile_revoiced,case1_pizza,IG+FB+YT,23:30Z,format test vs old list control
+2026-12-22T12:00Z,fakefriend5,ig,old,T1,,139,34.9,0,2,0,,5.0
+2026-12-22T12:00Z,case2_field,ig,casefile,T1,,183,48.7,0,0,0,,0.0
+2026-12-22T12:00Z,ep1_birthday,ig,new,T1,,127,11.7,1,0,0,,0.9
+2026-12-22T12:00Z,sayback_liar1,ig,old,T1,,132,27.3,1,3,0,,8.3
+2026-12-22T12:00Z,darvo_v5b_trial,ig,new,T1,,125,18.0,0,2,0,,2.9
+2026-12-22T12:00Z,darvo_v6b,ig,new,T1,,126,,0,0,0,,
+2026-12-22T12:00Z,liar9,ig,old,T1,,175,,0,5,0,,
+2026-12-22T12:00Z,fakefriend5,tt,old,T1,,223,,1,,0,,4.5
+2026-12-22T12:00Z,ep1_birthday,tt,new,T1,,58,,0,,0,,0.0
+2026-12-22T12:00Z,sayback_liar1,tt,old,T1,,451,,3,,2,,6.7
+2026-12-22T12:00Z,darvo_v6b,tt,new,T1,,116,,0,,1,,0.0
+2026-12-22T12:00Z,liar9,tt,old,T1,,151,,0,,1,,0.0
+2026-12-22T12:00Z,case_manip1,tt,old,T1,,456,,6,,0,,13.2
+2026-12-22T12:00Z,fakefriend4,tt,old,T1,,1038,,33,,3,,31.8
+2026-12-22T12:00Z,fakefriend5,fb,old,T1,,264,,0,,0,,0.0
+2026-12-22T12:00Z,case2_field,fb,casefile,T1,,232,,0,,0,,0.0
+2026-12-22T12:00Z,ep1_birthday,fb,new,T1,,218,,1,,0,,4.6
+2026-12-22T12:00Z,sayback_liar1,fb,old,T1,,323,,1,,0,,3.1
+2026-12-22T12:00Z,darvo_v6b,fb,new,T1,,306,,0,,0,,0.0
+2026-12-22T12:00Z,liar9,fb,old,T1,,591,,3,,0,,5.1
