@@ -1,0 +1,47 @@
+{
+ "T": 32.35185416666666,
+ "segs": [
+  {
+   "i": 0,
+   "text": "This button gives you ten thousand dollars. But every press comes with a catch.",
+   "start": 0.25,
+   "end": 5.334
+  },
+  {
+   "i": 1,
+   "text": "Press one. Ten thousand dollars. You stub your toe once a week. Forever.",
+   "start": 5.734,
+   "end": 10.533
+  },
+  {
+   "i": 2,
+   "text": "Press two. Twenty thousand. Every song you hear is just slightly out of tune.",
+   "start": 10.833,
+   "end": 15.685
+  },
+  {
+   "i": 3,
+   "text": "Press three. Thirty thousand. Your phone is always at two percent.",
+   "start": 15.985,
+   "end": 20.296
+  },
+  {
+   "i": 4,
+   "text": "Press four. Forty thousand. Every chair you sit in is already warm.",
+   "start": 20.596,
+   "end": 24.217
+  },
+  {
+   "i": 5,
+   "text": "Press five. Fifty thousand. Your socks are always a little bit wet.",
+   "start": 24.517,
+   "end": 28.758
+  },
+  {
+   "i": 6,
+   "text": "So. How many times do you press?",
+   "start": 29.358,
+   "end": 31.552
+  }
+ ]
+}
