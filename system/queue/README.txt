@@ -30,3 +30,12 @@ A/B TEST old vs upgraded engine (approved Dec 22 "Run the test"), Instagram TRIA
 - A = old engine (with "Every type of" spoken intro): fakefriend6_v1, post f0b259e9-dcca-481c-a618-aee5aee41c02, Dec 22 21:30Z
 - B = upgraded engine v2 (no intro, parallax, red line accent, new sound): fakefriend6_v2, post fd2b5ac3-4c30-47ee-9c46-a6faa9f3f968, Dec 22 22:30Z
 Same script, same caption, same audience type. Compare at 24h and 72h: views, avg watch %, skip rate (first 3s), shares, saves. If B wins on skip rate and watch %, v2 stays the standard; if A wins, revert the parts that lost.
+
+Dec 23 run:
+- A/B fakefriend6 v1 vs v2 trial reels: BOTH 0 views after ~14h (IG never distributed them; likely duplicate-content suppression of two identical trial reels). Test unreadable.
+- liar10: IG (v2 render, swapped) 4 views, 100% skip, 11h. TikTok (old v1 render) 668 views, 26 shares (3.9% share rate, best TT since fakefriend4). FB 269.
+- Decision: engine test moved to the main grid, one day: 11AM = v1 engine (engine/make_short_v1.py = make_short.py at 45f113c), 7PM = v2 engine.
+- liar10 YT (old render): post 94981080-e0d0-4bf9-9112-65d38aa40b91, 14:00Z Dec 23.
+- fakefriend7 (v1 engine): post c81481ef-a855-485c-81c6-2049bbe75ebb, IG/TT/FB 17:00Z, YT now. FB Story posted (1678774497125078).
+- liar11_v2 (v2 engine): post 0dd25799-96b8-48ff-ac7b-18bba79a7b52, all 4 at 01:00Z Dec 24.
+- Judge Dec 24/25: fakefriend7 (v1) vs liar11 (v2) on IG skip rate + watch %, TT shares/1K. If v2 IG again gets <20 views, revert IG to v1 renders.
