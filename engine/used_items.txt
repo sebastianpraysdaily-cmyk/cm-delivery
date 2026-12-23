@@ -8,3 +8,6 @@ liar: The Vague One, The Question Dodger, The Honestly, The Busy One, The Protec
 liar (sayback): The Guilt Flipper, The Selective Memory, The Rusher, The Just Kidding, The Crowd Caller
 fake friend: The Taker, The Group Chat Ghost, The Competitor, The Roaster, The Fair-Weather Friend
 liar: The Why Would I, The Detail Dumper, The Technically True, The Dead Phone, The Reputation
+fake friend (fakefriend6, trial only): The Scorekeeper, The Secret Spreader, The Only When Single, The Honest One, The Watcher
+fake friend: The Plan Canceller, The Venter, The Public Bestie, The Must Be Nice, The Borrower
+liar: The Laugh It Off, The Ask Anyone, The Missing I, The Topic Jumper, The Out of Context

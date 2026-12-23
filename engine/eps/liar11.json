@@ -1,0 +1,29 @@
+{
+ "seed": 73,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number five argues with the screenshot.",
+ "intensifier": "And number one? You've laughed along with him.",
+ "items": [
+  {"name": "The Laugh It Off", "g": "m", "line": "Haha, you're so paranoid.",
+   "what": "They laugh at the question so you feel silly for asking.",
+   "fix": "Ask again, calmly. A lie hates a second ask."},
+  {"name": "The Ask Anyone", "g": "f", "line": "Ask anyone, they'll tell you.",
+   "what": "They point to witnesses they know you'll never call.",
+   "fix": "Say: I'm not asking them. I'm asking you."},
+  {"name": "The Missing I", "g": "m", "line": "Went to the store. Came home. That's it.",
+   "what": "They tell the story with themselves left out of it.",
+   "fix": "Ask what they did. Watch the story get short."},
+  {"name": "The Topic Jumper", "g": "f", "line": "Anyway, did you eat yet?",
+   "what": "The second it gets close, the subject jumps.",
+   "fix": "Bring it back: we were talking about Saturday."},
+  {"name": "The Out of Context", "g": "m", "line": "That's out of context.",
+   "what": "The proof is in your hand, and they attack the screenshot.",
+   "fix": "Context doesn't change what was typed."}
+ ],
+ "rehooks": {"0": "Number three leaves himself out of his own story.", "2": "Stay for five. The proof is in your hand."},
+ "end": "Now ask the question again."
+}

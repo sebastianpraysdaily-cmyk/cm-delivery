@@ -1,0 +1,29 @@
+{
+ "seed": 71,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "FAKE FRIEND",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of fake friend, explained. Number four sounds happy for you.",
+ "intensifier": "And number five? Check your bank app.",
+ "items": [
+  {"name": "The Plan Canceller", "g": "f", "line": "Ugh, something came up. Rain check?",
+   "what": "Something always comes up, but only for your plans.",
+   "fix": "Stop rebooking. Let them make the next plan."},
+  {"name": "The Venter", "g": "m", "line": "Okay, I have to tell you what happened.",
+   "what": "Every call is about them. Share your news and watch the subject change.",
+   "fix": "Say, wait, I had news too. See if they ask."},
+  {"name": "The Public Bestie", "g": "f", "line": "Love you, bestie!",
+   "what": "Sweet in the comments, distant in real life.",
+   "fix": "Judge by who shows up, not who posts."},
+  {"name": "The Must Be Nice", "g": "m", "line": "Wow. Must be nice.",
+   "what": "Your good news gets a flat smile and a change of topic.",
+   "fix": "Share wins with people whose faces light up."},
+  {"name": "The Borrower", "g": "f", "line": "I'll pay you back Friday, I swear.",
+   "what": "Friday never comes, and asking makes you the bad guy.",
+   "fix": "Only lend what you can live without."}
+ ],
+ "rehooks": {"0": "Number two talks for an hour. Time it.", "2": "Stay for five. Friday never comes."},
+ "end": "Now think about who said number one."
+}
