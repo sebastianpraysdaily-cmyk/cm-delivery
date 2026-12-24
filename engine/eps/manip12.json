@@ -1,0 +1,29 @@
+{
+ "seed": 127,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "MANIPULATOR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of manipulator, explained. Number three turns love into a test.",
+ "intensifier": "And number five? Nothing you do is ever enough.",
+ "items": [
+  {"name": "The Love Bomber", "g": "f", "line": "I've never felt this way about anyone.",
+   "what": "Week one feels like a movie. That speed is the hook.",
+   "fix": "Slow it down. Real feelings can wait."},
+  {"name": "The Hot and Cold", "g": "m", "line": "Why are you being so needy?",
+   "what": "Warm yesterday, ice today. You chase the warm version.",
+   "fix": "Stop chasing. Watch which one stays."},
+  {"name": "The Test", "g": "f", "line": "If you really loved me, you'd cancel.",
+   "what": "Love becomes something you prove by giving things up.",
+   "fix": "Say: I love you, and I'm still going."},
+  {"name": "The Bad Day", "g": "m", "line": "Don't start. I've had a long day.",
+   "what": "Every talk waits for his mood, so it never happens.",
+   "fix": "Pick a time. Hold him to it."},
+  {"name": "The Goalpost", "g": "f", "line": "That's great, but you could've done better.",
+   "what": "Every win gets a but. The finish line keeps moving.",
+   "fix": "Decide what enough is. Then stop running."}
+ ],
+ "rehooks": {"0": "Number three makes you prove it.", "2": "Stay for five. You've been running for her."},
+ "end": "Now notice who you're tiptoeing around."
+}

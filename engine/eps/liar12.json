@@ -1,0 +1,29 @@
+{
+ "seed": 91,
+ "music": "gnoss2",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number five tells on himself first.",
+ "intensifier": "And number one? You heard him last night.",
+ "items": [
+  {"name": "The Echo", "g": "m", "line": "Where was I? Where was I... home.",
+   "what": "He repeats your question back to buy a few seconds.",
+   "fix": "Notice the stall. Then ask one detail more."},
+  {"name": "The Why Do You Ask", "g": "f", "line": "Why do you even want to know?",
+   "what": "She answers your question with a question about you.",
+   "fix": "Say: because I asked. Then wait."},
+  {"name": "The Receipt", "g": "m", "line": "Look, I even kept the receipt.",
+   "what": "He brings proof for something nobody asked about.",
+   "fix": "Ask about the part with no receipt."},
+  {"name": "The Never Ever", "g": "f", "line": "I would never, ever do that to you.",
+   "what": "Big words where a simple no would do.",
+   "fix": "Skip the promise. Ask what happened."},
+  {"name": "The Head Start", "g": "m", "line": "Before you hear it from someone else...",
+   "what": "He gets his version to you before the truth arrives.",
+   "fix": "Thank him. Then hear the other version anyway."}
+ ],
+ "rehooks": {"0": "Number three brings proof nobody asked for.", "2": "Stay for five. He gets to you first."},
+ "end": "Now listen to the next answer twice."
+}

@@ -71,3 +71,13 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-23T12:00Z,sayback_liar1,tt,old,T1,,454,,3,,2,,6.6
 2026-12-23T12:00Z,sayback_liar1,fb,old,T1,,329,,1,,0,,3.0
 2026-12-23T12:00Z,sayback_liar1,yt,old,T1,,660,,,,0,,
+2026-12-24T11:55Z,liar11_v2,ig,old,ENG,v2 engine 7PM,118,13.6,0,2,0,,2.3
+2026-12-24T11:55Z,liar11_v2,tt,old,ENG,v2 engine 7PM,124,,0,,0,,0.0
+2026-12-24T11:55Z,liar11_v2,fb,old,ENG,v2 engine 7PM,275,,0,,0,,0.0
+2026-12-24T11:55Z,liar11_v2,yt,old,ENG,v2 engine 7PM,94,,,,,,
+2026-12-24T11:55Z,fakefriend7_v1,ig,old,ENG,v1 engine 11AM,6,17.1,0,0,0,,0.0
+2026-12-24T11:55Z,fakefriend7_v1,tt,old,ENG,v1 engine 11AM,94,,0,,0,,0.0
+2026-12-24T11:55Z,fakefriend7_v1,fb,old,ENG,v1 engine 11AM,209,,0,,0,,0.0
+2026-12-24T11:55Z,fakefriend7_v1,yt,old,ENG,v1 engine 11AM,125,,,,,,
+2026-12-24T11:55Z,liar10,tt,old,ENG,v1 render on TT,769,,26,,0,,
+2026-12-24T11:55Z,liar10,yt,old,ENG,v1 render,1225,,,,,,
