@@ -39,3 +39,10 @@ Dec 23 run:
 - fakefriend7 (v1 engine): post c81481ef-a855-485c-81c6-2049bbe75ebb, IG/TT/FB 17:00Z, YT now. FB Story posted (1678774497125078).
 - liar11_v2 (v2 engine): post 0dd25799-96b8-48ff-ac7b-18bba79a7b52, all 4 at 01:00Z Dec 24.
 - Judge Dec 24/25: fakefriend7 (v1) vs liar11 (v2) on IG skip rate + watch %, TT shares/1K. If v2 IG again gets <20 views, revert IG to v1 renders.
+
+Dec 24 run:
+- Engine test read (~11-18h): v1 fakefriend7 IG 6 / TT 94 / FB 209 / YT 125; v2 liar11 IG 118 (13.6% watched, 54% skip, 2 saves) / TT 124 / FB 275 / YT 94. IG near-zero reach hit BOTH engines (liar10 v2 = 8, fakefriend7 v1 = 6), so it is not the engine. Verdict: no engine effect; v2 stays the standard. Both sit well below liar10 on TT (769 / 26 shares) and YT (1,225).
+- New test (topic, same v2 engine): 11AM liar12 (exploit) vs 7PM manip12.
+- liar12: post ab368b99-0577-4a46-adc2-f91e3febc366, IG/TT/FB 17:00Z, YT MjlwRjivNLs. FB Story 1562426302387627.
+- manip12: post 148e0c1c-70c8-46ae-a700-7effb0ee2016, all 4 at 01:00Z Dec 25 (YT scheduled).
+- vidIQ credits: 21 after the daily claim, 11 used on analytics. YT stats came from GetAnyAPI. IG/TT/YT comment checks skipped (no credits); FB had 0 new comments.
