@@ -13,3 +13,5 @@ fake friend: The Plan Canceller, The Venter, The Public Bestie, The Must Be Nice
 liar: The Laugh It Off, The Ask Anyone, The Missing I, The Topic Jumper, The Out of Context
 liar: The Echo, The Why Do You Ask, The Receipt, The Never Ever, The Head Start
 manipulator: The Love Bomber, The Hot and Cold, The Test, The Bad Day, The Goalpost
+manipulator: The Rewriter, The Comparer, The Favor Banker, The Sorry Not Sorry, The Victim Flip
+liar: The Who Told You, The Time Bender, The Scripted, The Open Book, The Fast Forgive

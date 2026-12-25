@@ -1,0 +1,29 @@
+{
+ "seed": 133,
+ "music": "gnoss2",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "MANIPULATOR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of manipulator, explained. Number five makes you comfort him.",
+ "intensifier": "And number four? You've heard it this week.",
+ "items": [
+  {"name": "The Rewriter", "g": "m", "line": "That's not what happened, and you know it.",
+   "what": "He edits the past until you doubt your own memory.",
+   "fix": "Write it down the day it happens."},
+  {"name": "The Comparer", "g": "f", "line": "My ex never made a big deal about this.",
+   "what": "She measures you against someone who isn't even here.",
+   "fix": "Say: I'm not them. Talk to me."},
+  {"name": "The Favor Banker", "g": "m", "line": "Remember when I helped you move?",
+   "what": "Every kindness comes back later as a bill.",
+   "fix": "Thank him once. You don't owe interest."},
+  {"name": "The Sorry Not Sorry", "g": "f", "line": "I'm sorry you feel that way.",
+   "what": "It sounds like an apology. It blames your feelings.",
+   "fix": "Say: that's not an apology. Then wait."},
+  {"name": "The Victim Flip", "g": "m", "line": "So now I'm the bad guy?",
+   "what": "You bring up a problem. Somehow you end up comforting him.",
+   "fix": "Stay on the first topic. Say it again, calmly."}
+ ],
+ "rehooks": {"0": "Number three keeps a tab on you.", "2": "Stay for five. It flips in one sentence."},
+ "end": "Now notice who ends up saying sorry."
+}

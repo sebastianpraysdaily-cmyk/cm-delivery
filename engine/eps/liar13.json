@@ -1,0 +1,29 @@
+{
+ "seed": 139,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four hands you his phone.",
+ "intensifier": "And number five? She's sorry. Just not honest.",
+ "items": [
+  {"name": "The Who Told You", "g": "f", "line": "Who told you that? Was it her?",
+   "what": "She hunts for the source instead of answering.",
+   "fix": "Say: that's not the question. Ask again."},
+  {"name": "The Time Bender", "g": "m", "line": "I was only gone like twenty minutes.",
+   "what": "His clock runs slow every time he gets caught.",
+   "fix": "Ask when he left. Do the math."},
+  {"name": "The Scripted", "g": "f", "line": "I left at six, got gas, then came straight home.",
+   "what": "The story is too smooth, like she practiced it.",
+   "fix": "Ask her to tell it backwards."},
+  {"name": "The Open Book", "g": "m", "line": "Go ahead, check my phone. I've got nothing to hide.",
+   "what": "He hands over the phone he already cleaned.",
+   "fix": "Skip the phone. Watch his face."},
+  {"name": "The Fast Forgive", "g": "f", "line": "Can we just move on? I said I'm sorry.",
+   "what": "She wants the apology to end the questions.",
+   "fix": "Say: I forgive you. Now tell me what happened."}
+ ],
+ "rehooks": {"0": "Number three practiced this story.", "2": "Stay for five. Sorry is the exit."},
+ "end": "Now ask for the story backwards."
+}

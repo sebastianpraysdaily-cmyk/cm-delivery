@@ -81,3 +81,11 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-24T11:55Z,fakefriend7_v1,yt,old,ENG,v1 engine 11AM,125,,,,,,
 2026-12-24T11:55Z,liar10,tt,old,ENG,v1 render on TT,769,,26,,0,,
 2026-12-24T11:55Z,liar10,yt,old,ENG,v1 render,1225,,,,,,
+2026-12-25T12:00Z,manip12,ig,old,TOPIC,manip 7PM ~11h,120,25.0,2,3,0,,10.4
+2026-12-25T12:00Z,manip12,tt,old,TOPIC,manip 7PM ~11h,218,,1,,0,,
+2026-12-25T12:00Z,manip12,fb,old,TOPIC,manip 7PM ~11h,261,,0,,0,,0.0
+2026-12-25T12:00Z,manip12,yt,old,TOPIC,manip 7PM ~11h,255,,,,,,
+2026-12-25T12:00Z,liar12,ig,old,TOPIC,liar 11AM ~19h,117,18.2,0,0,0,,0.0
+2026-12-25T12:00Z,liar12,tt,old,TOPIC,liar 11AM ~19h,293,,3,,0,,
+2026-12-25T12:00Z,liar12,fb,old,TOPIC,liar 11AM ~19h,291,,0,,0,,0.0
+2026-12-25T12:00Z,liar12,yt,old,TOPIC,liar 11AM ~19h,961,,,,,,
