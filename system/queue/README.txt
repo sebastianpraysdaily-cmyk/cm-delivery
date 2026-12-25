@@ -46,3 +46,10 @@ Dec 24 run:
 - liar12: post ab368b99-0577-4a46-adc2-f91e3febc366, IG/TT/FB 17:00Z, YT MjlwRjivNLs. FB Story 1562426302387627.
 - manip12: post 148e0c1c-70c8-46ae-a700-7effb0ee2016, all 4 at 01:00Z Dec 25 (YT scheduled).
 - vidIQ credits: 21 after the daily claim, 11 used on analytics. YT stats came from GetAnyAPI. IG/TT/YT comment checks skipped (no credits); FB had 0 new comments.
+
+Dec 25 run:
+- Topic test read, post 1 (liar12 11AM ~19h vs manip12 7PM ~11h): IG manip 120 views / 25% watched / 2 shares 3 saves vs liar 117 / 18% / 0 / 0. TT manip 218 (1 share) vs liar 293 (3 shares). FB 261 vs 291. YT 255 vs 961 (liar had 8 more hours). Manip wins IG engagement, liar leads reach; no verdict yet.
+- Post 2 of the topic test, slots SWAPPED so time of day isn't the confound: 11AM manip13, 7PM liar13 (both v2 engine).
+- manip13: post a770570b-c4f9-48a9-8b24-fc2ac17223b7, IG/TT/FB 17:00Z, YT zvzlipn7qa0 (live now). FB Story 1499494125621486.
+- liar13: post 2d0bd2f8-456a-4e01-be56-807408d0ad9d, IG/TT/FB 01:00Z Dec 26, YT 8vKaJnC-F8k (live now; top-level publishAt does not schedule YT, put publishAt inside the YT destination next time).
+- vidIQ credits: 31 after claim, 10 used (IG + TT analytics). FB comments: 0 new. IG/TT comment checks skipped to save credits.
