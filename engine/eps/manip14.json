@@ -1,0 +1,29 @@
+{
+ "seed": 143,
+ "music": "gnoss7",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "MANIPULATOR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of manipulator, explained. Number four makes you look crazy.",
+ "intensifier": "And number five? She diagnoses you to dodge one question.",
+ "items": [
+  {"name": "The Pity Play", "g": "f", "line": "Fine. I guess I'll just do everything myself.",
+   "what": "She makes you the villain for having plans.",
+   "fix": "Say: okay. And don't get up."},
+  {"name": "The Invisible Jury", "g": "m", "line": "Everyone agrees you overreacted.",
+   "what": "He brings people who aren't in the room.",
+   "fix": "Say: then they can tell me themselves."},
+  {"name": "The Gift With Strings", "g": "f", "line": "After everything I bought you?",
+   "what": "Her gifts were never gifts. They were loans.",
+   "fix": "Say: thank you. That doesn't buy a yes."},
+  {"name": "The Calm One", "g": "m", "line": "Why are you yelling? I'm just talking.",
+   "what": "He pushes until you snap, then acts calm for the audience.",
+   "fix": "Lower your voice. Leave the room."},
+  {"name": "The Armchair Therapist", "g": "f", "line": "You have trust issues. You should get help.",
+   "what": "Your question turns into your problem.",
+   "fix": "Say: maybe. Now answer the question."}
+ ],
+ "rehooks": {"0": "Number three keeps the receipts.", "2": "Stay for five. You'll hear it this week."},
+ "end": "Now notice who stays calm on purpose."
+}

@@ -15,3 +15,5 @@ liar: The Echo, The Why Do You Ask, The Receipt, The Never Ever, The Head Start
 manipulator: The Love Bomber, The Hot and Cold, The Test, The Bad Day, The Goalpost
 manipulator: The Rewriter, The Comparer, The Favor Banker, The Sorry Not Sorry, The Victim Flip
 liar: The Who Told You, The Time Bender, The Scripted, The Open Book, The Fast Forgive
+liar: The Tired One, The Wrong Day, The Deleter, The Cropper, The Name Drop
+manipulator: The Pity Play, The Invisible Jury, The Gift With Strings, The Calm One, The Armchair Therapist

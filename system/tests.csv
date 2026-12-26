@@ -89,3 +89,13 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-25T12:00Z,liar12,tt,old,TOPIC,liar 11AM ~19h,293,,3,,0,,
 2026-12-25T12:00Z,liar12,fb,old,TOPIC,liar 11AM ~19h,291,,0,,0,,0.0
 2026-12-25T12:00Z,liar12,yt,old,TOPIC,liar 11AM ~19h,961,,,,,,
+2026-12-26T11:53Z,liar13,ig,old,TOPIC,liar 7PM ~11h,466,44.0,2,8,0,,9.4
+2026-12-26T11:53Z,liar13,tt,old,TOPIC,liar 7PM ~11h,237,,1,,0,,
+2026-12-26T11:53Z,liar13,fb,old,TOPIC,liar 7PM ~11h,325,,0,,1,,0.0
+2026-12-26T11:53Z,liar13,yt,old,TOPIC,liar 7PM ~11h,162,,,,,,
+2026-12-26T11:53Z,manip13,ig,old,TOPIC,manip 11AM ~19h,125,14.5,1,4,0,,5.8
+2026-12-26T11:53Z,manip13,tt,old,TOPIC,manip 11AM ~19h,410,,0,,0,,
+2026-12-26T11:53Z,manip13,fb,old,TOPIC,manip 11AM ~19h,391,,0,,0,,0.0
+2026-12-26T11:53Z,manip13,yt,old,TOPIC,manip 11AM ~19h,53,,,,,,
+2026-12-26T11:53Z,manip12,ig,old,TOPIC,72h verdict,128,26.0,2,3,0,,10.2
+2026-12-26T11:53Z,liar12,ig,old,TOPIC,72h verdict,122,18.6,0,0,0,,0.0

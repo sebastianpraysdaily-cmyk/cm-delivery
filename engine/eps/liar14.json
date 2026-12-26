@@ -1,0 +1,29 @@
+{
+ "seed": 141,
+ "music": "gymno3",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four shows you the screenshot.",
+ "intensifier": "And number five? She has a witness you can't call.",
+ "items": [
+  {"name": "The Tired One", "g": "f", "line": "I'm too tired to talk about this right now.",
+   "what": "She's never too tired. Only when you ask.",
+   "fix": "Say: okay, tomorrow at six. Then show up."},
+  {"name": "The Wrong Day", "g": "m", "line": "That wasn't Friday. That was Thursday.",
+   "what": "He fights the small detail so the big one slips by.",
+   "fix": "Say: fine, Thursday. Where were you?"},
+  {"name": "The Deleter", "g": "f", "line": "I delete all my texts. I just like a clean phone.",
+   "what": "The chat is gone before you even ask.",
+   "fix": "Don't ask what she deleted. Ask why."},
+  {"name": "The Cropper", "g": "m", "line": "See? Here's the text. Read it yourself.",
+   "what": "He shows you one message. Never the ones above it.",
+   "fix": "Say: scroll up."},
+  {"name": "The Name Drop", "g": "f", "line": "I was with Jess all night. Her phone's dead though.",
+   "what": "Her alibi is always the one person you can't reach.",
+   "fix": "Say: no rush. I'll ask Jess tomorrow."}
+ ],
+ "rehooks": {"0": "Number three cleans up before you look.", "2": "Stay for five. Her witness is unreachable."},
+ "end": "Now ask to scroll up."
+}
