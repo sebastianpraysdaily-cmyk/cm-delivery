@@ -53,3 +53,12 @@ Dec 25 run:
 - manip13: post a770570b-c4f9-48a9-8b24-fc2ac17223b7, IG/TT/FB 17:00Z, YT zvzlipn7qa0 (live now). FB Story 1499494125621486.
 - liar13: post 2d0bd2f8-456a-4e01-be56-807408d0ad9d, IG/TT/FB 01:00Z Dec 26, YT 8vKaJnC-F8k (live now; top-level publishAt does not schedule YT, put publishAt inside the YT destination next time).
 - vidIQ credits: 31 after claim, 10 used (IG + TT analytics). FB comments: 0 new. IG/TT comment checks skipped to save credits.
+
+Dec 26 run:
+- Topic test read, post 2 (manip13 11AM ~19h vs liar13 7PM ~11h): IG liar 466 views / 44% watched / 40% skip / 2 shares 8 saves (best IG reel since Dec 21, score 9.4) vs manip 125 / 14.5% / 64% skip (score 5.8). TT manip 410 vs liar 237 (liar 8h younger). FB manip 391 vs liar 325. YT liar 162 vs manip 53.
+- 72h (post 1): manip12 IG score 10.2 vs liar12 0; liar12 leads TT (343 vs 269) and YT (1,004 vs 926).
+- Post 3 of the topic test (slots back to Dec 24 order): 11AM liar14, 7PM manip14 (v2 engine). Both hooks tease a concrete action of #4 (liar13 pattern: "Number four hands you his phone").
+- liar14: post 6afc8bbf-5a75-4903-b392-c521499ff03d, IG/TT/FB 17:00Z, YT publishAt 17:00Z inside destination. FB Story 1159952323467873.
+- manip14: post 596cf794-c5bc-4083-96c8-83c63a4a5923, IG/TT/FB 01:00Z Dec 27, YT publishAt 01:00Z inside destination.
+- FB comments: 1 new (liar13, a tag), replied. vidIQ credits: 41 after claim, 10 used (IG + TT analytics).
+- Topic verdict due Dec 27-29 (post 3 at 72h). Leaning: split by platform (liar = reach on TT/YT, manip = IG engagement), so likely keep alternating; next queue variable after that: hook style (concrete #4 action tease vs generic tease).
