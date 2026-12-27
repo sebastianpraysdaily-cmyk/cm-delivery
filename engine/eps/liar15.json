@@ -1,0 +1,29 @@
+{
+ "seed": 151,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four reads you the text. Never hands you the phone.",
+ "intensifier": "And number five? He admits it, and you still lose.",
+ "items": [
+  {"name": "The Long Pause", "g": "m", "line": "Wait... what day are we talking about?",
+   "what": "He's not remembering. He's buying time.",
+   "fix": "Say: take your time. I'll wait."},
+  {"name": "The Compliment Shield", "g": "f", "line": "You look really good today, by the way.",
+   "what": "She flatters you right when the question gets close.",
+   "fix": "Say: thanks. Now, where were you?"},
+  {"name": "The Pocket Check", "g": "m", "line": "Hold on, I gotta take this.",
+   "what": "His phone rings every time you get to the point.",
+   "fix": "Say: I'll be right here when you're done."},
+  {"name": "The Reader", "g": "f", "line": "Here, I'll read you what he said.",
+   "what": "She reads the text out loud. She never lets go of the phone.",
+   "fix": "Say: can I read it?"},
+  {"name": "The Shrug", "g": "m", "line": "Maybe I did. Does it even matter now?",
+   "what": "He admits it so casually, it feels like nothing happened.",
+   "fix": "Say: it matters. That's why I asked."}
+ ],
+ "rehooks": {"0": "Number two compliments you. Watch the timing.", "2": "Number four won't let go of the phone."},
+ "end": "Now ask to read it yourself."
+}

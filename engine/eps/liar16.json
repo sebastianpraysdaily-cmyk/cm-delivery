@@ -1,0 +1,29 @@
+{
+ "seed": 161,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. You've probably believed number four.",
+ "intensifier": "And number five? You'll end up comforting him.",
+ "items": [
+  {"name": "The Know-It-All", "g": "m", "line": "That's not how it works. I'd know.",
+   "what": "He sounds so sure, you stop checking.",
+   "fix": "Say: cool. Then it's easy to show me."},
+  {"name": "The Bad Week", "g": "f", "line": "You have no idea what my week's been like.",
+   "what": "Her bad week shows up every time you ask a question.",
+   "fix": "Say: that sounds hard. And my question?"},
+  {"name": "The Clean Slate", "g": "m", "line": "Can we just start fresh? From today?",
+   "what": "He wants a fresh start before you know what happened.",
+   "fix": "Say: sure. Right after you tell me everything."},
+  {"name": "The Partial Confession", "g": "f", "line": "Okay, I lied about one thing. Just that one.",
+   "what": "She confesses the small lie to protect the big one.",
+   "fix": "Say: thanks. What's the other one?"},
+  {"name": "The Small Voice", "g": "m", "line": "I'm a terrible person, aren't I?",
+   "what": "He beats himself up so you have to stop asking.",
+   "fix": "Say: no. You're avoiding the question."}
+ ],
+ "rehooks": {"0": "Number three wants a fresh start. Fast.", "2": "Stay for five. He flips it on you."},
+ "end": "Now ask what the other lie is."
+}

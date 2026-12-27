@@ -25,6 +25,12 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 5. Narrator energy: calm vs. blunt/savage asides
 6. Topic: romantic partner vs. parent vs. friend vs. boss
 7. Format: parable/fable (rats-in-the-well style) vs. story
+8. (Dec 27 research) Villain-POV hook for the list format: "If I were lying to you, I wouldn't deny it. I'd..." vs "Every type of X, explained."
+9. (Dec 27) Hidden-trick ending: narrator uses one tactic on the viewer and reveals it in the last line ("Did you notice?").
+10. (Dec 27) Softer relationship red-flag list ("when two people aren't meant to be together").
+
+## OLD-FORMAT TEST LOG (current)
+- Dec 27: H1 hook style, 3 posts: concrete visual action tease of #4 (liar13 pattern) vs generic tease ("You've probably believed number four"). Topic held at liar, same music/voices. Slots alternate daily. Then queue #8.
 
 ## LIMITS (don't break)
 - **New scene images:** nothing from Fish's free plan in posted videos (personal-use only). Until Sebastian buys Fish Plus or vidIQ credits refill (Jan 15), reuse the 4 vidIQ kitchen scenes + clip1 with new crops and moves. Flag in the report when a video looked repetitive.
