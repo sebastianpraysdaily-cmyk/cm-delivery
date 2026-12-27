@@ -62,3 +62,15 @@ Dec 26 run:
 - manip14: post 596cf794-c5bc-4083-96c8-83c63a4a5923, IG/TT/FB 01:00Z Dec 27, YT publishAt 01:00Z inside destination.
 - FB comments: 1 new (liar13, a tag), replied. vidIQ credits: 41 after claim, 10 used (IG + TT analytics).
 - Topic verdict due Dec 27-29 (post 3 at 72h). Leaning: split by platform (liar = reach on TT/YT, manip = IG engagement), so likely keep alternating; next queue variable after that: hook style (concrete #4 action tease vs generic tease).
+
+Dec 27 run:
+- Topic test, all 3 posts in (post 3 still young): liar total 4,227 views (IG 1,053 / TT 861 / FB 886 / YT 1,427) vs manip 3,447 (IG 387 / TT 887 / FB 1,051 / YT 1,122). IG shares+saves: liar 23, manip 12. Mean IG score: liar 5.6, manip 6.7. Leaning: liar = exploit topic (reach + the one breakout); formal verdict Dec 29 when manip14 hits 72h.
+- liar13 72h: IG 800 views, 39% watched, 4 shares 15 saves (score 9.3), best IG reel this month.
+- New test H1 (hook style, 3 posts, topic held at liar, same music gymno1 + voices): A = concrete visual tease of #4 / B = generic tease.
+- liar15 (A, 11AM): post ae57d5d4-d3ca-40b4-b5da-803b49f07d39, IG/TT/FB 17:00Z, YT s8AkE-zCPis (publishAt 17:00Z). FB Story 1057480343308991.
+- liar16 (B, 7PM): post ee891064-0324-4527-b5ae-6dad73fb16ef, IG/TT/FB 01:00Z Dec 28, YT publishAt 01:00Z.
+- Dec 28: swap slots (B at 11AM, A at 7PM).
+- Weekly research done: claude/weekly-research-2026-12-27.md (project), HOOK_BANK updated, LOOP queue #8-10 added. GetAnyAPI ~$0.012.
+- Long-form Sunday episode skipped: new formats still paused (Dec 22 direction).
+- Rendering both shorts in parallel ran out of memory; render one at a time.
+- FB comments: 0 new. vidIQ credits: 46 after claim, 10 used.
