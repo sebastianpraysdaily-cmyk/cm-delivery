@@ -17,3 +17,5 @@ manipulator: The Rewriter, The Comparer, The Favor Banker, The Sorry Not Sorry, 
 liar: The Who Told You, The Time Bender, The Scripted, The Open Book, The Fast Forgive
 liar: The Tired One, The Wrong Day, The Deleter, The Cropper, The Name Drop
 manipulator: The Pity Play, The Invisible Jury, The Gift With Strings, The Calm One, The Armchair Therapist
+liar: The Long Pause, The Compliment Shield, The Pocket Check, The Reader, The Shrug
+liar: The Know-It-All, The Bad Week, The Clean Slate, The Partial Confession, The Small Voice
