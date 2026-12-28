@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 A2 = os.environ.get('A2', os.path.join(HERE, '..', 'a2'))
 MODELS = os.environ.get('MODELS', os.path.join(HERE, '..'))
 Y = (255, 214, 0); WHITE = (255, 255, 255)
-BAD_IMG = {'paris', 'aic_durer', 'jealousy', 'cain', 'anatomy', 'aic_hourglass', 'twain', 'franklin', 'dying_gaul',
+BAD_IMG = {'aic_goya2', 'paris', 'aic_durer', 'jealousy', 'cain', 'anatomy', 'aic_hourglass', 'twain', 'franklin', 'dying_gaul',
            'laocoon', 'icarus', 'saturn', 'death_socrates', 'thinker', 'aic_sisyphus', 'degas', 'school_athens'}
 BAD_CLIP = {'Detour_x3', 'ScarletStreet_x8', 'line_gaslight', 'line_guilt', 'line_kidding'}
 F = {}
@@ -224,6 +224,7 @@ def build(spec, out):
         else:
             shots.append(('img', pool_i[ii % len(pool_i)], s, e)); ii += 1
         s = e
+    print('SHOTS', [(k, n, round(a, 1)) for k, n, a, b in shots], file=sys.stderr)
     # Dec 22: sound design bed: low uneasy drone + soft whoosh on every cut + soft tick on item cards
     nfx = int(TOT * SR) + SR; tfx = np.arange(nfx, dtype=np.float32) / SR
     fx = (0.035 * np.sin(2 * np.pi * 49 * tfx) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.08 * tfx)) + 0.02 * np.sin(2 * np.pi * 73.4 * tfx + np.sin(2 * np.pi * 0.05 * tfx))).astype(np.float32)
