@@ -1,0 +1,29 @@
+{
+ "seed": 181,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four starts washing dishes the second you ask.",
+ "intensifier": "And number five? He brings you flowers. Guess why.",
+ "items": [
+  {"name": "The Volume Up", "g": "m", "line": "Sorry, what? It's so loud in here.",
+   "what": "He can't hear the question. He heard everything else.",
+   "fix": "Say: I'll ask again. Slowly."},
+  {"name": "The Side Story", "g": "f", "line": "Same thing happened to my cousin, actually.",
+   "what": "She tells a different story so you forget yours.",
+   "fix": "Say: wild. Now back to mine."},
+  {"name": "The Halo", "g": "m", "line": "I'm literally the most honest person you know.",
+   "what": "He tells you he's honest instead of being honest.",
+   "fix": "Say: great. Then this will be easy."},
+  {"name": "The Busy Hands", "g": "f", "line": "I'm listening. I'm just cleaning up.",
+   "what": "She gets very busy the moment you ask.",
+   "fix": "Say: it can wait. Look at me."},
+  {"name": "The Random Gift", "g": "m", "line": "I got you something. Don't ask why.",
+   "what": "The gift shows up the same day as the lie.",
+   "fix": "Say: thank you. Now, what's it for?"}
+ ],
+ "rehooks": {"0": "Number three calls himself honest. Watch.", "2": "Number four can't stop cleaning."},
+ "end": "Now ask what the flowers are for."
+}

@@ -1,0 +1,29 @@
+{
+ "seed": 171,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four has fooled you before.",
+ "intensifier": "And number five? He makes you the suspect.",
+ "items": [
+  {"name": "The Pre-Apology", "g": "m", "line": "Before you get mad, just hear me out.",
+   "what": "He apologizes before you even know what happened.",
+   "fix": "Say: I'll decide if I'm mad. What happened?"},
+  {"name": "The Screenshot Promise", "g": "f", "line": "I'll send you the screenshot later.",
+   "what": "The proof is always on its way. It never shows up.",
+   "fix": "Say: no rush. I'll wait right here."},
+  {"name": "The Hypothetical", "g": "m", "line": "Hypothetically... if I did, would you leave?",
+   "what": "He tests your reaction before he decides what to admit.",
+   "fix": "Say: tell me the truth first. Then ask."},
+  {"name": "The Too-Fast No", "g": "f", "line": "No. Nope. Never. Why?",
+   "what": "She answers before you even finish the question.",
+   "fix": "Say: I haven't asked it yet."},
+  {"name": "The Accuser", "g": "m", "line": "Funny you ask. Where were you last night?",
+   "what": "He answers your question with an accusation.",
+   "fix": "Say: we'll get to me. You first."}
+ ],
+ "rehooks": {"0": "Number three is testing you. Listen.", "2": "Stay for five. It flips on you."},
+ "end": "Now ask the question again."
+}

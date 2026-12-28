@@ -19,3 +19,5 @@ liar: The Tired One, The Wrong Day, The Deleter, The Cropper, The Name Drop
 manipulator: The Pity Play, The Invisible Jury, The Gift With Strings, The Calm One, The Armchair Therapist
 liar: The Long Pause, The Compliment Shield, The Pocket Check, The Reader, The Shrug
 liar: The Know-It-All, The Bad Week, The Clean Slate, The Partial Confession, The Small Voice
+liar: The Pre-Apology, The Screenshot Promise, The Hypothetical, The Too-Fast No, The Accuser
+liar: The Volume Up, The Side Story, The Halo, The Busy Hands, The Random Gift
