@@ -10,7 +10,7 @@ Goal: every video beats the last one on the numbers, one change at a time, until
    - **Check before posting:** contact sheet, caption fit, loudness around -14 LUFS, file under 95 MB, no Fish free-plan images.
 5. **Keep the old format in the 7 PM slot** until the new format beats it on score for 5 posts in a row, then switch both slots.
 6. **Hook test:** every 3rd day, post a second hook version as an Instagram Trial Reel (non-followers) on the same day.
-7. **Report:** 5 lines to Sebastian: what posted, what won, what changed, what's next, plus Today's Note.
+7. **Report:** 5 lines in the session reply only (NO push, text or email; Sebastian, Dec 28): what posted, what won, what changed, what's next, plus Today's Note.
 
 ## WEEKLY (Sunday run): research
 - Outlier scan with Composio GetAnyAPI (~$0.10/week): find 10 new psychology/relationship outliers from small accounts (views at least 5x followers, last 14 days) on TikTok/IG; pull transcripts and stats.
