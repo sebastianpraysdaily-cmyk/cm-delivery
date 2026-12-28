@@ -74,3 +74,14 @@ Dec 27 run:
 - Long-form Sunday episode skipped: new formats still paused (Dec 22 direction).
 - Rendering both shorts in parallel ran out of memory; render one at a time.
 - FB comments: 0 new. vidIQ credits: 46 after claim, 10 used.
+
+Dec 28 run:
+- H1 hook test, post 1 read (A liar15 11AM ~19h vs B liar16 7PM ~11h): IG A 117 / 15.3% watched / 59% skip / 1 save vs B 131 / 19.2% / 56% skip / 1 save (both score ~1.4). TT A 165 vs B 57; FB A 337 vs B 234; YT A 133 vs B 29 (A had 8 more hours). No verdict yet; A leads raw reach, B slightly better IG hold.
+- Topic test, post 3 at ~60-67h: liar14 IG 130 / 25.4% / score 7.8 vs manip14 128 / 24.9% / 5.8; YT liar14 337 vs manip14 109. Liar stays exploit topic; formal verdict Dec 29.
+- Both liar15/16 IG reels below the liar13-14 IG level (watch 15-19% vs 25-39%). Watch for a fading liar topic on IG.
+- Post 2 of H1, slots swapped: 11AM liar17 = B (generic tease), 7PM liar18 = A (concrete visual tease: "starts washing dishes the second you ask").
+- liar17: post c1c4913f-faf3-40ba-a1a6-157083c6b629, IG/TT/FB 17:00Z, YT publishAt 17:00Z. FB Story 1405361911596359.
+- liar18: post bfcfd327-d5cf-4b91-a1a5-3a23f45fe9ec, IG/TT/FB 01:00Z Dec 29, YT publishAt 01:00Z.
+- liar18 first render had aic_goya2 (Goya etching with nude bodies); added to BAD_IMG and re-rendered. make_short.py now logs SHOTS to stderr so a bad image can be found by timestamp.
+- FB comments: 0 new. vidIQ credits: 56 after claim, 10 used (IG + TT analytics). GetAnyAPI YT ~$0.0007.
+- Dec 29: post 3 of H1 (A at 11AM, B at 7PM), plus topic verdict.
