@@ -21,3 +21,5 @@ liar: The Long Pause, The Compliment Shield, The Pocket Check, The Reader, The S
 liar: The Know-It-All, The Bad Week, The Clean Slate, The Partial Confession, The Small Voice
 liar: The Pre-Apology, The Screenshot Promise, The Hypothetical, The Too-Fast No, The Accuser
 liar: The Volume Up, The Side Story, The Halo, The Busy Hands, The Random Gift
+liar: The Stare, The Third Person, The Sarcastic Yes, The Bathroom Break, The Pre-Alibi
+liar: The Sudden Manners, The Fact Checker, The Pet Name, The Again, The Rewind
