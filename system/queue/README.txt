@@ -85,3 +85,13 @@ Dec 28 run:
 - liar18 first render had aic_goya2 (Goya etching with nude bodies); added to BAD_IMG and re-rendered. make_short.py now logs SHOTS to stderr so a bad image can be found by timestamp.
 - FB comments: 0 new. vidIQ credits: 56 after claim, 10 used (IG + TT analytics). GetAnyAPI YT ~$0.0007.
 - Dec 29: post 3 of H1 (A at 11AM, B at 7PM), plus topic verdict.
+
+Dec 29 run:
+- Topic verdict closed: LIAR is the default exploit topic (see FORMULA.md Dec 29).
+- H1 post 2 read: liar18 A (7PM, ~11h) IG 148 / 33.2% / 3 shares 3 saves / score 13.5; liar17 B (11AM, ~19h) IG 126 / 32.4% / 1 share 3 saves / 10.3. TT B 223 vs A 137; FB A 318 vs B 206; YT B 166 vs A 38 (A younger). Running totals posts 1-2: A ~1.44K vs B ~1.24K.
+- Post 3: liar19 = A (11AM, "needs the bathroom. Right now."), post 78ac51a6-a3df-4e94-8394-6581e34fe4ae, IG/TT/FB 17:00Z, YT publishAt 17:00Z. FB Story 1170909175538197 (posted at ~12:15Z, before the video).
+- liar20 = B (7PM, generic tease), post 598b3a69-1ddd-490b-bd3e-5de0bcdf9790, IG/TT/FB 01:00Z Dec 30, YT publishAt 01:00Z.
+- Contact sheets clean; loudness -15.2 / -15.0 LUFS; 61 s / 56 s; 63 MB / 58 MB.
+- Comments: 0 new on FB/IG/TT. vidIQ credits: 66 after claim, 10 used. GetAnyAPI YT $0.00066.
+- Stored routine prompt still asks for drama episodes at 11:00; LOOP.md Dec 22 pause (Sebastian) kept, both slots old format. Flagged in report.
+- H1 verdict Jan 1 at 72h; then LOOP queue #8 (villain-POV hook).
