@@ -23,3 +23,4 @@ liar: The Pre-Apology, The Screenshot Promise, The Hypothetical, The Too-Fast No
 liar: The Volume Up, The Side Story, The Halo, The Busy Hands, The Random Gift
 liar: The Stare, The Third Person, The Sarcastic Yes, The Bathroom Break, The Pre-Alibi
 liar: The Sudden Manners, The Fact Checker, The Pet Name, The Again, The Rewind
+liar: The Projector, The Exact Time, The Mood Switch, The Open Phone, The Exit Line

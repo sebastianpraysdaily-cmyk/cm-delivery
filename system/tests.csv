@@ -131,3 +131,13 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-29T12:10Z,liar16,ig,old,H1-B,~35h,131,19.2,0,1,0,,1.5
 2026-12-29T12:10Z,liar14,ig,old,TOPIC,72h verdict post3,131,25.2,1,3,0,,7.7
 2026-12-29T12:10Z,manip14,ig,old,TOPIC,72h verdict post3,128,24.9,0,3,0,,5.8
+2026-12-30T12:00Z,liar19,ig,old,H1-A,concrete #4 tease 11AM ~19h,119,17.2,1,1,0,,2.9
+2026-12-30T12:00Z,liar19,tt,old,H1-A,concrete #4 tease 11AM ~19h,137,,0,,0,,
+2026-12-30T12:00Z,liar19,fb,old,H1-A,concrete #4 tease 11AM ~19h,290,,1,,0,,
+2026-12-30T12:00Z,liar19,yt,old,H1-A,concrete #4 tease 11AM ~19h,198,,,,,,
+2026-12-30T12:00Z,liar20,ig,old,H1-B,generic tease 7PM ~11h,117,21.4,1,1,0,,3.7
+2026-12-30T12:00Z,liar20,tt,old,H1-B,generic tease 7PM ~11h,92,,0,,0,,
+2026-12-30T12:00Z,liar20,fb,old,H1-B,generic tease 7PM ~11h,249,,0,,0,,
+2026-12-30T12:00Z,liar20,yt,old,H1-B,generic tease 7PM ~11h,49,,,,,,
+2026-12-30T12:00Z,liar18,ig,old,H1-A,~35h,149,33.0,3,3,0,,13.3
+2026-12-30T12:00Z,liar17,ig,old,H1-B,~43h,128,31.9,1,3,0,,10.0

@@ -1,0 +1,29 @@
+{
+ "seed": 211,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. If I were lying to you, I wouldn't hide my phone. I'd hand it to you.",
+ "intensifier": "And number two? He remembers it a little too well.",
+ "items": [
+  {"name": "The Projector", "g": "f", "line": "Why would you even think that? Do you do that?",
+   "what": "She turns your question into a question about you.",
+   "fix": "Say: this isn't about me. Answer it."},
+  {"name": "The Exact Time", "g": "m", "line": "I left at 9:14. Exactly 9:14.",
+   "what": "He remembers the minute. Nobody remembers the minute.",
+   "fix": "Say: that's oddly specific. Why?"},
+  {"name": "The Mood Switch", "g": "f", "line": "Anyway! Did you eat? I'm starving.",
+   "what": "She gets suddenly cheerful to end the topic.",
+   "fix": "Say: we can eat after you answer."},
+  {"name": "The Open Phone", "g": "m", "line": "Here. Take my phone. Go through it.",
+   "what": "He hands it over because he already cleaned it.",
+   "fix": "Say: I don't need your phone. I need the truth."},
+  {"name": "The Exit Line", "g": "f", "line": "I'm not doing this right now.",
+   "what": "She ends the talk before the questions get specific.",
+   "fix": "Say: okay. Then when?"}
+ ],
+ "rehooks": {"0": "Number two remembers everything. Suspicious.", "2": "Number four just handed you his phone."},
+ "end": "So why was his phone so easy to get?"
+}

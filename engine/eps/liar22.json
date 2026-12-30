@@ -1,0 +1,29 @@
+{
+ "seed": 221,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four jumps in the shower the second she walks in.",
+ "intensifier": "And number five? He's suddenly very curious about your day.",
+ "items": [
+  {"name": "The Overcorrector", "g": "m", "line": "I definitely, absolutely did not take it.",
+   "what": "One 'no' would do. He needs three.",
+   "fix": "Say: one word. Did you?"},
+  {"name": "The Fake Call", "g": "f", "line": "Sorry, I have to take this. It's work.",
+   "what": "Her phone rings the second you ask.",
+   "fix": "Say: call them back. I'll wait."},
+  {"name": "The Yes-But", "g": "m", "line": "Yeah, I talked to her. But it was about work.",
+   "what": "He admits the fact and hides it behind a reason.",
+   "fix": "Say: what about work?"},
+  {"name": "The Quick Shower", "g": "f", "line": "Hey! Long day. I'm gonna shower real quick.",
+   "what": "She heads straight for the bathroom before you can ask anything.",
+   "fix": "Say: sure. We'll talk after."},
+  {"name": "The Sudden Interest", "g": "m", "line": "So how was your day? Tell me everything.",
+   "what": "He's never this curious, unless he's steering.",
+   "fix": "Say: my day was fine. Where were you?"}
+ ],
+ "rehooks": {"0": "Number two's phone always rings at the perfect time.", "2": "Number four just walked in the door."},
+ "end": "So why did she need that shower so badly?"
+}
