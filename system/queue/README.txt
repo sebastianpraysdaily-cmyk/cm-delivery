@@ -100,7 +100,7 @@ Dec 30 run:
 - H1 post 3 read (~11-19h): A liar19 IG 119 / 17.2% / 1 share 1 save (2.9), TT 137, FB 290, YT 198; B liar20 IG 117 / 21.4% / 1+1 (3.7), TT 92, FB 249, YT 49 (8h younger). Running totals posts 1-3: A ~2.27K vs B ~1.82K views; IG scores mixed (A 13.3 best single post). Verdict Jan 1.
 - IG stuck at ~115-150 views per reel for 10 days; TT 90-250; FB 200-340 steady; YT 50-340.
 - New test T8 (LOOP queue #8) villain-POV hook vs control concrete tease. liar21 = A (11AM): post 4607c5f9-022b-4842-9cca-2e46147d5772, IG/TT/FB 17:00Z, YT A8i02Lmt7pY publishAt 17:00Z. FB Story 1504546465187816.
-- liar22 = B control (7PM): post 48671572-cf5f-403e-b521-b91e326c2844, IG/TT/FB 01:00Z Dec 31, YT publishAt 01:00Z.
+- liar22 = B control (7PM): post 48671572-cf5f-403e-b521-b91e326c2844, IG/TT/FB 01:00Z Dec 31, YT zfncn2VI61c publishAt 01:00Z.
 - Contact sheets clean (no nudity); -15.1 / -15.0 LUFS; 61 s / 59 s; 63 MB / 61 MB.
 - Comments: 0 new on FB/IG/TT (analytics show 0 comments). vidIQ: +20 claim, 10 used. GetAnyAPI YT $0.00066 (needs max_cost_usd as a string "0.01").
 - Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
