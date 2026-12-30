@@ -30,7 +30,8 @@ Goal: every video beats the last one on the numbers, one change at a time, until
 10. (Dec 27) Softer relationship red-flag list ("when two people aren't meant to be together").
 
 ## OLD-FORMAT TEST LOG (current)
-- Dec 27: H1 hook style, 3 posts: concrete visual action tease of #4 (liar13 pattern) vs generic tease ("You've probably believed number four"). Topic held at liar, same music/voices. Slots alternate daily. Then queue #8.
+- Dec 27: H1 hook style, 3 posts: concrete visual action tease of #4 (liar13 pattern) vs generic tease ("You've probably believed number four"). Topic held at liar, same music/voices. Slots alternate daily. Verdict Jan 1 (72h on post 3).
+- Dec 30: T8 villain-POV hook, 3 posts: A = first-person villain line teasing #4 ("If I were lying to you, I wouldn't hide my phone. I'd hand it to you.") vs B = control, third-person concrete #4 tease. Everything else held (liar topic, gymno1, am_fenrir/af_heart, intensifier and rehooks third person). Dec 30: A liar21 11AM, B liar22 7PM; Dec 31 swap slots; Jan 1 back.
 
 ## LIMITS (don't break)
 - **New scene images:** nothing from Fish's free plan in posted videos (personal-use only). Until Sebastian buys Fish Plus or vidIQ credits refill (Jan 15), reuse the 4 vidIQ kitchen scenes + clip1 with new crops and moves. Flag in the report when a video looked repetitive.
