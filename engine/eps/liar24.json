@@ -1,0 +1,29 @@
+{
+ "seed": 241,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. If I were lying to you, I wouldn't avoid you. I'd plan us a date night.",
+ "intensifier": "And number three? She answers a question you never asked.",
+ "items": [
+  {"name": "The Matching Story", "g": "f", "line": "That's exactly what Jen said, right?",
+   "what": "Her story and her friend's match word for word.",
+   "fix": "Say: funny. Same exact words."},
+  {"name": "The Big Sigh", "g": "m", "line": "Fine. If you really need to know, I was at work.",
+   "what": "He makes the answer sound like a favor he's doing you.",
+   "fix": "Say: it's not a favor. It's a question."},
+  {"name": "The Unasked Detail", "g": "f", "line": "And I took the long way, because of traffic.",
+   "what": "She answers a question you never asked.",
+   "fix": "Say: I didn't ask about traffic."},
+  {"name": "The Date Night", "g": "m", "line": "I booked us dinner Friday. Just us.",
+   "what": "He gets romantic right after you ask about last Friday.",
+   "fix": "Say: lovely. Now tell me about last Friday."},
+  {"name": "The Calm Voice", "g": "f", "line": "I'm not upset. Why would I be upset?",
+   "what": "Her voice is calm. Her hands aren't.",
+   "fix": "Say: good. Then let's keep talking."}
+ ],
+ "rehooks": {"0": "Number two is doing you a favor. Apparently.", "2": "Number four already booked the table."},
+ "end": "So why did he book that dinner so fast?"
+}

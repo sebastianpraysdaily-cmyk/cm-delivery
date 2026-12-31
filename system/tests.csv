@@ -141,3 +141,13 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2026-12-30T12:00Z,liar20,yt,old,H1-B,generic tease 7PM ~11h,49,,,,,,
 2026-12-30T12:00Z,liar18,ig,old,H1-A,~35h,149,33.0,3,3,0,,13.3
 2026-12-30T12:00Z,liar17,ig,old,H1-B,~43h,128,31.9,1,3,0,,10.0
+2026-12-31T12:00Z,liar21,ig,old,T8-A,villain-POV hook 11AM ~19h,127,18.6,2,1,0,,4.4
+2026-12-31T12:00Z,liar21,tt,old,T8-A,villain-POV hook 11AM ~19h,149,,1,,0,,
+2026-12-31T12:00Z,liar21,fb,old,T8-A,villain-POV hook 11AM ~19h,230,,0,,0,,
+2026-12-31T12:00Z,liar21,yt,old,T8-A,villain-POV hook 11AM ~19h,64,,,,,,
+2026-12-31T12:00Z,liar22,ig,old,T8-B,control concrete tease 7PM ~11h,135,21.1,0,2,0,,3.1
+2026-12-31T12:00Z,liar22,tt,old,T8-B,control concrete tease 7PM ~11h,151,,0,,0,,
+2026-12-31T12:00Z,liar22,fb,old,T8-B,control concrete tease 7PM ~11h,349,,0,,0,,
+2026-12-31T12:00Z,liar22,yt,old,T8-B,control concrete tease 7PM ~11h,11,,,,,,
+2026-12-31T12:00Z,liar19,ig,old,H1-A,~43h,124,17.4,1,1,0,,2.8
+2026-12-31T12:00Z,liar20,ig,old,H1-B,~35h,120,21.8,1,1,0,,3.6

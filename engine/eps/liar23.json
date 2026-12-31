@@ -1,0 +1,29 @@
+{
+ "seed": 231,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four starts doing the dishes the second you ask.",
+ "intensifier": "And number five? He thanks you before you've even decided.",
+ "items": [
+  {"name": "The Stranger", "g": "f", "line": "Who? I don't even know who that is.",
+   "what": "She forgets a name she's said a hundred times.",
+   "fix": "Say: you know exactly who."},
+  {"name": "The Bad Signal", "g": "m", "line": "Your message didn't go through. Bad signal.",
+   "what": "His signal only fails when you're the one texting.",
+   "fix": "Say: it said delivered."},
+  {"name": "The Calendar", "g": "f", "line": "That wasn't Friday. That was Thursday.",
+   "what": "She argues about the day so you forget the question.",
+   "fix": "Say: either day. Where were you?"},
+  {"name": "The Sudden Chores", "g": "f", "line": "Hang on, let me just finish these dishes.",
+   "what": "She's never cared this much about dishes, until you asked.",
+   "fix": "Say: leave them. Talk to me."},
+  {"name": "The Early Thank You", "g": "m", "line": "Thank you for trusting me. Seriously. That means a lot.",
+   "what": "He thanks you for believing him before you said you do.",
+   "fix": "Say: I didn't say I believe you."}
+ ],
+ "rehooks": {"0": "Number two's signal is perfect. Except for you.", "2": "Number four just picked up a sponge."},
+ "end": "So why were the dishes suddenly so urgent?"
+}
