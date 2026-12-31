@@ -105,3 +105,9 @@ Dec 30 run:
 - Comments: 0 new on FB/IG/TT (analytics show 0 comments). vidIQ: +20 claim, 10 used. GetAnyAPI YT $0.00066 (needs max_cost_usd as a string "0.01").
 - Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
 - Dec 31: swap slots (B 11AM, A 7PM).
+
+Dec 30 (evening, Sebastian: "delete the ones that aren't going anywhere", approved list):
+- FB DELETED: "6 things liars say" (Dec 18, 65 views), "5 more liars" (Dec 19, 15), "5 more liars" (Dec 20, 47).
+- YT to delete once YouTube is connected in Composio: 3LYFWOBM3pw (The Birthday, 24), nof7EncxH-0 (He Forgot Her Birthday, 40).
+- IG/TT: no delete via API; Sebastian removes in the apps: IG DhRBadDgbxu, DhRIVuIxi0d, DhTIMtaBkLu, DhRZy3Vu-dA, DhQVL2ahtkT, DhN-ZCmNd4F; TT 7721804631977856269.
+- H1 test posts (liar15/16) deliberately kept until the Jan 1 verdict.
