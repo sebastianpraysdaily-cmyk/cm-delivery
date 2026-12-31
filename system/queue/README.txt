@@ -111,3 +111,13 @@ Dec 30 (evening, Sebastian: "delete the ones that aren't going anywhere", approv
 - YT to delete once YouTube is connected in Composio: 3LYFWOBM3pw (The Birthday, 24), nof7EncxH-0 (He Forgot Her Birthday, 40).
 - IG/TT: no delete via API; Sebastian removes in the apps: IG DhRBadDgbxu, DhRIVuIxi0d, DhTIMtaBkLu, DhRZy3Vu-dA, DhQVL2ahtkT, DhN-ZCmNd4F; TT 7721804631977856269.
 - H1 test posts (liar15/16) deliberately kept until the Jan 1 verdict.
+
+Dec 31 run:
+- T8 post 1 read: A liar21 (villain-POV, 11AM, ~19h) IG 127 / 18.6% / 2 shares 1 save (4.4), skip 58%; TT 149; FB 230; YT 64. B liar22 (control, 7PM, ~11h) IG 135 / 21.1% / 0+2 (3.1), skip 42%; TT 151; FB 349; YT 11. B ahead on hold and FB despite being 8h younger; early, verdict Jan 3 at 72h on post 3.
+- H1 (verdict Jan 1): liar19 A IG 124/17.4%, TT 143, FB 294, YT 225; liar20 B IG 120/21.8%, TT 111, FB 257, YT 59.
+- Post 2 of T8 (slots swapped): liar23 = B control (11AM, "starts doing the dishes"), post 520298b3-1873-4f8b-a1f9-cb459987939c, IG/TT/FB 17:00Z, YT hOOJNdhFUYU publishAt 17:00Z. FB Story post 1810783249988409.
+- liar24 = A villain-POV (7PM, "I'd plan us a date night"), post efce43fb-a3a0-4965-9c9b-3792c05d1f63, IG/TT/FB 01:00Z Jan 1, YT ZWcmKGoNU7I publishAt 01:00Z.
+- Contact sheets clean; -15.0 / -15.1 LUFS; 62 s / 64 s; 64 MB / 66 MB.
+- Comments: 0 on FB/IG/TT. vidIQ +20 claim, 10 used. GetAnyAPI YT one call.
+- Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
+- Jan 1: H1 verdict; T8 post 3 (A 11AM, B 7PM).
