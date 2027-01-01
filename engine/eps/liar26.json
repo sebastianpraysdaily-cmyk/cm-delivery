@@ -1,0 +1,29 @@
+{
+ "seed": 261,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four suddenly starts cooking you dinner.",
+ "intensifier": "And number five? He swears on someone who isn't in the room.",
+ "items": [
+  {"name": "The Vague Plan", "g": "m", "line": "I was just out. With people.",
+   "what": "Every answer gets shorter the more you ask.",
+   "fix": "Say: which people?"},
+  {"name": "The Screen Flip", "g": "f", "line": "What? I'm just reading the news.",
+   "what": "Her phone goes face-down the second you walk in.",
+   "fix": "Say: read it to me, then."},
+  {"name": "The Late Reply", "g": "m", "line": "Sorry, I was driving. Just saw this.",
+   "what": "Two hours of driving. To a place ten minutes away.",
+   "fix": "Say: where were you driving?"},
+  {"name": "The Surprise Dinner", "g": "f", "line": "Sit down. I made your favorite.",
+   "what": "She never cooks on a Tuesday. Until you asked about Saturday.",
+   "fix": "Say: smells great. What about Saturday?"},
+  {"name": "The Sworn Oath", "g": "m", "line": "I swear on my mother, I'm not lying.",
+   "what": "He swears on people who aren't in the room.",
+   "fix": "Say: just tell me. No swearing."}
+ ],
+ "rehooks": {"0": "Number two's phone just went face-down.", "2": "Number four is already setting the table."},
+ "end": "So why was dinner suddenly ready?"
+}

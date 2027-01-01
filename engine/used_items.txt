@@ -27,3 +27,5 @@ liar: The Projector, The Exact Time, The Mood Switch, The Open Phone, The Exit L
 liar: The Overcorrector, The Fake Call, The Yes-But, The Quick Shower, The Sudden Interest
 liar: The Stranger, The Bad Signal, The Calendar, The Sudden Chores, The Early Thank You
 liar: The Matching Story, The Big Sigh, The Unasked Detail, The Date Night, The Calm Voice
+liar: The Memory Gap, The Hurt Look, The Alibi Friend, The Password, The Sudden Hug
+liar: The Vague Plan, The Screen Flip, The Late Reply, The Surprise Dinner, The Sworn Oath

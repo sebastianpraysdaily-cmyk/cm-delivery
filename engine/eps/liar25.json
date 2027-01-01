@@ -1,0 +1,29 @@
+{
+ "seed": 251,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. If I were lying to you, I wouldn't hide my password. I'd tell you it's your birthday.",
+ "intensifier": "And number five? She hugs you at the worst possible moment.",
+ "items": [
+  {"name": "The Memory Gap", "g": "m", "line": "I honestly don't remember. It was so long ago.",
+   "what": "He remembers every score from 2009. Just not Tuesday.",
+   "fix": "Say: it was Tuesday."},
+  {"name": "The Hurt Look", "g": "f", "line": "Wow. I can't believe you'd think that of me.",
+   "what": "She's hurt you asked, so you end up apologizing.",
+   "fix": "Say: I'm not sorry I asked."},
+  {"name": "The Alibi Friend", "g": "f", "line": "Call Sam. Seriously, call him right now.",
+   "what": "She's already told Sam what to say.",
+   "fix": "Say: I'm asking you, not Sam."},
+  {"name": "The Password", "g": "m", "line": "It's your birthday. It's always been your birthday.",
+   "what": "He hands you the password. For the phone he never uses.",
+   "fix": "Say: cool. Now the other phone."},
+  {"name": "The Sudden Hug", "g": "f", "line": "Come here. I missed you today.",
+   "what": "She hugs you right when your eyes land on her phone.",
+   "fix": "Say: hug later. Phone first."}
+ ],
+ "rehooks": {"0": "Number two is hurt. Somehow, that's your fault.", "2": "Number four just gave you a password. To what?"},
+ "end": "So which phone was that password for?"
+}
