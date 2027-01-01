@@ -131,4 +131,4 @@ Jan 1 run:
 - Contact sheets clean; -15.0 / -14.9 LUFS; 63.6 s / 56.8 s; 66 MB / 59 MB.
 - Comments: 0 on FB/IG/TT. vidIQ +20 claim, 10 used. GetAnyAPI YT one call.
 - Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
-- Jan 2: next test after T8 per queue (#9 hidden-trick ending) starts Jan 3 after the T8 verdict; Jan 2 = repeat T8 winner-so-far in both slots? No: Jan 2 posts keep the default (concrete tease) in both slots and read T8 on Jan 3.
+- Jan 2: no test post (T8 reads at 72h on Jan 3); both slots use the default concrete #4 tease. Jan 3: T8 verdict, then start queue #9 (hidden-trick ending).
