@@ -121,3 +121,14 @@ Dec 31 run:
 - Comments: 0 on FB/IG/TT. vidIQ +20 claim, 10 used. GetAnyAPI YT one call.
 - Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
 - Jan 1: H1 verdict; T8 post 3 (A 11AM, B 7PM).
+
+Jan 1 run:
+- H1 VERDICT: A (concrete visual #4 tease) wins: total reach 2.36K vs 1.90K (+24%), mean IG score 5.7 vs 4.9. Written to FORMULA.md.
+- FACEBOOK BREAKOUT: liar21 (T8-A, phone) 2,985 views / 34 reactions; liar22 (T8-B, shower) 2,629 / 39 reactions / 4 shares; liar23 (B, dishes, ~19h) 1,026 / 19. Usual FB is 250-350. Hits both arms, so not a hook effect. IG/TT/YT flat (IG 110-137, TT 103-179, YT 32-135).
+- T8 so far: post 1 A 3.34K vs B 2.98K total; post 2 B liar23 1.39K (~19h) vs A liar24 547 (~11h, IG watch only 11.4%). Verdict Jan 3 at 72h on post 3.
+- Post 3: liar25 = A villain-POV ("I'd tell you it's your birthday"), post 111d9050-d535-4d1b-8304-4dd18d132f49, IG/TT/FB 17:00Z. YT f0LXppiuLSQ went PUBLIC at ~12:05Z (publishAt left off the YT destination by mistake; always put publishAt inside the YOUTUBE destination). FB Story 1986019379475387.
+- liar26 = B control ("starts cooking you dinner"), post 477385c9-a9af-460f-85fa-37f305c992fa, IG/TT/FB 01:00Z Jan 2, YT lPySoYzXwRs publishAt 01:00Z.
+- Contact sheets clean; -15.0 / -14.9 LUFS; 63.6 s / 56.8 s; 66 MB / 59 MB.
+- Comments: 0 on FB/IG/TT. vidIQ +20 claim, 10 used. GetAnyAPI YT one call.
+- Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
+- Jan 2: next test after T8 per queue (#9 hidden-trick ending) starts Jan 3 after the T8 verdict; Jan 2 = repeat T8 winner-so-far in both slots? No: Jan 2 posts keep the default (concrete tease) in both slots and read T8 on Jan 3.
