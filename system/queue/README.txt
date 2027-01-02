@@ -132,3 +132,13 @@ Jan 1 run:
 - Comments: 0 on FB/IG/TT. vidIQ +20 claim, 10 used. GetAnyAPI YT one call.
 - Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
 - Jan 2: no test post (T8 reads at 72h on Jan 3); both slots use the default concrete #4 tease. Jan 3: T8 verdict, then start queue #9 (hidden-trick ending).
+
+Jan 2 run:
+- FB breakout faded: liar24/25/26 back to 263-310 FB views. The breakout hit 3 posts in a row (liar21 3,027 / liar22 2,683 / liar23 3,060; 35-42 reactions, 0-5 shares each), spanning both T8 arms, then stopped. IG 111-152, TT 114-182, YT 12-188.
+- T8 running totals (verdict Jan 3, 72h on post 3): A villain-POV (liar21/24/25) 4.69K vs B control (liar22/23/26) 7.06K, almost all from FB (liar23). IG mean score A 5.5 vs B 2.8 (liar25 A: 152 views / 30.3% watched / 2 shares 3 saves / score 10.0, best IG this week). liar26 B only ~11h old.
+- No test today (default concrete #4 tease in both slots). liar27 (11AM, "walk the dog. At midnight."): post 83123068-e326-4e56-8c36-516b5870c325, IG/TT/FB 17:00Z, YT 4Xk4MVkLxsU publishAt 17:00Z. FB Story post 1228125499914445.
+- liar28 (7PM, "deletes one chat every night. To save space."): post 8347903b-e3df-4eed-93c3-7124bb92383b, IG/TT/FB 01:00Z Jan 3, YT publishAt 01:00Z.
+- Contact sheets clean (no nudity); -15.2 / -15.0 LUFS; 55.0 s / 57.8 s; 57 MB / 60 MB.
+- Comments: 0 on FB/IG/TT. vidIQ +20 claim (76), 10 used. GetAnyAPI YT one call.
+- Stored routine prompt still asks for drama episodes; LOOP.md Dec 22 pause kept (both slots old format).
+- Jan 3 (Sunday): T8 verdict, start queue #9 (hidden-trick ending), weekly outlier research + project doc, long-form per AUTOPILOT if feasible.
