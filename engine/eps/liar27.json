@@ -1,0 +1,29 @@
+{
+ "seed": 271,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four suddenly wants to walk the dog. At midnight.",
+ "intensifier": "And number five? She turns your question right back on you.",
+ "items": [
+  {"name": "The Group Plan", "g": "m", "line": "Everyone was there. You wouldn't know them.",
+   "what": "Twelve people. Not one of them has a name.",
+   "fix": "Say: name one."},
+  {"name": "The Midnight Laundry", "g": "f", "line": "Oh, I just threw everything in the wash.",
+   "what": "She has never done laundry at two in the morning.",
+   "fix": "Say: what was on that shirt?"},
+  {"name": "The Slow Update", "g": "m", "line": "Hang on, my phone's updating.",
+   "what": "His phone has been updating for three weeks.",
+   "fix": "Say: that's fine. I'll wait."},
+  {"name": "The Dog Walker", "g": "m", "line": "I'll take the dog out. Back in a bit.",
+   "what": "The dog is asleep. He's the one who needs to go out.",
+   "fix": "Say: great, I'll come too."},
+  {"name": "The Boomerang", "g": "f", "line": "Why? Where were you last night?",
+   "what": "She answers your question with your question.",
+   "fix": "Say: I asked first."}
+ ],
+ "rehooks": {"0": "Twelve friends. Zero names.", "2": "Number four is already grabbing the leash."},
+ "end": "So why did the dog need a walk at midnight?"
+}

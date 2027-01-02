@@ -1,0 +1,29 @@
+{
+ "seed": 281,
+ "music": "gymno1",
+ "title_top": "EVERY TYPE OF",
+ "title_word": "LIAR",
+ "title_bottom": "EXPLAINED",
+ "voices": {"m": "am_fenrir", "f": "af_heart"},
+ "hook": "Every type of liar, explained. Number four deletes one chat every night. To save space.",
+ "intensifier": "And number five? She offers to buy you something. Guess why.",
+ "items": [
+  {"name": "The Empty Tank", "g": "f", "line": "I just ran to the store.",
+   "what": "The store is five minutes away. The tank is empty.",
+   "fix": "Say: which store?"},
+  {"name": "The Rehearsed Line", "g": "m", "line": "I was at work. Then I came straight home.",
+   "what": "Same words, same order, every single time you ask.",
+   "fix": "Say: okay. Tell it backwards."},
+  {"name": "The Silent Mode", "g": "f", "line": "My phone's always on silent. You know that.",
+   "what": "It wasn't on silent last month.",
+   "fix": "Say: since when?"},
+  {"name": "The Storage Cleaner", "g": "m", "line": "I delete old chats. It saves space.",
+   "what": "Only one chat. Every single night.",
+   "fix": "Say: your phone has plenty of space."},
+  {"name": "The Sudden Errand", "g": "f", "line": "I'm running out real quick. Need anything?",
+   "what": "She offers you a treat so you won't ask where.",
+   "fix": "Say: I'll come with you."}
+ ],
+ "rehooks": {"0": "Same words. Same order. Every time.", "2": "Number four just emptied a whole chat."},
+ "end": "So why was only one chat deleted?"
+}

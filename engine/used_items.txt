@@ -29,3 +29,5 @@ liar: The Stranger, The Bad Signal, The Calendar, The Sudden Chores, The Early T
 liar: The Matching Story, The Big Sigh, The Unasked Detail, The Date Night, The Calm Voice
 liar: The Memory Gap, The Hurt Look, The Alibi Friend, The Password, The Sudden Hug
 liar: The Vague Plan, The Screen Flip, The Late Reply, The Surprise Dinner, The Sworn Oath
+liar: The Group Plan, The Midnight Laundry, The Slow Update, The Dog Walker, The Boomerang
+liar: The Empty Tank, The Rehearsed Line, The Silent Mode, The Storage Cleaner, The Sudden Errand

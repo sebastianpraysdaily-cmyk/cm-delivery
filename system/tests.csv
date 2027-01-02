@@ -165,3 +165,10 @@ date,post_id,platform,format,test_id,variables,views,watch_pct,shares,saves,comm
 2027-01-01T12:00Z,liar22,fb,old,T8-B,~35h FB breakout,2629,,4,,0,,
 2027-01-01T12:00Z,liar19,ig,old,H1-A,~67h verdict post3,127,17.5,1,1,0,,2.8
 2027-01-01T12:00Z,liar20,ig,old,H1-B,~59h verdict post3,126,21.7,1,1,0,,3.4
+2027-01-02T12:00Z,liar26,ig,old,T8-B,control concrete tease 7PM ~11h,114,17.5,0,0,0,,0.0
+2027-01-02T12:00Z,liar26,fb,old,T8-B,control 7PM ~11h,283,,0,,0,,
+2027-01-02T12:00Z,liar25,ig,old,T8-A,villain-POV hook 11AM ~19h,152,30.3,2,3,0,,10.0
+2027-01-02T12:00Z,liar25,fb,old,T8-A,villain-POV 11AM ~19h,263,,1,,0,,
+2027-01-02T12:00Z,liar24,ig,old,T8-A,~35h,111,11.5,0,2,0,,2.1
+2027-01-02T12:00Z,liar23,ig,old,T8-B,~43h,125,22.0,1,2,0,,5.3
+2027-01-02T12:00Z,liar23,fb,old,T8-B,~43h FB breakout,3060,,5,,0,,
